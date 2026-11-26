@@ -1,0 +1,902 @@
+[
+  {
+    "id": "gentleman-cambrioleur",
+    "titre": "Arsène Lupin gentleman-cambrioleur",
+    "annee": 1907,
+    "prepublication": "Je sais tout, neuf nouvelles parues de juillet 1905 à mai 1907",
+    "genre": "recueil",
+    "recueil": null,
+    "ordre": 1,
+    "epoque": "",
+    "accroche": "Neuf récits pour faire connaissance avec un voleur qui prévient ses victimes, signe ses coups et ne manque jamais de panache.",
+    "resume": [
+      "En 1905, l’éditeur Pierre Lafitte, qui vient de lancer le mensuel Je sais tout, demande à Maurice Leblanc un héros capable de rivaliser avec Sherlock Holmes. Leblanc lui donne un voleur. La première nouvelle s’achève sur une arrestation : le succès est tel qu’il faut faire évader le prisonnier, et la série est lancée.",
+      "Le volume, publié chez Lafitte le 10 juin 1907 avec une préface de Jules Claretie, rassemble neuf aventures dans un ordre qui n’est pas celui de leur parution en revue. Tout Lupin s’y trouve déjà : le goût du défi, les identités de rechange, l’ironie envers la police, la galanterie, et ce narrateur ami à qui le cambrioleur vient, le soir, raconter ses exploits. On y croise aussi ses adversaires attitrés, l’inspecteur Ganimard puis le détective anglais Herlock Sholmès."
+    ],
+    "personnages": [
+      "Arsène Lupin — cambrioleur mondain, maître du déguisement",
+      "Ganimard — inspecteur principal de la Sûreté, son poursuivant obstiné",
+      "Le narrateur — ami et historiographe de Lupin",
+      "Miss Nelly Underdown — jeune Américaine qui ouvre et referme le recueil",
+      "Herlock Sholmès — détective anglais, entrevu dans la dernière nouvelle"
+    ],
+    "lieux": ["Paris", "Normandie (pays de Caux, bords de Seine)", "Paquebot La Provence", "Prison de la Santé"],
+    "identites": ["Bernard d’Andrézy", "Désiré Baudru", "Guillaume Berlat", "Chevalier Floriani", "Jean Daspry", "Grimaudan", "Horace Velmont"],
+    "themes": ["naissance du personnage", "déguisement", "défi à la police", "cambriolage", "Normandie"],
+    "enigme": "Chaque nouvelle repose sur un tour différent : identité usurpée, cachette dans un objet banal, évasion annoncée, souterrain à combinaison.",
+    "citation": null,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur",
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier"
+    ]
+  },
+  {
+    "id": "arrestation",
+    "titre": "L’Arrestation d’Arsène Lupin",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 6, 15 juillet 1905",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 1,
+    "epoque": "",
+    "accroche": "En plein Atlantique, une dépêche interrompue apprend aux passagers qu’Arsène Lupin voyage parmi eux — mais sous quel nom ?",
+    "resume": [
+      "Le transatlantique La Provence fait route vers New York quand la télégraphie sans fil reçoit un message que l’orage coupe net : Arsène Lupin est à bord, en première classe, cheveux blonds, blessure à l’avant-bras droit, voyageant seul sous un nom commençant par R. Le narrateur, Bernard d’Andrézy, qui fait sa cour à la jolie miss Nelly Underdown, mène l’enquête avec elle. Les soupçons tombent sur un certain Rozaine. Les bijoux de lady Jerland disparaissent ; Rozaine, arrêté puis relâché, promet dix mille francs à qui démasquera le voleur… et se retrouve ligoté, dépouillé, une carte d’Arsène Lupin épinglée sur lui.",
+      "À l’arrivée, le vieux Ganimard attend sur le quai. Il laisse passer Rozaine et pose la main sur l’épaule du narrateur : Bernard d’Andrézy est mort depuis trois ans, et c’est Lupin lui-même qui racontait l’histoire. Les pierres et les billets sont dans l’appareil photographique qu’il a confié à miss Nelly. Elle a compris ; au milieu de la passerelle, elle laisse tomber le Kodak dans l’eau et s’éloigne sans un mot."
+    ],
+    "personnages": [
+      "Arsène Lupin — le narrateur, sous le nom de Bernard d’Andrézy",
+      "Miss Nelly Underdown — jeune Américaine élevée à Paris",
+      "Rozaine — passager que tout accuse",
+      "Lady Jerland — amie de Nelly, volée de ses bijoux",
+      "Ganimard — policier qui attend le paquebot à New York"
+    ],
+    "lieux": ["Paquebot La Provence", "Océan Atlantique", "New York"],
+    "identites": ["Bernard d’Andrézy"],
+    "themes": ["huis clos", "narrateur trompeur", "télégraphie sans fil", "déguisement", "amour impossible"],
+    "enigme": "La dépêche tronquée (« … sous le nom de R… ») désigne Rozaine, alors que le coupable est le narrateur ; le butin est caché dans son Kodak 9 × 12.",
+    "citation": {"texte": "Dommage, tout de même, de ne pas être un honnête homme…", "source": "L’Arrestation d’Arsène Lupin, dernières lignes du récit"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "en-prison",
+    "titre": "Arsène Lupin en prison",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 11, 15 décembre 1905",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 2,
+    "epoque": "Fin septembre ; le vol est annoncé pour la nuit du mercredi 27 au jeudi 28",
+    "accroche": "Enfermé à la Santé, Lupin écrit à un collectionneur pour lui annoncer le jour et l’heure de son cambriolage.",
+    "resume": [
+      "Le baron Nathan Cahorn vit retranché dans le château du Malaquis, planté sur un rocher au milieu de la Seine, parmi ses Rubens, son Watteau et ses meubles rares. Une lettre lui arrive de la prison de la Santé : Arsène Lupin le prie d’expédier ses plus belles pièces en gare des Batignolles, faute de quoi il procédera lui-même au déménagement dans la nuit du 27 au 28 septembre. Affolé, le baron apprend par le journal local que l’inspecteur Ganimard pêche à la ligne à Caudebec. Il le supplie de venir veiller. Ganimard s’installe avec deux hommes ; au matin, les trois policiers dorment et les collections ont disparu.",
+      "Le vrai Ganimard, dépêché ensuite, va droit à la cellule de Lupin, qui lui explique tout de bonne grâce : la lettre n’avait d’autre but que de pousser le baron à ouvrir sa porte à un faux Ganimard, complice installé à Caudebec pour l’occasion. Le baron, discrètement, a racheté ses trésors cent mille francs. Lupin conclut en annonçant qu’il n’assistera pas à son procès."
+    ],
+    "personnages": [
+      "Arsène Lupin — détenu à la Santé",
+      "Baron Nathan Cahorn — financier enrichi, collectionneur",
+      "Ganimard — le vrai, et son double",
+      "M. Dudouis — chef de la Sûreté"
+    ],
+    "lieux": ["Château du Malaquis (Seine-Inférieure)", "Caudebec", "Prison de la Santé, Paris"],
+    "identites": [],
+    "themes": ["cambriolage annoncé", "faux policier", "château fort", "prison", "collection d’art"],
+    "enigme": "La lettre de menace est l’outil même du vol : elle amène la victime à introduire chez elle un faux Ganimard, signalé à dessein par Le Réveil de Caudebec.",
+    "citation": {"texte": "Arsène Lupin ne reste en prison que le temps qu’il lui plaît, et pas une minute de plus.", "source": "Arsène Lupin en prison, entretien final avec Ganimard"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "evasion",
+    "titre": "L’Évasion d’Arsène Lupin",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 12, 15 janvier 1906",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 3,
+    "epoque": "",
+    "accroche": "Il a promis de ne pas assister à son procès : toute la police l’attend au tournant, et c’est justement là-dessus qu’il compte.",
+    "resume": [
+      "À la Santé, on découvre des billets cachés dans un cigare et dans le manche creux d’un couteau : un projet d’évasion. M. Dudouis décide de laisser faire pour cueillir les complices. Lupin saute en effet de la voiture pénitentiaire, flâne dans Paris… puis rentre de lui-même à la prison, en se moquant du piège. Le jour des assises, l’accusé qu’on amène est un pauvre hère hébété qui dit s’appeler Baudru, Désiré. Ganimard, appelé à la barre, l’examine et déclare, formel : ce n’est pas Arsène Lupin. On vérifie : un nommé Baudru a bien passé une nuit au Dépôt, deux mois plus tôt, et en est sorti à l’heure où Lupin regagnait le fourgon. Substitution ! L’homme est relâché.",
+      "Ganimard le file et finit par s’asseoir près de lui : c’était Lupin. Régime, drogues, injections de paraffine, attitude étudiée — il s’est transformé dans sa cellule en sosie du vrai Baudru, qu’il tenait en réserve. Tout le monde attendait une évasion ; personne n’a songé qu’il sortirait par la grande porte."
+    ],
+    "personnages": [
+      "Arsène Lupin — prévenu, puis « Baudru »",
+      "Ganimard — témoin décisif malgré lui",
+      "M. Dudouis — chef de la Sûreté",
+      "Désiré Baudru — vagabond qui ressemble vaguement à Lupin"
+    ],
+    "lieux": ["Prison de la Santé", "Dépôt et Palais de justice, Paris", "Rues de Paris"],
+    "identites": ["Désiré Baudru"],
+    "themes": ["évasion", "transformation physique", "procès", "sosie", "suggestion"],
+    "enigme": "Lupin ne s’évade pas : il se fait libérer. Il modifie son visage (paraffine, acide pyrogallique, suc de chélidoine) et fait passer une nuit au Dépôt au vrai Baudru pour accréditer l’idée d’une substitution.",
+    "citation": {"texte": "J’ai pensé que celui qui aurait un jour l’honneur de s’appeler Arsène Lupin, devait se soustraire aux lois ordinaires de l’apparence et de l’identité.", "source": "L’Évasion d’Arsène Lupin, explication finale à Ganimard"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "mysterieux-voyageur",
+    "titre": "Le Mystérieux Voyageur",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 13, 15 février 1906",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 4,
+    "epoque": "Peu après l’évasion",
+    "accroche": "Dans un compartiment de l’express de Rouen, Arsène Lupin se fait dévaliser comme le premier bourgeois venu.",
+    "resume": [
+      "Lupin, qui voyage vers Rouen sous le nom de Guillaume Berlat, partage son compartiment avec une dame inquiète, Mme Renaud : on dit qu’Arsène Lupin est dans le train. Un troisième voyageur monte en marche. Pendant que Lupin somnole, l’homme se jette sur lui, le ligote, le bâillonne, lui prend son portefeuille, rafle la sacoche de bijoux de la dame et saute avant Rouen. Situation cocasse et périlleuse : la police qui attend en gare cherche Lupin, et Mme Renaud jure que c’est le fuyard.",
+      "Le faux Berlat offre alors ses services. Il emmène dans son automobile, une trente-cinq chevaux Moreau-Lepton, deux agents de la Sûreté, Massol et Delivet, et mène la chasse à travers la campagne normande. Près de Buchy, il rejoint seul le bandit dans un bois, l’assomme, reprend son bien et découvre son nom : Pierre Onfrey, l’assassin de la rue Lafontaine. Il laisse sur place la sacoche, deux cents francs pour ses « bons collègues » et le criminel, puis regagne Paris. Le lendemain, L’Écho de France raconte l’arrestation d’Onfrey par Arsène Lupin."
+    ],
+    "personnages": [
+      "Arsène Lupin — voyageur dévalisé, sous le nom de Guillaume Berlat",
+      "Pierre Onfrey — assassin en fuite",
+      "Mme Renaud — femme du sous-directeur des services pénitentiaires",
+      "Honoré Massol et Gaston Delivet — agents de la Sûreté"
+    ],
+    "lieux": ["Train Paris – Rouen", "Gare de Rouen", "Darnétal", "Environs de Buchy"],
+    "identites": ["Guillaume Berlat"],
+    "themes": ["train", "poursuite en automobile", "voleur volé", "quiproquo", "publicité"],
+    "enigme": "Pas de chiffre ici, mais un renversement : le voleur, pris pour sa propre victime, conduit lui-même la police sur la piste du faux « Arsène Lupin ».",
+    "citation": {"texte": "Arsène Lupin à ses bons collègues Honoré Massol et Gaston Delivet, en témoignage de reconnaissance.", "source": "Le Mystérieux Voyageur, carte laissée dans la masure"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "collier-de-la-reine",
+    "titre": "Le Collier de la reine",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 15, 15 avril 1906",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 5,
+    "epoque": "Enfance de Lupin (il a six ans), puis une vingtaine d’années plus tard",
+    "accroche": "Un collier légendaire disparaît d’un cabinet fermé de l’intérieur ; vingt ans après, un invité explique en souriant comment on s’y est pris.",
+    "resume": [
+      "Les Dreux-Soubise possèdent le fameux collier de l’affaire du Cardinal, que la comtesse porte aux grandes soirées. Une nuit, l’écrin, rangé dans un cabinet attenant à la chambre et verrouillé, s’évanouit. La seule ouverture donne sur une courette : fenêtre close, aucune trace. On soupçonne Henriette, une amie de couvent déchue que la comtesse héberge comme une domestique avec son petit garçon, Raoul. Rien n’est prouvé ; elle est chassée. Pendant six ans, jusqu’à sa mort, elle reçoit par la poste de mystérieux billets de banque.",
+      "Bien plus tard, à un déjeuner chez le comte, le chevalier Floriani, connu en Sicile, s’amuse à reconstituer le vol : une planche jetée depuis la cuisine d’en face, un vasistas au-dessus de la fenêtre, trop étroit pour un homme, pas pour un enfant. Le coupable, c’est le fils d’Henriette, qui voulait secourir sa mère. Le malaise grandit : Floriani parle de lui-même. La comtesse, piquée, soutient que, pierres vraies ou fausses, le collier reste la gloire de sa maison. Quatre jours plus tard, elle trouve l’écrin sur sa table ; L’Écho de France annonce qu’Arsène Lupin a restitué le bijou."
+    ],
+    "personnages": [
+      "Arsène Lupin — enfant sous le prénom de Raoul, puis chevalier Floriani",
+      "Comte et comtesse de Dreux-Soubise — propriétaires du collier",
+      "Henriette — mère de Raoul, humiliée et renvoyée",
+      "M. Valorbe — commissaire chargé de l’enquête"
+    ],
+    "lieux": ["Hôtel de Dreux-Soubise, faubourg Saint-Germain, Paris"],
+    "identites": ["Chevalier Floriani"],
+    "themes": ["enfance de Lupin", "chambre close", "bijou historique", "humiliation sociale", "restitution"],
+    "enigme": "Le voleur est passé par le vasistas du cabinet, accessible grâce à une planche posée entre la cuisine et le rebord de la fenêtre : seul un enfant de six ans pouvait s’y glisser.",
+    "citation": {"texte": "Prendre le Collier de la Reine à six ans, le célèbre collier que convoitait Marie-Antoinette !", "source": "Le Collier de la reine, le comte à Floriani"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "sept-de-coeur",
+    "titre": "Le Sept de cœur",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 28, 15 mai 1907",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 6,
+    "epoque": "L’intrusion a lieu dans la nuit du 22 au 23 juin",
+    "accroche": "Une carte à jouer percée de sept trous, un suicidé dans un salon de Neuilly : c’est ainsi que le narrateur rencontre celui dont il deviendra le biographe.",
+    "resume": [
+      "Le narrateur loue depuis peu un pavillon au 102, boulevard Maillot, à Neuilly. Une nuit, un billet lui ordonne de ne pas bouger ; il entend un vacarme dans son salon et, au matin, ne constate aucun vol. Il ramasse seulement un sept de cœur dont chaque point est percé d’un trou. Peu après, un inconnu, Étienne Varin, vient se tuer dans ce même salon. Des articles signés Salvator dévoilent l’arrière-plan : l’ingénieur Louis Lacombe, ancien locataire, a disparu dix ans plus tôt avec les plans d’un sous-marin, que les frères Varin ont vendus à l’étranger sous le nom de Sept-de-cœur. Le banquier Andermatt, qui finançait Lacombe, se tait : les Varin détiennent des lettres de sa femme.",
+      "Jean Daspry, ami du narrateur, démêle tout. Devant Alfred Varin et Andermatt, il applique la carte sur la mosaïque murale et ouvre le coffre caché ; il obtient le dernier document de Lacombe, les lettres, et l’argent du banquier. Le squelette de l’ingénieur est exhumé du jardin. Daspry se nomme : Arsène Lupin. À Mme Andermatt, il rend ses vraies lettres — le mari n’a emporté que des copies arrangées."
+    ],
+    "personnages": [
+      "Le narrateur — locataire du pavillon, futur historiographe",
+      "Arsène Lupin — sous le nom de Jean Daspry, et sous la signature de Salvator",
+      "Étienne et Alfred Varin — maîtres chanteurs et espions",
+      "Louis Lacombe — ingénieur assassiné",
+      "Georges Andermatt et sa femme — banquier et épouse compromise"
+    ],
+    "lieux": ["102, boulevard Maillot, Neuilly", "Paris"],
+    "identites": ["Jean Daspry", "Salvator"],
+    "themes": ["espionnage", "coffre secret", "sous-marin", "chantage", "rencontre du narrateur"],
+    "enigme": "Le sept de cœur sert de gabarit : appliqué contre la garde du glaive du vieux roi en mosaïque, il indique, par ses sept trous, les sept petites pierres à enfoncer au poinçon. Une seconde manœuvre ouvre un petit coffre logé dans la porte du premier.",
+    "citation": {"texte": "Ah ! çà, t’imaginais-tu qu’un M. Durand ou Dupont aurait pu monter toute cette belle affaire ?", "source": "Le Sept de cœur, Lupin à Varin"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "coffre-fort-imbert",
+    "titre": "Le Coffre-fort de madame Imbert",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 16, 15 mai 1906",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 7,
+    "epoque": "Débuts de Lupin",
+    "accroche": "L’une des toutes premières affaires de Lupin — et celle dont il se vante le moins.",
+    "resume": [
+      "Une nuit, le long des fortifications, un jeune homme pauvre sauve d’une agression le riche Ludovic Imbert. L’attaque était arrangée : le sauveteur, Arsène Lupin, convoite depuis six mois le coffre-fort des Imbert, où dormiraient les millions de l’héritage Brawford, auxquels le couple jure ne pouvoir toucher sans tout perdre. Reconnaissants, Ludovic et sa femme Gervaise le nomment secrétaire, à cent cinquante francs par mois, et lui donnent une chambre juste au-dessus du bureau. Étrange emploi : aucun travail, des domestiques qui ignorent son nom, des maîtres qui le tiennent à l’écart. Peu lui importe. Un soir, il descend par la fenêtre, neutralise Ludovic sans se faire voir et vide le coffre avec un complice.",
+      "Le lendemain, les Imbert ont disparu, laissant un passif colossal. Lupin découvre qu’il a été joué de bout en bout : les titres sont faux, et ce sauvage qu’on montrait de loin aux prêteurs, c’était lui, présenté comme l’un des héritiers Brawford. Comble de l’ironie, la bonne Gervaise lui avait emprunté quinze cents francs, toutes ses économies, « pour ses pauvres »."
+    ],
+    "personnages": [
+      "Arsène Lupin — débutant, secrétaire des Imbert",
+      "Ludovic Imbert — faux millionnaire",
+      "Gervaise Imbert — son épouse, aimable et redoutable",
+      "Le complice de Lupin — faux agresseur du premier soir"
+    ],
+    "lieux": ["Hôtel Imbert, Paris", "Montmartre", "Les fortifications"],
+    "identites": [],
+    "themes": ["escroquerie", "voleur volé", "débuts de Lupin", "faux héritage", "coffre-fort"],
+    "enigme": "Le coffre ne contient que du papier : l’héritage Brawford est une fiction, et Lupin, sans le savoir, a servi de figurant en jouant le rôle d’André Brawford auprès des créanciers.",
+    "citation": {"texte": "Mon cher, à l’heure actuelle, Gervaise Imbert me doit quinze cents francs !", "source": "Le Coffre-fort de madame Imbert, confidence finale"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "perle-noire",
+    "titre": "La Perle noire",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 18, 15 juillet 1906",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 8,
+    "epoque": "",
+    "accroche": "Venu voler une perle, Lupin trébuche dans le noir sur le cadavre de sa propriétaire.",
+    "resume": [
+      "Une nuit, Lupin s’introduit au 9 de l’avenue Hoche, chez la comtesse d’Andillot, ancienne cantatrice ruinée qui n’a gardé de ses parures qu’une perle noire sans prix. Dans la chambre, il découvre la comtesse assassinée ; la perle n’est plus dans sa cachette. Il reste quarante minutes sur place, réfléchit, arrange les lieux et s’en va. La police arrête bientôt le domestique Victor Danègre : un bouton de son gilet a été retrouvé près du corps. Mais l’arme manque, la clef manque, la porte était fermée à double tour ; faute de preuves, les jurés l’acquittent.",
+      "À sa sortie de prison, après six mois de cellule, Danègre, rongé par l’angoisse, est abordé par un certain Grimaudan, ex-inspecteur de la Sûreté, qui lui décrit son crime dans le moindre détail et lui réclame la perle au nom de l’héritière. Brisé, l’assassin le conduit boulevard de Courcelles et déterre le bijou entre deux pavés. Grimaudan, c’est Lupin : il avait laissé le bouton pour faire arrêter le coupable, emporté le couteau et la clef pour le faire acquitter, et compté sur la peur pour le reste."
+    ],
+    "personnages": [
+      "Arsène Lupin — cambrioleur devenu enquêteur",
+      "Léontine Zalti, comtesse d’Andillot — la victime",
+      "Victor Danègre — domestique et meurtrier",
+      "Mlle de Sinclèves — cousine et héritière",
+      "M. Dudouis — chef de la Sûreté"
+    ],
+    "lieux": ["9, avenue Hoche, Paris", "Boulevard de Courcelles", "Montmartre"],
+    "identites": ["Grimaudan"],
+    "themes": ["meurtre", "preuves manipulées", "bluff", "bijou", "acquittement"],
+    "enigme": "Lupin règle lui-même le dosage des indices — un bouton laissé, un couteau et une clef retirés — pour obtenir une arrestation puis un acquittement. La perle était enfouie à dix centimètres dans le sable, entre le douzième et le treizième pavé.",
+    "citation": {"texte": "Il eût été de la dernière immoralité que la perle noire lui restât.", "source": "La Perle noire, épilogue"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "herlock-sholmes-arrive-trop-tard",
+    "titre": "Herlock Sholmès arrive trop tard",
+    "annee": 1907,
+    "prepublication": "Je sais tout, nº 17, 15 juin 1906 (sous le titre « Sherlock Holmes arrive trop tard »)",
+    "genre": "nouvelle",
+    "recueil": "gentleman-cambrioleur",
+    "ordre": 9,
+    "epoque": "",
+    "accroche": "Un château normand, un souterrain que deux rois ont connu, et le plus célèbre détective d’Angleterre attendu pour le lendemain.",
+    "resume": [
+      "Au château de Thibermesnil, près de Dieppe, le banquier Georges Devanne reçoit des officiers et un peintre de marines, Horace Velmont, dont on plaisante la ressemblance avec Lupin. Devanne s’inquiète : on lui a volé la Chronique du château, qui décrit un souterrain secret, et l’exemplaire de la Bibliothèque nationale a disparu aussi. Il a donc appelé Herlock Sholmès, qui arrive demain. On ne possède que deux indices : une phrase transmise par Sully et une note de Louis XVI. Dans la nuit, Velmont entre par le souterrain et fait déménager les collections. Mais il se heurte à une invitée arrivée le soir même : miss Nelly, la passagère de La Provence. Sous son regard, il promet de tout rendre.",
+      "Le lendemain à trois heures, deux fourgons militaires rapportent les meubles. Sur la route, Lupin croise un Anglais qui le salue sans rien dire. Sholmès résout l’énigme en dix minutes et ressort par la chapelle, où attend l’automobile de Devanne, envoyée par « M. Velmont ». Sur la banquette, un paquet à son nom : sa propre montre, que Lupin lui avait subtilisée en le croisant. Le duel est ouvert."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom d’Horace Velmont, peintre",
+      "Georges Devanne — banquier, châtelain de Thibermesnil",
+      "Miss Nelly Underdown — retrouvée par hasard",
+      "Herlock Sholmès — détective anglais",
+      "L’abbé Gélis — curé érudit"
+    ],
+    "lieux": ["Château de Thibermesnil (Seine-Inférieure)", "Dieppe"],
+    "identites": ["Horace Velmont"],
+    "themes": ["souterrain", "cryptogramme", "secret des rois", "duel Lupin-Sholmès", "restitution"],
+    "enigme": "« La hache tournoie dans l’air qui frémit, mais l’aile s’ouvre » et la note « Thibermesnil : 2-6-12 » désignent la 2e, la 6e et la 12e lettre du mot gravé sur la bibliothèque : on fait tourner l’H, on remue l’R, l’L s’ouvre, et le panneau pivote.",
+    "citation": {"texte": "La hache tournoie dans l’air qui frémit, mais l’aile s’ouvre, et l’on va jusqu’à Dieu.", "source": "Herlock Sholmès arrive trop tard, phrase attribuée à Sully"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin,_gentleman-cambrioleur"
+    ]
+  },
+  {
+    "id": "contre-herlock-sholmes",
+    "titre": "Arsène Lupin contre Herlock Sholmès",
+    "annee": 1908,
+    "prepublication": "Je sais tout, à partir du 15 novembre 1906, sous le surtitre « Les Nouvelles Aventures d’Arsène Lupin »",
+    "genre": "recueil",
+    "recueil": null,
+    "ordre": 2,
+    "epoque": "",
+    "accroche": "Le cambrioleur français face au détective anglais : deux manches, et bien malin qui dira lequel a gagné.",
+    "resume": [
+      "La dernière nouvelle du premier recueil avait fait se croiser Lupin et le grand détective d’outre-Manche. Leblanc leur offre ici un affrontement en règle, publié en volume chez Lafitte le 10 février 1908 puis remanié en 1914. Conan Doyle ayant peu goûté l’emprunt, Sherlock Holmes est devenu Herlock Sholmès, flanqué d’un Wilson aussi dévoué que malchanceux.",
+      "Le livre réunit un court roman et une longue nouvelle. Le ton est à la comédie : Lupin s’amuse, Sholmès s’obstine, Ganimard court derrière eux. Mais l’Anglais n’est pas un faire-valoir. Il retrouve ce qu’on l’a chargé de retrouver, et Lupin ne lui échappe que d’un cheveu. Entre les deux hommes naît une estime de duellistes, chacun restant, comme le dit Lupin, de son côté du fossé."
+    ],
+    "personnages": [
+      "Arsène Lupin — cambrioleur",
+      "Herlock Sholmès — détective anglais",
+      "Wilson — ami et confident de Sholmès",
+      "Ganimard — inspecteur principal de la Sûreté"
+    ],
+    "lieux": ["Paris", "Versailles", "La Manche, entre Calais et Douvres"],
+    "identites": ["Maxime Bermond", "Félix Davey"],
+    "themes": ["duel de détectives", "parodie", "maisons truquées", "rivalité franco-anglaise"],
+    "enigme": "Deux problèmes de méthode : relier des affaires sans rapport apparent par un détail commun, puis reconstituer un message à partir de lettres découpées dans un album d’enfant.",
+    "citation": null,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès",
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès_(1914)/Texte_entier"
+    ]
+  },
+  {
+    "id": "dame-blonde",
+    "titre": "La Dame blonde",
+    "annee": 1908,
+    "prepublication": "Je sais tout, du 15 novembre 1906 au 15 avril 1907",
+    "genre": "roman",
+    "recueil": "contre-herlock-sholmes",
+    "ordre": 1,
+    "epoque": "L’affaire commence un 8 décembre",
+    "accroche": "Un billet de loterie, un général assassiné, un diamant bleu : trois affaires, et chaque fois la même silhouette de femme blonde.",
+    "resume": [
+      "Le 8 décembre, M. Gerbois, professeur de mathématiques à Versailles, achète chez un brocanteur un petit secrétaire d’acajou pour sa fille Suzanne. Le meuble est volé le jour même. Or Gerbois y avait oublié un billet de loterie, le numéro 514, série 23, qui gagne un million. Arsène Lupin détient le billet et propose le partage ; le professeur refuse, sa fille disparaît, il cède. Le rendez-vous a lieu chez l’avocat Detinan : Ganimard cerne l’immeuble, mais Lupin et une dame blonde se volatilisent. On fouille la maison de la cave aux combles : rien. Le million, lui, est partagé, et Suzanne rendue à son père.",
+      "Peu après, le vieux baron d’Hautrec est poignardé chez lui ; sa demoiselle de compagnie, Antoinette Bréhat, une blonde, a disparu, et le fameux diamant bleu est resté à son doigt. La bague, mise aux enchères, est adjugée à la comtesse de Crozon contre le financier Herschmann, puis volée au château de Crozon. On la retrouve dans un flacon du consul Bleichen : c’est une copie. Ganimard soupçonne partout la Dame blonde et Lupin. Les victimes appellent Herlock Sholmès.",
+      "L’Anglais débarque avec Wilson et dîne, dès le premier soir, en face de Lupin : ils se donnent dix jours. Sholmès essuie d’abord des revers — une nuit enfermé dans une maison vide, Wilson le bras cassé — puis trouve le fil : tous les immeubles où Lupin disparaît ont été construits ou aménagés par le même architecte, Lucien Destange. Il se fait engager chez lui sous le nom de Stickmann et identifie la Dame blonde : Clotilde Destange, la fille de l’architecte, qui aime Lupin, reçu dans la maison sous le nom de Maxime Bermond. C’est elle qui, surprise par le baron, l’a tué dans un geste d’affolement.",
+      "Lupin fait enlever Sholmès et l’expédie vers l’Angleterre à bord de L’Hirondelle. Le détective revient plus vite que prévu et le surprend rue Crevaux, où il déménage sous le nom de Félix Davey. Marché conclu : le vrai diamant contre la liberté de Clotilde. Ganimard arrête Lupin… qui s’envole par un ascenseur truqué. À la gare du Nord, l’homme d’équipe qui porte les valises des deux Anglais leur souhaite bon voyage : c’est lui."
+    ],
+    "personnages": [
+      "Arsène Lupin — alias Maxime Bermond, alias Félix Davey",
+      "Herlock Sholmès — détective anglais",
+      "Wilson — son compagnon",
+      "Clotilde Destange — la Dame blonde",
+      "Lucien Destange — architecte",
+      "M. Gerbois et sa fille Suzanne — le professeur au billet gagnant",
+      "Baron d’Hautrec — possesseur du diamant bleu",
+      "Comte et comtesse de Crozon — acquéreurs de la bague",
+      "Ganimard — inspecteur principal"
+    ],
+    "lieux": ["Versailles", "Paris (avenue Henri-Martin, rue Chalgrin, rue Crevaux)", "Château de Crozon", "Gare du Nord"],
+    "identites": ["Maxime Bermond", "Félix Davey"],
+    "themes": ["duel Lupin-Sholmès", "maisons truquées", "diamant", "loterie", "amour complice"],
+    "enigme": "Le point commun des disparitions : des immeubles signés « Destange, architecte », dotés de passages secrets (cheminées à escalier, ascenseur montant au-delà du dernier étage). Le diamant retrouvé dans la poudre de savon du consul était un faux glissé là par la Dame blonde.",
+    "citation": {"texte": "Comme adresse : Lupin, Paris… C’est suffisant… Inutile d’affranchir…", "source": "La Dame blonde, chapitre VI, « La seconde arrestation d’Arsène Lupin »"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès_(1914)/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès"
+    ]
+  },
+  {
+    "id": "lampe-juive",
+    "titre": "La Lampe juive",
+    "annee": 1908,
+    "prepublication": "Je sais tout, deux livraisons en 1907 (15 juillet et 15 août selon Wikipédia ; date à confirmer)",
+    "genre": "nouvelle",
+    "recueil": "contre-herlock-sholmes",
+    "ordre": 2,
+    "epoque": "Juin (l’enterrement de Bresson est annoncé pour le jeudi 25 juin)",
+    "accroche": "Lupin écrit à Sholmès pour le supplier de ne pas se mêler d’une affaire. L’Anglais y voit une raison de plus pour traverser la Manche.",
+    "resume": [
+      "Herlock Sholmès reçoit le même jour deux lettres : le baron Victor d’Imblevalle l’appelle à Paris pour un vol, et Arsène Lupin le prie instamment de rester chez lui. Il part. Rue Murillo, face au parc Monceau, on a dérobé une lampe juive sans grande valeur, mais qui servait de cachette à un bijou ancien, une chimère d’or sertie de rubis et d’émeraudes. Sholmès flaire une complicité intérieure. Dans un album d’enfant, il remarque des lettres découpées et reconstitue un message. Les indices convergent vers Alice Demun, l’institutrice des fillettes, et vers un nommé Bresson, qui jette un paquet dans la Seine avant de se tuer. Sur le fleuve, Lupin, en barque, nargue le détective et disparaît dans l’eau sous une balle.",
+      "Sholmès rapporte la lampe et accuse Alice devant le baron. Elle se tait. Trop tard, il comprend : la baronne, compromise par des lettres, était la proie du maître chanteur Bresson ; pour la sauver, Alice avait appelé Lupin et simulé le vol. Le ménage est brisé. Sur le bateau de Douvres, Sholmès retrouve Lupin et la jeune fille ; il renonce à les livrer."
+    ],
+    "personnages": [
+      "Herlock Sholmès — détective anglais",
+      "Wilson — son ami, blessé une fois de plus",
+      "Arsène Lupin — pour une fois du côté des victimes",
+      "Baron Victor d’Imblevalle et la baronne — les volés",
+      "Alice Demun — institutrice, alliée de Lupin",
+      "Bresson — maître chanteur",
+      "Ganimard — inspecteur principal"
+    ],
+    "lieux": ["18, rue Murillo et parc Monceau, Paris", "Bords de Seine", "Steamer Ville-de-Londres, entre Calais et Douvres"],
+    "identites": [],
+    "themes": ["duel Lupin-Sholmès", "chantage", "message découpé", "faux vol", "victoire amère"],
+    "enigme": "Dans l’alphabet illustré manquent le mot « samedi » et les caractères CDEHNOPRZ — 237. Sholmès rétablit « REPOND.Z — CH — 237 » : fixer le jour au samedi et répondre à une adresse chiffrée. La lampe elle-même contient une cachette à bijou.",
+    "citation": {"texte": "Toujours vous serez Herlock Sholmès, détective, et moi Arsène Lupin, cambrioleur.", "source": "La Lampe juive, chapitre II"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès_(1914)/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin_contre_Herlock_Sholmès"
+    ]
+  },
+  {
+    "id": "arsene-lupin-piece",
+    "titre": "Arsène Lupin",
+    "annee": 1908,
+    "prepublication": "Créée le 28 octobre 1908 au théâtre de l’Athénée ; texte publié dans L’Illustration théâtrale en mars 1909",
+    "genre": "theatre",
+    "recueil": null,
+    "ordre": 3,
+    "epoque": "",
+    "accroche": "Un duc revenu du pôle Sud, une fiancée trop riche, une lectrice russe aux doigts trop légers — et Lupin qui annonce l’heure de son prochain vol.",
+    "resume": [
+      "Pièce en quatre actes écrite avec Francis de Croisset, elle offre à André Brulé le rôle qui fixera pour longtemps la silhouette de Lupin : l’élégance, l’insolence, la blague au bord du gouffre.",
+      "Acte I. Au château de Charmerace, en Bretagne, Germaine Gournay-Martin, fille d’un millionnaire collectionneur, prépare son mariage avec l’ancien propriétaire des lieux, le duc de Charmerace, rentré d’une expédition au pôle Sud après sept ans d’absence. Autour d’elle, sa demoiselle de compagnie, Sonia Kritchnoff, que le duc regarde beaucoup. Trois ans plus tôt, Lupin a déjà pillé les collections Gournay-Martin, au nez d’un inspecteur Guerchard qui n’était autre que lui-même. Arrivent de prétendus acheteurs d’automobile, les Charolais, qui filent avec les voitures ; une lettre de Lupin annonce qu’il prendra à Paris les tableaux et le diadème de la princesse de Lamballe.",
+      "Acte II. À Paris, l’hôtel Gournay-Martin a été vidé dans la nuit. Le juge d’instruction s’égare ; l’inspecteur Guerchard, vieil ennemi de Lupin, observe et découvre que les voleurs sont passés par la cheminée, depuis l’hôtel voisin. Le diadème, lui, n’était pas dans le coffre fracturé : il est sauf. La femme de charge, Victoire, est suspecte. Guerchard s’intéresse aussi à Sonia, qui a dérobé un pendentif, et au duc, qui la protège et la fait échapper.",
+      "Acte III. Lupin a promis de prendre le diadème avant minuit. Guerchard monte la garde et ne quitte pas le duc, dont il a deviné le secret sans pouvoir le prouver. Le face-à-face est un duel d’insolence. Aux douze coups, bousculade : le policier croit tenir le joyau, mais on lui a laissé un faux. Le duc sort, le vrai sous son paletot.",
+      "Acte IV. Au petit matin, Lupin rentre chez lui épuisé, où Victoire — sa vieille nourrice — et les Charolais l’attendent. Guerchard arrive et abat sa carte : Sonia est arrêtée. Lupin se livre en échange de sa liberté et tend les poignets. Sonia apprend qui il est et l’aime quand même. Alors il se défait des menottes, brandit une bombe, récupère ses papiers, enferme Guerchard dans l’ascenseur truqué, prend son pardessus et son chapeau, et s’en va, avec Sonia et Victoire, dans l’automobile du policier, en jurant qu’il ne volera plus."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom du duc de Charmerace",
+      "Guerchard — inspecteur principal de la Sûreté",
+      "Sonia Kritchnoff — demoiselle de compagnie, voleuse par misère",
+      "Germaine Gournay-Martin — fiancée du duc",
+      "Gournay-Martin — millionnaire et collectionneur",
+      "Victoire — femme de charge, ancienne nourrice de Lupin",
+      "Charolais père et fils — complices",
+      "Le juge d’instruction — magistrat content de lui"
+    ],
+    "lieux": ["Château de Charmerace (Bretagne)", "Hôtel Gournay-Martin, Paris", "Appartement de Lupin, Paris"],
+    "identites": ["Jacques, duc de Charmerace"],
+    "themes": ["théâtre", "vol annoncé", "double identité", "amour rédempteur", "duel avec la police"],
+    "enigme": "Le vol annoncé « avant minuit » s’accomplit sous les yeux du policier par simple substitution : Guerchard se jette sur un diadème faux pendant que le duc emporte le vrai. Au dernier acte, une bibliothèque coulissante masque un ascenseur secret.",
+    "citation": {"texte": "Vous connaissez ça, les enfants ?… Une bombe !", "source": "Arsène Lupin, acte IV, scène VII"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_(pièce_de_théâtre)",
+      "https://fr.wikisource.org/wiki/Arsène_Lupin_(pièce_de_théâtre)/Acte_IV",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin_(pièce_de_théâtre)"
+    ]
+  },
+  {
+    "id": "aiguille-creuse",
+    "titre": "L’Aiguille creuse",
+    "annee": 1909,
+    "prepublication": "Je sais tout, du 15 novembre 1908 au 15 mai 1909",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 4,
+    "epoque": "L’affaire d’Ambrumésy éclate une nuit de la fin avril",
+    "accroche": "Un lycéen de dix-sept ans tient tête à Lupin et remonte, de chiffre en chiffre, jusqu’au secret le mieux gardé des rois de France.",
+    "resume": [
+      "Une nuit, au château d’Ambrumésy, près de Dieppe, Raymonde de Saint-Véran et sa cousine Suzanne de Gesvres surprennent des cambrioleurs. Le secrétaire Jean Daval est tué ; Raymonde tire sur un homme qui s’effondre dans les ruines du cloître et qu’on ne retrouve pas. Rien, en apparence, n’a été volé. Un jeune curieux se glisse dans l’enquête : Isidore Beautrelet, élève de rhétorique au lycée Janson-de-Sailly. Il démontre au juge Filleul que les quatre Rubens du salon ont été remplacés par des copies, que les sculptures de la chapelle ne sont plus que des moulages de plâtre, et que le blessé, Arsène Lupin, se cache dans une crypte. Raymonde est enlevée ; on découvre un cadavre méconnaissable, et le monde croit Lupin mort.",
+      "Beautrelet, lui, n’y croit pas. Il possède un papier ramassé sur les lieux, couvert de chiffres et de points, où il lit deux mots : « aiguille creuse ». Lupin vient en personne lui ordonner de se taire : Ganimard et Herlock Sholmès ont déjà été enlevés, et le père du jeune homme le sera aussi. Beautrelet parle quand même. Son père disparaît ; il le retrouve, avec Raymonde, dans un château des bords de la Creuse appelé l’Aiguille, grâce à l’aide du propriétaire, Louis Valméras, qui épouse bientôt la jeune fille.",
+      "Fausse victoire. Une lettre de l’académicien Massiban révèle qu’il existe un secret d’État transmis de roi en roi, et que le château de la Creuse n’est qu’un leurre voulu par Louis XIV. Massiban, c’est Lupin ; Valméras aussi. Beautrelet reprend le document et suit la côte normande jusqu’à Étretat. L’aiguille, c’est le grand obélisque de craie dressé dans la mer : il est creux. Depuis César, les maîtres du pays y ont eu leur forteresse, les rois de France leur trésor, et Lupin, dernier héritier, ses collections.",
+      "Le cryptogramme résolu, Beautrelet entre par l’ancien fort de Fréfossé, suivi de Ganimard et de ses hommes, tandis que des torpilleurs bloquent la mer. Lupin les attend au sommet, fait les honneurs de ses salles — les vrais tableaux des musées, le coffre des pierreries royales — et annonce qu’il abandonne tout par amour pour Raymonde ; il lègue l’Aiguille à la France. Puis il s’échappe en sous-marin, emmenant Beautrelet. À la ferme où sa femme l’attend, Herlock Sholmès tient en otage la vieille Victoire. Un coup de feu part ; Raymonde se jette devant Lupin et meurt. Il emporte son corps vers la mer."
+    ],
+    "personnages": [
+      "Arsène Lupin — maître de l’Aiguille, alias Louis Valméras",
+      "Isidore Beautrelet — lycéen et détective amateur",
+      "Raymonde de Saint-Véran — nièce du comte de Gesvres, aimée de Lupin",
+      "Comte de Gesvres et sa fille Suzanne — châtelains d’Ambrumésy",
+      "M. Filleul — juge d’instruction",
+      "Ganimard — inspecteur principal",
+      "Herlock Sholmès — détective anglais",
+      "Victoire — vieille nourrice de Lupin",
+      "Le père de Beautrelet — otage"
+    ],
+    "lieux": ["Château d’Ambrumésy (près de Dieppe)", "Lycée Janson-de-Sailly, Paris", "Château de l’Aiguille, bords de la Creuse (Crozant)", "Étretat : porte d’Aval, chambre des Demoiselles, fort de Fréfossé, l’Aiguille", "Ferme de la Neuvillette"],
+    "identites": ["Étienne de Vaudreix", "Louis Valméras", "M. Massiban"],
+    "themes": ["cryptogramme", "trésor des rois de France", "Étretat", "secret d’État", "souterrain", "amour tragique"],
+    "enigme": "Le document remplace les voyelles par des chiffres (1 = a, 2 = e…) et les consonnes par des points. Beautrelet y lit : « En aval d’Étretat — La chambre des Demoiselles — Sous le fort de Fréfossé — L’Aiguille creuse ». Une ligne à part (D, F, le nombre 19, une croix) donne la marche à suivre : debout sur les lettres D et F gravées dans la grotte, viser le mur du fort ; à 19 toises, une brique marquée d’une croix ouvre le passage.",
+    "citation": {"texte": "Arsène Lupin lègue à la France tous les trésors de l’Aiguille creuse…", "source": "L’Aiguille creuse, chapitre X, « Le trésor des rois de France »"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Aiguille_creuse",
+      "https://fr.wikisource.org/wiki/L’Aiguille_creuse/IX",
+      "https://fr.wikisource.org/wiki/L’Aiguille_creuse/X",
+      "https://fr.wikipedia.org/wiki/L'Aiguille_creuse"
+    ]
+  },
+  {
+    "id": "huit-cent-treize",
+    "titre": "813",
+    "annee": 1910,
+    "prepublication": "Le Journal, du 5 mars au 24 mai 1910",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 5,
+    "epoque": "",
+    "accroche": "Un roi du diamant assassiné, la carte de Lupin sur le cadavre, et pour tout indice trois chiffres : le plus noir des romans du cycle.",
+    "resume": [
+      "Publié en feuilleton dans Le Journal puis en un fort volume chez Lafitte en juin 1910, le roman a été scindé en 1917 en deux tomes au texte retouché dans un sens antiallemand : La Double Vie d’Arsène Lupin (d’abord paru sous le simple titre 813) et Les Trois Crimes d’Arsène Lupin.",
+      "Rudolf Kesselbach, multimillionnaire du Cap, descend au Palace-Hôtel avec un grand projet qui tient à un inconnu, Pierre Leduc. Lupin le ligote et le dépouille de ses papiers. Le lendemain, on le trouve poignardé, la carte de Lupin sur la poitrine ; son secrétaire Chapman et un garçon d’hôtel sont tués à leur tour. Indices : un étui à cigarettes marqué L. M. et une étiquette portant le nombre 813. Lupin proteste : il vole, il ne tue pas. Le chef de la Sûreté, M. Lenormand, mène l’enquête, pendant qu’un grand seigneur russe, le prince Sernine, veille sur la veuve, Dolorès Kesselbach, et sur une jeune institutrice de Garches, Geneviève Ernemont. Le vrai Pierre Leduc étant mort, Sernine lui substitue un poète désespéré, Gérard Baupré. Car Leduc était l’héritier d’un grand-duché, Deux-Ponts-Veldenz, et qui le tient dispose d’un trône — et de lettres capables d’ébranler l’Europe.",
+      "En face, le baron Altenheim et un tueur invisible qui signe L. M. C’est lui qui dénonce le secret : Lenormand, Sernine et Lupin ne sont qu’un seul homme. Lupin est arrêté. À la Santé, il négocie avec le plus haut des visiteurs, l’Empereur d’Allemagne, qui veut ces lettres. Conduit au château de Veldenz, il perce l’énigme laissée par le dernier grand-duc ; mais la cachette est vide, L. M. est passé avant lui.",
+      "Libre, Lupin traque l’assassin. Altenheim meurt ; un certain Léon Massier, identifié comme Louis de Malreich, est condamné et guillotiné. Lupin croit toucher au but : marier Geneviève, qui est sa fille, au faux Leduc, et régner dans l’ombre. Une nuit, il saisit enfin la main armée du poignard : c’est Dolorès, née Malreich, « Lætitia » pour son mari, qui tuait pour devenir grande-duchesse. Il serre trop fort ; elle meurt. Baupré, qui l’aimait, se pend. Un innocent a été exécuté. Trois crimes. Lupin renonce à Geneviève, qui ne saura pas qui est son père. Il se jette dans la mer du haut des rochers de Capri, survit, et s’engage à la Légion étrangère sous le nom de don Luis Perenna."
+    ],
+    "personnages": [
+      "Arsène Lupin — alias M. Lenormand, alias prince Paul Sernine",
+      "Rudolf Kesselbach — le « roi du diamant », première victime",
+      "Dolorès Kesselbach — sa veuve",
+      "Geneviève Ernemont — jeune institutrice, fille de Lupin",
+      "Gérard Baupré — poète devenu « Pierre Leduc »",
+      "Baron Altenheim — aventurier, alias Ribeira",
+      "Louis de Malreich (Léon Massier) — l’homme noir, condamné à mort",
+      "Steinweg — vieil Allemand qui connaît le secret",
+      "L’Empereur d’Allemagne — interlocuteur de Lupin",
+      "Gourel et M. Weber — policiers de la Sûreté",
+      "Mme Ernemont (Victoire) — grand-mère adoptive de Geneviève"
+    ],
+    "lieux": ["Palace-Hôtel, Paris", "Garches", "Prison de la Santé", "Château de Veldenz (Moselle allemande)", "Château de Bruggen", "Capri", "Sidi-bel-Abbès"],
+    "identites": ["M. Lenormand, chef de la Sûreté", "Prince Paul Sernine", "Don Luis Perenna"],
+    "themes": ["double vie", "secret d’État", "cryptogramme", "politique européenne", "meurtrier invisible", "chute du héros"],
+    "enigme": "Le grand-duc mourant a laissé le mot inachevé « APOON » et le nombre 813. APOON n’est pas Apollon mais Napoléon : la salle où l’Empereur a couché, douzième de la galerie (8 + 1 + 3 = 12). Sur la vieille horloge de cette salle, les pointes des heures 8, 1 et 3 sont mobiles ; on les enfonce, l’horloge sonne douze coups et la cachette s’ouvre. Les initiales L. M. désignent Lætitia de Malreich.",
+    "citation": {"texte": "… don Luis Perenna, grand d’Espagne et Français de cœur, désire prendre du service dans la Légion Étrangère.", "source": "813, épilogue, « Le suicide »"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/813/Texte_entier",
+      "https://fr.wikisource.org/wiki/813",
+      "https://fr.wikipedia.org/wiki/813_(Arsène_Lupin)"
+    ]
+  },
+  {
+    "id": "aventure-arsene-lupin",
+    "titre": "Une aventure d’Arsène Lupin",
+    "annee": 1911,
+    "prepublication": "Créée le 15 septembre 1911 au music-hall La Cigale (Paris), jouée jusqu’au 15 octobre",
+    "genre": "theatre",
+    "recueil": null,
+    "ordre": 6,
+    "epoque": "Une nuit, vers deux heures du matin",
+    "accroche": "Un atelier de sculpteur, un collier caché dans un vase, la police dans l’escalier : Lupin a un acte pour s’en sortir.",
+    "resume": [
+      "Cette saynète en un acte, intercalée dans une revue de La Cigale, permet à André Brulé de reprendre le rôle qu’il avait créé à l’Athénée. Tout se passe dans l’atelier sans fenêtres du sculpteur Dimbleval, éclairé par une verrière.",
+      "Dimbleval et sa fille Marceline rentrent d’un bal. La jeune fille a l’impression d’avoir été suivie et n’aime pas porter le collier d’émeraudes dont son père est si fier — un bijou historique qu’il tient de la duchesse de Brèves, à qui il a prêté de l’argent. Un coup de téléphone de la Préfecture annonce qu’un cambriolage se prépare et que le sous-chef Marescot arrive avec six inspecteurs. Dimbleval glisse le collier dans un vase de fleurs et va se coucher.",
+      "Par la verrière descend un apache à barbe rousse : Lupin, aidé d’un complice resté sur le toit. Il force le secrétaire, trouve le tiroir vide, cherche, s’entête, met enfin la main sur le collier. Trop tard pour remonter : on sonne, la police envahit l’appartement, les issues sont gardées. Caché derrière un paravent, Lupin ôte sa barbe, se recoiffe et reparaît en homme du monde. Il surprend Marceline, lui joue l’amoureux timide qui l’aurait suivie depuis le bal et obtient d’elle la clef de l’escalier des modèles. Mais le geste de la jeune fille le touche : il avoue qu’il mentait et lui rend la clef. Quand Marescot le découvre, il se donne pour un explorateur de passage. Dimbleval flaire une intrigue amoureuse et veut régler l’affaire en famille ; Marceline est prête à se compromettre pour couvrir l’inconnu. Il refuse et se nomme.",
+      "Reste à sortir. Lupin pose le collier sur la table, tient la police en respect derrière la statue de Cupidon, puis se laisse arrêter. Les agents en uniforme venus en renfort sont ses hommes : ils ligotent Marescot et le sculpteur. Apprenant que le collier n’appartient pas vraiment à Dimbleval, Lupin le reprend dans sa poche, essuie en riant le coup de revolver du policier — un vaporisateur à parfum qu’il lui avait remis en guise d’arme — et s’en va. Dans la bagarre, le Cupidon se brise."
+    ],
+    "personnages": [
+      "Arsène Lupin — cambrioleur, entré en apache et reparti en gentleman",
+      "Marceline — fille du sculpteur",
+      "Dimbleval — sculpteur, cinquante-cinq ans",
+      "Marescot — sous-chef de la Sûreté",
+      "Jacob — le complice du toit"
+    ],
+    "lieux": ["Atelier du sculpteur Dimbleval, Paris"],
+    "identites": ["Horace Daubry, explorateur"],
+    "themes": ["théâtre", "cambriolage", "séduction", "faux agents", "collier"],
+    "enigme": "Double tour de scène : l’appel de la Préfecture fait cacher le collier à portée de main, et les agents en tenue appelés en renfort sont la « garde personnelle » de Lupin. L’arme qu’il remet au policier est un pistolet-vaporisateur.",
+    "citation": {"texte": "… la prison, ça ne dure qu’un temps, le temps d’entrer et de sortir.", "source": "Une aventure d’Arsène Lupin, dernière scène"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Une_aventure_d’Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Une_aventure_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "bouchon-de-cristal",
+    "titre": "Le Bouchon de cristal",
+    "annee": 1912,
+    "prepublication": "Le Journal, du 25 septembre au 9 novembre 1912",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 7,
+    "epoque": "",
+    "accroche": "Pour sauver un complice de la guillotine, Lupin doit trouver un bouchon de carafe — et affronter le seul adversaire qui l’ait jamais fait douter de lui.",
+    "resume": [
+      "Une nuit, Lupin cambriole la villa Marie-Thérèse, à Enghien, propriété du député Daubrecq. L’affaire tourne mal : le domestique Léonard est tué, la police arrive, et ses deux hommes, Gilbert et Vaucheray, sont pris. Avant d’être emmené, Gilbert lui glisse un objet qu’il cherchait en secret : un bouchon de cristal. On le vole à Lupin dans la nuit, chez lui. Il comprend qu’il s’est engagé sans le savoir dans une partie plus vaste.",
+      "Daubrecq est un maître chanteur. Il détient la « liste des vingt-sept » : les noms de parlementaires achetés dans l’affaire du canal des Deux-Mers, écrite sur un papier reconnaissable entre tous. Avec elle, il ruine, il pille, il fait la loi. Beaucoup la cherchent : Prasville, secrétaire général de la Préfecture, le marquis d’Albufex, et surtout Clarisse Mergy, veuve d’un député que Daubrecq a poussé au suicide. Elle a une raison de plus : Gilbert est son fils aîné, que Daubrecq a jadis perverti par vengeance d’amoureux éconduit. Or Gilbert et Vaucheray sont condamnés à mort. Seule la liste peut acheter leur grâce.",
+      "Lupin, sous divers noms, place sa nourrice Victoire comme cuisinière chez le député, fouille tout, échoue. Daubrecq le perce à jour, enlève le petit Jacques, second fils de Clarisse, et se joue de lui. Quand Albufex séquestre et fait torturer le député dans la forteresse de Mortepierre, Lupin escalade le donjon, le délivre contre promesse — et Daubrecq le précipite de l’échelle. Blessé, il perd des semaines. Une fausse piste l’entraîne ensuite jusqu’à San Remo, tandis qu’à Nice Daubrecq met à Clarisse le marché en main : elle, contre la vie de son fils.",
+      "Lupin surgit à temps, s’empare du député et trouve un bouchon de cristal dans un paquet de tabac. Sous le nom de M. Nicole, il porte la liste à Prasville : c’est un faux. Il ne reste qu’une nuit. À l’aube, devant la guillotine, des coups de feu partent d’une fenêtre : Vaucheray, le vrai meurtrier, est tué, l’exécution est remise. Lupin a enfin compris, à force de scruter le visage de son prisonnier, où se trouvait la cachette. Il remet à Prasville la liste authentique et le tient en respect par d’autres papiers compromettants. Gilbert est gracié, puis délivré au large de l’île de Ré, avant le départ pour le bagne ; il refera sa vie en Algérie. Daubrecq se fait sauter la cervelle. Clarisse, qui a laissé voir un instant qu’elle aimait Lupin, s’enfuit dès le lendemain."
+    ],
+    "personnages": [
+      "Arsène Lupin — alias Michel Beaumont, docteur Vernes, M. Nicole",
+      "Alexis Daubrecq — député, maître chanteur",
+      "Clarisse Mergy — veuve, mère de Gilbert et de Jacques",
+      "Gilbert — jeune complice de Lupin, condamné à mort",
+      "Vaucheray — complice brutal, meurtrier de Léonard",
+      "Prasville — secrétaire général de la Préfecture de police",
+      "Marquis d’Albufex — député compromis",
+      "Grognard et Le Ballu — hommes de Lupin",
+      "Victoire — nourrice de Lupin"
+    ],
+    "lieux": ["Villa Marie-Thérèse, Enghien", "Square Lamartine, Paris", "Forteresse de Mortepierre", "Nice et la Riviera", "Préfecture de police", "Prison de la Santé"],
+    "identites": ["Michel Beaumont", "Docteur Vernes", "M. Nicole"],
+    "themes": ["chantage politique", "cachette en évidence", "peine de mort", "scandale parlementaire", "échec et doute"],
+    "enigme": "Comme dans La Lettre volée de Poe, l’objet est sous les yeux de tous. Le bouchon du paquet de tabac maryland est un leurre ; le vrai « bouchon de cristal » est l’œil de verre que Daubrecq porte dans l’orbite gauche, creux, où est roulée la liste, authentifiée par une petite croix de Lorraine visible en transparence dans le papier.",
+    "citation": {"texte": "Clarisse… Clarisse… le jour où je serai las et désabusé, j’irai vous retrouver là-bas, dans la petite maison arabe…", "source": "Le Bouchon de cristal, chapitre XIII, dernières lignes"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Le_Bouchon_de_cristal/Texte_entier",
+      "https://fr.wikipedia.org/wiki/Le_Bouchon_de_cristal"
+    ]
+  },
+  {
+    "id": "confidences",
+    "titre": "Les Confidences d’Arsène Lupin",
+    "annee": 1913,
+    "prepublication": "Je sais tout, d’avril 1911 à février 1913",
+    "genre": "recueil",
+    "recueil": null,
+    "ordre": 8,
+    "epoque": "Aventures que Leblanc situe avant L’Aiguille creuse et 813",
+    "accroche": "Au coin du feu, Lupin raconte : neuf souvenirs où il gagne, où il perd, et où il lui arrive même de se faire berner.",
+    "resume": [
+      "Après la noirceur de 813, Maurice Leblanc revient à la forme brève et au ton léger des débuts. Les six premières nouvelles paraissent dans Je sais tout d’avril à septembre 1911 sous le surtitre du recueil ; trois autres, publiées en 1912 et 1913, les rejoignent dans le volume que Lafitte met en vente en juin 1913.",
+      "Le dispositif est celui de la conversation : Lupin se confie à son biographe, commente ses réussites, avoue ses gaffes. On le voit tour à tour déchiffreur d’énigmes, justicier, mari d’un jour, bienfaiteur mal récompensé. Ganimard y tient sa partie, tantôt dupe, tantôt presque vainqueur. La version anglaise du recueil compte un récit de plus, L’Homme à la peau de bique, publié en français bien plus tard."
+    ],
+    "personnages": [
+      "Arsène Lupin — conteur de ses propres exploits",
+      "Le narrateur — confident et biographe",
+      "Ganimard — inspecteur principal de la Sûreté",
+      "M. Dudouis — chef de la Sûreté"
+    ],
+    "lieux": ["Paris", "Normandie", "Bretagne"],
+    "identites": ["Horace Velmont", "Capitaine Janniot", "Paul Daubreuil", "Colonel Sparmiento", "Jacques d’Emboise"],
+    "themes": ["nouvelles", "énigmes", "confidence", "humour", "Lupin justicier"],
+    "enigme": "Neuf ressorts différents : message lumineux, bague escamotée, cadran solaire, écharpe à cachette, épouvantail habité…",
+    "citation": null,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin",
+      "https://fr.wikisource.org/wiki/Les_Confidences_d’Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "jeux-du-soleil",
+    "titre": "Les Jeux du soleil",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 75, 15 avril 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 1,
+    "epoque": "",
+    "accroche": "Sur la façade d’en face, un reflet de soleil danse. Lupin, allongé sur un divan, demande à son ami de compter.",
+    "resume": [
+      "Chez le narrateur, Lupin remarque un rayon de soleil qui clignote sur un mur voisin, renvoyé par un miroir. Il fait noter les séries d’éclats, puis traduire les nombres en lettres. Il en sort une phrase banale et truffée de fautes. Douze minutes plus tard, il a compris et se précipite : trop tard, l’homme au miroir, Lavernoux, a été tué d’un coup au cœur. C’était l’intendant du baron Repstein, ce financier dont la femme s’est enfuie quinze jours plus tôt avec trois millions et les bijoux d’une princesse.",
+      "Le soir, Lupin se présente chez le baron et le met en face de la vérité : la baronne n’est jamais partie. Lavernoux le savait et tentait d’avertir un ami. Le baron attaque, armé de son épingle de cravate, celle-là même qui a servi contre l’intendant ; Lupin le maîtrise. La police frappe déjà à la porte. Il ouvre le coffre-fort grâce au mot que le message contenait : l’argent et les joyaux y sont, mais aussi le cadavre de la baronne. Pris de nausée, il s’enfuit sans rien emporter que l’épingle à perle."
+    ],
+    "personnages": [
+      "Arsène Lupin — déchiffreur",
+      "Le narrateur — secrétaire d’occasion",
+      "Baron Repstein — financier et sportsman",
+      "Lavernoux — son intendant, assassiné",
+      "Dulâtre — ami de Lavernoux, destinataire des signaux"
+    ],
+    "lieux": ["Appartement du narrateur, Paris", "Hôtel Repstein, près de la rue de Courcelles"],
+    "identites": [],
+    "themes": ["cryptogramme", "télégraphie optique", "coffre-fort", "crime conjugal", "butin perdu"],
+    "enigme": "Chaque série d’éclats donne une lettre (A = 1, B = 2…). Le message : « Surtout il faut fuire le danger, éviter les ataques, n’affronter les forces enemies qu’avec la plus grande prudance, et… ». Les quatre fautes livrent quatre lettres, E, T, N, A : Etna, nom du cheval du baron et mot du coffre.",
+    "citation": {"texte": "Surtout il faut fuire le danger, éviter les ataques, n’affronter les forces enemies qu’avec la plus grande prudance, et…", "source": "Les Jeux du soleil, message déchiffré"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/1",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "anneau-nuptial",
+    "titre": "L’Anneau nuptial",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 76, 15 mai 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 2,
+    "epoque": "",
+    "accroche": "Une femme enfermée par son mari jette par la fenêtre une carte de visite. Avant l’aube, quelqu’un frappe à sa porte.",
+    "resume": [
+      "Yvonne d’Origny voit son mari lui enlever leur petit garçon, puis se retrouve ligotée dans son boudoir : le comte, ruiné et pressé de refaire sa vie, veut le divorce à ses torts et, par là, la fortune de l’enfant. Il annonce pour midi une preuve décisive, devant sa mère. Yvonne se souvient d’une carte reçue jadis d’un inconnu qui lui avait promis son aide ; elle parvient à la lancer dans la rue. À trois heures du matin, Horace Velmont est là. Il la délie, l’interroge, cherche la faille. Elle finit par avouer : ayant perdu son alliance, elle en a fait faire une autre et, dans un moment de détresse, y a fait graver le nom d’un homme qui l’avait aimée en silence. Le comte a retrouvé le premier anneau ; il sait.",
+      "À midi, devant la vieille comtesse, un ouvrier bijoutier coupe la bague trop serrée. Le mari s’en empare, triomphant : il n’y lit que la date du mariage, le 23 octobre. L’ouvrier, c’était Velmont, qui avait pris la place du vrai et escamoté l’anneau. L’enfant est rendu à sa mère. Des années après, Lupin montre la bague au narrateur : le nom gravé est « Horace Velmont »."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom d’Horace Velmont",
+      "Yvonne d’Origny — épouse persécutée",
+      "Comte d’Origny — mari cupide",
+      "La comtesse douairière d’Origny — arbitre du ménage",
+      "Le petit garçon d’Yvonne — enjeu du complot"
+    ],
+    "lieux": ["Hôtel d’Origny, Paris", "Monte-Carlo (récit-cadre)"],
+    "identites": ["Horace Velmont"],
+    "themes": ["escamotage", "divorce", "amour secret", "Lupin protecteur", "bague"],
+    "enigme": "Un simple tour de passe-passe : déguisé en ouvrier bijoutier, Lupin coupe la bague compromettante et lui substitue dans sa main l’anneau d’origine, gravé de la seule date du 23 octobre.",
+    "citation": {"texte": "C’était Horace Velmont ! C’était ce brave Lupin !", "source": "L’Anneau nuptial, explication finale"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/2",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "signe-de-l-ombre",
+    "titre": "Le Signe de l’ombre",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 77, 15 juin 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 3,
+    "epoque": "Un 15 avril, puis le 15 avril de l’année suivante ; le secret remonte à la Terreur",
+    "accroche": "Chaque 15 avril, depuis plus d’un siècle, une famille se réunit dans un jardin de Passy et attend. Personne ne sait plus quoi.",
+    "resume": [
+      "Le narrateur possède un tableau médiocre représentant une cour avec une rotonde et un cadran solaire, daté « 15-4-2 ». Lupin s’étonne : la voisine d’en face, Louise d’Ernemont, a le même au mur. Ils la suivent jusqu’à un enclos de Passy où se rassemble, ce jour-là, une étrange compagnie — bourgeois, ouvriers, mendiants — qui se sépare en larmes. Sous le nom de capitaine Janniot, Lupin interroge le notaire. Le fermier général d’Ernemont, arrêté dans cette maison le 15 avril de l’an II et guillotiné, avait converti sa fortune ; son fils, devenu fou, répétait seulement une date et laissa trois toiles identiques. Depuis, les héritiers viennent en pèlerinage, sans plus chercher.",
+      "Lupin dépose cinq mille francs et promet de revenir dans un an, contre le tiers du trésor. Le 15 avril suivant, à deux heures, il s’approche du cadran : l’ombre de la flèche tombe sur une fêlure du marbre. Il y trouve dix-huit diamants. Les héritiers, sitôt riches, contestent le contrat signé d’un capitaine qui n’existe pas ; Lupin doit se contenter du plus petit caillou."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom de capitaine Janniot",
+      "Le narrateur — propriétaire du tableau",
+      "Louise d’Ernemont — héritière pauvre et digne",
+      "Maître Valandier — notaire",
+      "Louis-Agrippa d’Ernemont — fermier général guillotiné"
+    ],
+    "lieux": ["Clos d’Ernemont, près de la rue Raynouard, Passy", "Appartement du narrateur, Paris"],
+    "identites": ["Capitaine Janniot"],
+    "themes": ["trésor de la Révolution", "cadran solaire", "énigme chiffrée", "ingratitude", "tableau indice"],
+    "enigme": "« 15-4-2 » ne signifie pas 15 avril an II seulement : le 2 est une heure. À deux heures, l’ombre de la flèche du cadran solaire désigne la cassure du marbre où le fermier général a glissé ses dix-huit diamants.",
+    "citation": {"texte": "Ah ! la reconnaissance, quelle fumisterie !", "source": "Le Signe de l’ombre, dernières lignes"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/3",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "piege-infernal",
+    "titre": "Le Piège infernal",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 78, 15 juillet 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 4,
+    "epoque": "",
+    "accroche": "Ligoté, blessé, un revolver sur la tempe : cette fois, Lupin n’a prévu aucune sortie.",
+    "resume": [
+      "Aux courses, Nicolas Dugrival, habitué des tribunes, se fait soustraire sa montre, qu’un aimable inconnu lui rapporte ; mis en confiance, il est aussitôt délesté de son portefeuille. Ruiné, il se tue sur place sous les yeux de sa femme et de son neveu Gabriel. La rumeur accuse Lupin, qui proteste par voie de presse et fait remettre cinquante mille francs à la veuve. Peu après, un monsieur se présente chez Mme Dugrival pour examiner les lieux. À peine a-t-il passé le seuil que Gabriel le frappe d’un coup de poignard : la veuve savait à qui elle avait affaire et avait tendu son piège.",
+      "Lupin se réveille attaché par des cordelettes d’acier. La veuve Dugrival, ancienne complice de son mari dans des affaires louches, veut sa mort ; elle appuie le canon sur sa tempe, puis lui serre la gorge. Chaque fois, un incident l’arrête — une vitre qui vole en éclats, un bruit. Elle finit par téléphoner à Ganimard et s’en va. Avant l’arrivée du policier, une jeune femme voilée coupe les liens et soigne le blessé. Lupin la reconnaît plus tard : Gabriel était une femme, et elle s’était éprise de lui."
+    ],
+    "personnages": [
+      "Arsène Lupin — pris au piège",
+      "Mme Dugrival — veuve vengeresse",
+      "Gabriel — le « neveu », en réalité une jeune femme",
+      "Nicolas Dugrival — joueur volé qui se suicide",
+      "Ganimard — appelé pour cueillir le prisonnier"
+    ],
+    "lieux": ["Un champ de courses parisien", "Appartement des Dugrival, Paris"],
+    "identites": [],
+    "themes": ["vengeance", "piège", "travestissement", "pickpocket", "Lupin en danger"],
+    "enigme": "Aucune machine : le salut vient de l’intérieur. Le neveu complice est une femme déguisée qui, par trois fois, détourne le coup mortel avant de délivrer Lupin.",
+    "citation": {"texte": "Ce que c’est, pourtant, murmura-t-il, que d’être joli garçon !…", "source": "Le Piège infernal, dernière ligne"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/4",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "echarpe-de-soie-rouge",
+    "titre": "L’Écharpe de soie rouge",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 79, 15 août 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 5,
+    "epoque": "Du 28 novembre au 28 décembre",
+    "accroche": "Lupin convoque Ganimard pour lui offrir une enquête toute faite. L’inspecteur se demande ce que ce cadeau va lui coûter.",
+    "resume": [
+      "Attiré par un manège de passants jusqu’à un vieil hôtel de la rue de Surène, Ganimard y trouve Lupin, qui étale devant lui quelques débris repêchés dans la Seine : des lambeaux de journal, un encrier de cristal lesté d’une ficelle, un éclat de verre, un carton de pâtissier, et la moitié d’une écharpe de soie rouge tachée. De ces riens, il déduit un meurtre commis la veille, la profession de la victime, le quartier et le signalement de l’assassin, un élégant à monocle, gaucher. Il garde le bout d’écharpe et donne rendez-vous dans un mois, jour pour jour, si la police a besoin de reconstituer l’étoffe.",
+      "Tout se vérifie : rue de Berne, la chanteuse Jenny Saphir a été poignardée et étranglée ; son fameux saphir a disparu. Ganimard arrête un nommé Prévailles, de son vrai nom Thomas Derocq. Mais la preuve manque : il faudrait l’empreinte sanglante laissée sur l’autre moitié de l’écharpe. Le 28 décembre, l’inspecteur vient au rendez-vous, l’hôtel cerné, la moitié officielle en poche. Lupin lui remet la sienne, examine celle de la police, en défait le gland et en tire le saphir. Puis il file, laissant Ganimard avec sa gloire."
+    ],
+    "personnages": [
+      "Arsène Lupin — détective en chambre",
+      "Ganimard — inspecteur principal, bénéficiaire et dupe",
+      "Jenny Saphir — chanteuse de café-concert, la victime",
+      "Prévailles (Thomas Derocq) — l’assassin",
+      "M. Dudouis — chef de la Sûreté"
+    ],
+    "lieux": ["Hôtel de la rue de Surène, Paris", "Rue de Berne", "Les abords du Pont-Neuf"],
+    "identites": [],
+    "themes": ["déduction", "cachette", "bijou", "Lupin et Ganimard", "pièces à conviction"],
+    "enigme": "L’écharpe se termine à chaque bout par un gland tressé autour d’une olive de bois creuse. Lupin l’a constaté sur sa moitié ; l’autre, restée au cou de la victime et saisie par la justice, renferme le saphir que l’assassin n’a pas trouvé.",
+    "citation": {"texte": "Apporte-le moi dans un mois, jour pour jour, c’est-à-dire le vingt-huit décembre prochain, à 10 heures.", "source": "L’Écharpe de soie rouge, premier entretien avec Ganimard"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/5",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "mort-qui-rode",
+    "titre": "La Mort qui rôde",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 80, 15 septembre 1911",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 6,
+    "epoque": "",
+    "accroche": "Dans un parc où il n’avait rien à faire, Lupin ramasse les morceaux d’une lettre : une jeune fille y raconte qu’on cherche à la tuer.",
+    "resume": [
+      "Au château de Maupertuis, Jeanne Darcieux vit seule avec son père, malade et alité. Depuis quelque temps, les accidents se multiplient autour d’elle, et elle n’ose y voir autre chose que des hasards. Lupin, qui rôdait dans le parc, a lu la lettre déchirée où elle se confiait à une amie. Il se présente à elle sous le nom de Daubreuil, la met en garde, puis gagne la confiance du médecin de famille, le docteur Guéroult, en se donnant pour un auxiliaire de la Sûreté. Tous deux examinent le malade, la maison, la nourriture : rien. Lupin décide de veiller la nuit, près des chambres.",
+      "Il comprend alors que l’invalide ne l’est pas. M. Darcieux quitte son lit après le passage du docteur, descend par une échelle de corde fixée à son balcon et prépare ses coups. Ce n’est que le beau-père de Jeanne : la fortune vient du vrai père, et elle lui échappera le jour où la jeune fille, bientôt majeure, épousera celui qu’elle aime. Lupin laisse l’homme pénétrer une dernière fois chez elle, pour qu’elle voie son visage, puis le laisse décamper : on n’entendra plus parler de lui. Il s’éclipse en priant le docteur d’écrire son éloge à l’inspecteur Ganimard."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom de Daubreuil",
+      "Jeanne Darcieux — jeune héritière menacée",
+      "M. Darcieux — son beau-père, faux malade",
+      "Docteur Guéroult — médecin de Maupertuis",
+      "Marceline — amie de Versailles, destinataire de la lettre"
+    ],
+    "lieux": ["Château et village de Maupertuis"],
+    "identites": ["Paul Daubreuil (prénommé Jean lors de sa première présentation)"],
+    "themes": ["héritage", "faux malade", "Lupin protecteur", "crime domestique", "château"],
+    "enigme": "L’assassin est le seul que son état mettait hors de cause : le « malade » se relève la nuit et sort par une échelle de corde accrochée à son balcon. Le mobile tient à un détail d’état civil : Darcieux n’est que le second mari de la mère.",
+    "citation": {"texte": "Il fallait qu’elle vît la face même de l’assassin.", "source": "La Mort qui rôde, explication au docteur"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/6",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "edith-au-cou-de-cygne",
+    "titre": "Édith au cou de cygne",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 97, 15 février 1913",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 7,
+    "epoque": "Après la pièce Arsène Lupin (le texte y renvoie)",
+    "accroche": "Douze tapisseries volées au nez de la police, un colonel désespéré : l’affaire que Lupin dit avoir le mieux combinée — et que Ganimard a pourtant percée.",
+    "resume": [
+      "Le colonel Sparmiento, riche Brésilien installé rue de la Faisanderie avec sa jeune femme anglaise, Édith, possède douze tapisseries d’Arras racontant la conquête de l’Angleterre ; l’une montre Édith au cou de cygne cherchant le corps du roi Harold. Lupin annonce qu’il les prendra. Une première pièce est dérobée, puis, le soir de la fête d’inauguration, donnée sous bonne garde, la lumière s’éteint et toutes disparaissent. Le colonel, anéanti, disparaît ; on retrouve près d’un tunnel, à Ville-d’Avray, un corps broyé par un train. Sa veuve, brisée, congédie presque tout son monde.",
+      "Ganimard, rentré bredouille d’une fausse piste aux Indes, s’installe dans l’hôtel et reprend tout à zéro. Sa conclusion stupéfie M. Dudouis : Sparmiento, c’était Lupin. Il s’est volé lui-même, a fait passer pour sien un cadavre défiguré, et sa « veuve » doit toucher huit cent mille francs d’assurances. Édith n’est autre que Sonia Kritchnoff, et le domestique resté à son service, Lupin en personne. Quand la police force la chambre, les trois complices — Victoire en est — viennent de filer par une fenêtre. Sur la table, un certificat de bons services adressé à Ganimard, qui a sauvé une partie de l’argent des assureurs."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous le nom du colonel Sparmiento, puis en domestique",
+      "Édith Sparmiento — en réalité Sonia Kritchnoff",
+      "Ganimard — inspecteur principal, cette fois clairvoyant",
+      "M. Dudouis — chef de la Sûreté",
+      "Victoire — vieille nourrice de Lupin"
+    ],
+    "lieux": ["Hôtel Sparmiento, à l’angle de la rue de la Faisanderie et de la rue Dufrénoy, Paris"],
+    "identites": ["Colonel Sparmiento"],
+    "themes": ["escroquerie à l’assurance", "faux suicide", "tapisseries", "double rôle", "Ganimard vainqueur"],
+    "enigme": "Volé et voleur ne font qu’un. Lupin, propriétaire des tapisseries sous le nom de Sparmiento, organise son propre cambriolage puis sa propre mort, afin que sa « veuve » encaisse les huit cent mille francs de l’assurance.",
+    "citation": {"texte": "Je soussigné, Arsène Lupin, gentleman-cambrioleur, ex-colonel, ex-larbin, ex-cadavre…", "source": "Édith au cou de cygne, lettre finale à Ganimard"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/7",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "fetu-de-paille",
+    "titre": "Le Fétu de paille",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 96, 15 janvier 1913",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 8,
+    "epoque": "Un automne, sur quatre semaines",
+    "accroche": "Un vagabond s’évanouit dans un verger clos de murs, gardé nuit et jour par toute une ferme. Un mois plus tard, il y est encore.",
+    "resume": [
+      "Maître Goussot, riche fermier d’Héberville, rentre de la chasse avec ses quatre fils quand sa femme hurle : un chemineau vient de filer avec les six billets de mille francs de la vente des vaches et de la récolte. C’est le père Traînard, qu’on a vu rôder. Le domaine est ceint d’un vieux rempart ; la seule porte est fermée, la clef dans la poche du maître. Les Goussot battent le verger, les gendarmes s’en mêlent, on monte la garde. Quinze jours, puis quatre semaines passent : l’homme n’est pas sorti, et il reste introuvable. De quoi vit-il ?",
+      "Un automobiliste de passage, mis au courant à l’auberge, demande à voir les lieux. Il regarde à peine, pose deux questions sur la pluie et sur la fontaine, ramasse une paille au bord de l’auge et éclate de rire. Contre la promesse qu’on laissera partir le voleur, il décroche une carabine et tire dans l’épouvantail affalé sur une branche du cerisier : le mannequin crie. Traînard, à demi mort de faim, est déficelé ; on ne trouve pas l’argent sur lui. L’inconnu s’est déjà éclipsé avec la clef — et les billets. Sur la porte, deux mots à la brique : « Arsène Lupin »."
+    ],
+    "personnages": [
+      "Arsène Lupin — l’automobiliste de passage",
+      "Maître Goussot — fermier âpre au gain",
+      "La mère Goussot et les quatre fils — la garnison de la ferme",
+      "Le père Traînard — vieux chemineau"
+    ],
+    "lieux": ["Ferme et clos d’Héberville (Normandie)"],
+    "identites": [],
+    "themes": ["énigme en lieu clos", "monde paysan", "déduction", "cachette en évidence", "voleur volé"],
+    "enigme": "Trois fétus de paille emboîtés bout à bout forment un chalumeau : quelqu’un boit de loin à la fontaine, donc d’en haut. Le voleur a pris la place de l’épouvantail tombé sur la branche basse du cerisier, juste au-dessus de l’auge.",
+    "citation": {"texte": "Pour le père Traînard, c’est la fortune.", "source": "Le Fétu de paille, dernière ligne"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/8",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "mariage-arsene-lupin",
+    "titre": "Le Mariage d’Arsène Lupin",
+    "annee": 1913,
+    "prepublication": "Je sais tout, nº 94, 15 novembre 1912",
+    "genre": "nouvelle",
+    "recueil": "confidences",
+    "ordre": 9,
+    "epoque": "",
+    "accroche": "Un faire-part stupéfie le faubourg Saint-Germain : Arsène Lupin épouse la fille d’un duc, princesse de Bourbon-Condé.",
+    "resume": [
+      "Le duc de Sarzeau-Vendôme apprend par les journaux, puis par des faire-part, le mariage de sa fille Angélique avec Arsène Lupin. Angélique a trente-trois ans, peu de beauté, une âme romanesque, et a refusé ses trois cousins, Mussy, Caorches et d’Emboise. Furieux, harcelé — un inconnu vient même, une nuit, passer un anneau au doigt de la jeune fille —, le duc décide de la marier au plus vite et choisit d’Emboise, revenu depuis peu d’Algérie. Puis il s’enferme avec elle dans son château breton de Sarzeau. Le mariage y est célébré.",
+      "Quelques jours plus tard, un homme en haillons de pêcheur se présente : le véritable Jacques d’Emboise, évadé du yacht où on le séquestrait. Celui qu’Angélique a épousé est un certain comte d’Andrésy, qu’il avait hébergé là-bas et qui savait tout de lui : Lupin. Le duc et son neveu s’embusquent la nuit dans les ruines, fusil en main. C’est Angélique qui prévient son mari, le guide dans l’ombre et lui ouvre la route. Elle l’a épousé devant l’Église ; elle n’aimera personne d’autre. Lupin, bouleversé, s’incline et s’en va. Un mois après, elle prend le voile ; le couvent reçoit cinq cent mille francs."
+    ],
+    "personnages": [
+      "Arsène Lupin — sous l’identité de Jacques d’Emboise",
+      "Angélique de Sarzeau-Vendôme — fille du duc, future sœur Marie-Auguste",
+      "Duc de Sarzeau-Vendôme — grand seigneur irascible",
+      "Jacques d’Emboise — le vrai cousin, colon en Algérie",
+      "Hyacinthe — valet de chambre du duc, acheté par Lupin"
+    ],
+    "lieux": ["Hôtel de Sarzeau-Vendôme, Paris", "Château de Sarzeau (Morbihan)"],
+    "identites": ["Jacques d’Emboise", "Comte d’Andrésy"],
+    "themes": ["usurpation d’identité", "mariage", "aristocratie", "remords", "amour sacrifié"],
+    "enigme": "Le scandale des faire-part n’a qu’un but : affoler le duc pour qu’il marie sa fille en hâte au cousin d’Emboise — c’est-à-dire à Lupin, qui a pris la place d’un homme que la famille n’avait pas revu depuis des années.",
+    "citation": {"texte": "Pour les pauvres de sœur Marie-Auguste.", "source": "Le Mariage d’Arsène Lupin, dernières lignes"},
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/9",
+      "https://fr.wikipedia.org/wiki/Les_Confidences_d'Arsène_Lupin"
+    ]
+  }
+]

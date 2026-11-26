@@ -1,0 +1,37 @@
+# Les musiques d'époque (1885-1912) : des enregistrements libres.
+#
+#     identifiant | source | compositeur | œuvre | début (s) | durée (s) | année de l'œuvre | sorte | interprète | année de l'enregistrement
+#
+# La source : « archive:dépôt/fichier » (Internet Archive) ou « commons:fichier »
+# (Wikimedia Commons). build/musique.py télécharge chaque enregistrement, vérifie
+# sa licence (domaine public, CC0, CC BY ou CC BY-SA), en garde l'extrait indiqué
+# (par défaut les 130 premières secondes), l'ouvre et le ferme en fondu, et
+# l'encode en MP3 dans audio/. Les crédits vont dans data/musique.json.
+#
+# La sorte : piano | orchestre | chanson | phonographe. « phonographe » désigne un
+# vrai enregistrement d'époque (cylindre ou 78 tours d'avant 1925, domaine public) :
+# l'année de l'enregistrement est alors obligatoire, et la piste reste en mono.
+# L'interprète, s'il est laissé vide, est repris du dépôt.
+#
+# Règle : l'œuvre ET l'interprétation doivent être libres (compositeur et parolier
+# morts avant 1956). « La Matchiche » est écartée : Borel-Clerc est mort en 1959.
+
+# ——— Le piano ———
+gymnopedie-1 | archive:satie-gnossienne-gymnopedie/Satie Gymnopedie 1.mp3 | Erik Satie | Gymnopédie nº 1 | 0 | 130 | 1888 | piano | Gregory Tait, piano
+gnossienne-1 | archive:satie-gnossienne-gymnopedie/Satie Gnossienne 1.mp3 | Erik Satie | Gnossienne nº 1 | 0 | 130 | 1890 | piano | Gregory Tait, piano
+je-te-veux | archive:pandacd-797-erik-satie-je-te-veux/5. Je te veux.flac | Erik Satie | Je te veux, valse | 0 | 140 | 1900 | piano | Mugur G. Anghelache, piano
+poudre-d-or | archive:pandacd-797-erik-satie-je-te-veux/9. Poudre d'or.flac | Erik Satie | Poudre d'or, valse | 0 | 130 | 1901 | piano | Mugur G. Anghelache, piano
+
+# ——— Le phonographe : disques d'époque ———
+le-cygne | archive:loc-jukebox-17639-le-cygne/jukebox-17639_le-cygne.mp3 | Camille Saint-Saëns | Le Cygne, du Carnaval des animaux | 2 | 140 | 1886 | phonographe | Hans Kindler, violoncelle ; Rosario Bourdon, piano (disque Victor) | 1916
+meditation-thais | archive:loc-jukebox-133412-meditation/jukebox-133412_meditation.mp3 | Jules Massenet | Méditation de Thaïs | 2 | 140 | 1894 | phonographe | Maximilian Pilzer, violon (disque Victor) | 1913
+elegie | archive:loc-jukebox-132964-elegie/jukebox-132964_elegie.mp3 | Jules Massenet | Élégie | 2 | 140 | 1872 | phonographe | Enrico Caruso, ténor ; Mischa Elman, violon ; Percy B. Kahn, piano (disque Victor) | 1913
+arabesque-1 | archive:loc-jukebox-131743-first-arabesque/jukebox-131743_first-arabesque.mp3 | Claude Debussy | Arabesque nº 1, à la harpe | 2 | 140 | 1891 | phonographe | Ada Sassoli, harpe (disque Victor) | 1920
+amoureuse | archive:loc-jukebox-121828-amoureuse-waltz/jukebox-121828_amoureuse-waltz.mp3 | Rodolphe Berger | Amoureuse, valse lente | 2 | 130 | 1900 | phonographe | Sousa's Band, dir. Walter B. Rogers (disque Victor) | 1909
+fascination | archive:fascinationpalaisdedanse/Fascination Palais de Danse.flac | Fermo Dante Marchetti | Fascination, valse tzigane | 2 | 140 | 1904 | phonographe | Orchestre du Palais de Danse de Berlin (disque Gramophone Monarch) | 1911
+la-mascotte | archive:irvinggilmore-16/33181 Marcelle DARTOY - Ces envoyés du paradis (La Mascotte - Audran) Mx. 1106 (10.VIII.1900).flac | Edmond Audran | La Mascotte : « Ces envoyés du paradis » | 1 | 135 | 1880 | phonographe | Marcelle Dartoy, soprano (disque Gramophone, Paris) | 1900
+
+# ——— Wikimedia Commons (téléchargements bridés : trois fichiers, pas davantage) ———
+clair-de-lune | commons:Clair de lune (Claude Debussy) Suite bergamasque.ogg | Claude Debussy | Clair de lune, de la Suite bergamasque | 0 | 145 | 1905 | piano | Laurens Goedhart, piano
+pavane-infante | commons:Maurice Ravel - Thérèse Dussaut - Pavane pour une infante défunte.ogg | Maurice Ravel | Pavane pour une infante défunte | 0 | 140 | 1899 | piano | Thérèse Dussaut, piano (Pandora Music, 1976)
+berceuse-dolly | commons:Berceuse by Gabriel Fauré op56 no1.ogg | Gabriel Fauré | Berceuse, de la suite Dolly (transcription pour piano seul) | 0 | 130 | 1894 | piano | Brian M. Jones, piano

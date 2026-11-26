@@ -1,0 +1,476 @@
+{
+  "scenes": [
+    {
+      "id": "bal-des-emeraudes",
+      "titre": "Le Bal des émeraudes",
+      "role": "Arsène Lupin",
+      "lieu": "Hôtel d’Estreville, avenue du Bois",
+      "annee": 1908,
+      "oeuvre": "gentleman-cambrioleur",
+      "argument": "Ce soir la baronne porte les sept émeraudes de Golconde. Ganimard est dans la maison. Vous aussi.",
+      "depart": "a",
+      "noeuds": {
+        "a": {
+          "t": [
+            "Dix heures. Les landaus et les premières automobiles s’alignent avenue du Bois ; par les fenêtres de l’hôtel d’Estreville, un orchestre tzigane accorde ses violons. Vous avez écrit à la baronne, il y a huit jours, sur un bristol : « Madame, je viendrai jeudi admirer vos émeraudes. Ne dérangez personne. » Elle a dérangé tout le quai des Orfèvres.",
+            "Reste à choisir l’homme que vous serez en montant le perron."
+          ],
+          "c": [
+            { "t": "Le vicomte de Saint-Véran, explorateur retour du Tibet, que tout Paris s’arrache et que personne n’a jamais vu.", "v": "b", "e": { "panache": 1 } },
+            { "t": "L’accordeur de piano, entré à six heures par l’office, et qu’on a oublié de voir repartir.", "v": "b", "e": { "ruse": 1 } },
+            { "t": "Le vieux maître de danse de mademoiselle Geneviève, la nièce pauvre, à qui personne ne refuse une tasse de thé.", "v": "b", "e": { "coeur": 1 } }
+          ]
+        },
+        "b": {
+          "t": [
+            "Le grand salon ruisselle de lumière électrique — la baronne en est très fière. Sur sa gorge, les sept émeraudes, montées en rivière, font une petite prairie froide.",
+            "Et près du buffet, un maître d’hôtel supplémentaire, raide, moustache grise, qui tient son plateau comme on tient un prévenu. Ses souliers sont ceux d’un homme qui a beaucoup marché derrière vous. Ce cher Ganimard."
+          ],
+          "c": [
+            { "t": "Prendre une coupe sur son plateau, la lever à sa santé, et lui glisser : « Pas de zèle, mon bon, vous renversez. »", "v": "c", "e": { "panache": 1 } },
+            { "t": "Passer au large, par le jardin d’hiver, sans lui offrir votre profil.", "v": "c", "e": { "ruse": 1 } },
+            { "t": "Signaler tout bas à la baronne qu’un de ses extras a des façons bien singulières. Elle le fera consigner à l’office.", "v": "c", "e": { "ruse": 1, "coeur": -1 } }
+          ]
+        },
+        "c": {
+          "t": [
+            "On danse. Près d’une fenêtre, mademoiselle Geneviève, robe de l’an passé, ne danse pas : elle surveille sa tante avec une inquiétude qui n’est pas celle d’une jeune fille au bal. Deux fois, son regard est allé d’un gros homme à breloques, planté devant la cheminée, au collier — et du collier au gros homme.",
+            "L’orchestre attaque une valse lente. La baronne n’a pas de cavalier."
+          ],
+          "c": [
+            { "t": "Inviter la baronne. Une valse, c’est trois minutes, et un fermoir n’en demande qu’une.", "v": "valse", "e": { "panache": 1 } },
+            { "t": "Descendre au sous-sol. La baronne est si fière de son électricité : voyons le compteur.", "v": "noir", "e": { "ruse": 1 } },
+            { "t": "S’asseoir près de mademoiselle Geneviève et lui demander ce qui lui fait peur.", "v": "genevieve", "e": { "coeur": 1 } }
+          ]
+        },
+        "valse": {
+          "t": [
+            "Vous valsez admirablement, c’est même votre seul défaut de cambrioleur : on vous regarde. La baronne parle de ses pauvres ; vous répondez sur le Tibet, ou sur les pianos, selon l’homme que vous êtes ce soir. Au troisième tour, votre main gauche a quitté son épaule l’espace d’une mesure.",
+            "Quand la musique s’arrête, la rivière d’émeraudes est dans votre manche. Il faudra quatre secondes à la baronne pour s’en apercevoir. Elle en met deux. Son cri fait taire les violons."
+          ],
+          "c": [ { "t": "Ne pas bouger. Avoir l’air plus surpris que tout le monde.", "v": "fouille" } ]
+        },
+        "noir": {
+          "t": [
+            "Le compteur est dans la cave, entre les bordeaux et les bourgognes. Vous comptez les marches, les portes, les pas jusqu’au fauteuil de la baronne ; puis vous abaissez la manette avec le respect dû au progrès.",
+            "Douze secondes de nuit, des rires, un petit cri. Quand un domestique rallume, vous êtes devant le buffet, une assiette de petits fours à la main, et la gorge de la baronne est nue."
+          ],
+          "c": [ { "t": "Reprendre un petit four.", "v": "fouille" } ]
+        },
+        "genevieve": {
+          "t": [
+            "Elle hésite, puis tout vient d’un coup, à voix basse. Le collier que porte sa tante est faux. Le vrai dort depuis un an chez l’homme aux breloques, monsieur Varnier, prêteur rue Laffitte, avec les hypothèques de l’hôtel. Demain, il fait vendre. Il est venu ce soir pour jouir de la chose — et il a sur lui, elle l’a vu, le portefeuille où sont les reçus.",
+            "« Si quelqu’un volait le faux collier, dit-elle, ma tante serait au moins plainte. » Elle vous regarde bien en face. Elle sait parfaitement à qui elle parle."
+          ],
+          "c": [
+            { "t": "« Mademoiselle, on ne vole pas du verre. » Vous vous levez et marchez vers monsieur Varnier.", "v": "varnier", "e": { "coeur": 1, "ruse": 1 } },
+            { "t": "Voler le faux tout de même : on l’a annoncé, on a une réputation.", "v": "valse", "e": { "panache": 1 } }
+          ]
+        },
+        "varnier": {
+          "t": [
+            "Vous bousculez monsieur Varnier avec mille excuses, vous lui rajustez son revers, vous lui parlez de la Bourse. Il vous trouve charmant. Son portefeuille aussi, qui change de poche sans faire d’histoire : les reçus, les hypothèques, et l’adresse du coffre où attendent sept émeraudes véritables.",
+            "Reste Ganimard, qui vient de reparaître à la porte du salon, et qui vous a vu de trop près."
+          ],
+          "c": [
+            { "t": "Aller droit à lui : « Inspecteur, arrêtez cet homme. Il porte sur lui la ruine de cette maison. »", "v": "fin-meubles", "e": { "panache": 1 } },
+            { "t": "Glisser les papiers dans le manchon de mademoiselle Geneviève et sortir par le jardin d’hiver.", "v": "fin-meubles", "e": { "coeur": 1 } }
+          ]
+        },
+        "fouille": {
+          "t": [
+            "« Que personne ne sorte ! » Ganimard a jeté son plateau. Deux agents gardent le perron, deux la porte de service ; on va fouiller trente invités, et l’on commencera, dit-il en vous regardant, par ceux qu’on connaît le moins.",
+            "Vous avez dix secondes, un collier dans la manche, et autour de vous un buffet, un seau à champagne, un inspecteur principal, une fenêtre."
+          ],
+          "c": [
+            { "t": "Le seau à champagne. Sept émeraudes parmi les glaçons : qui compterait ?", "v": "fin-seau", "e": { "ruse": 1 } },
+            { "t": "La poche de Ganimard. Il fouillera tout le monde, sauf lui.", "v": "fin-poche", "si": { "panache": 3 } },
+            { "t": "La fenêtre. Un étage, des massifs : cela s’est déjà fait.", "v": "fin-fenetre" },
+            { "t": "Rendre le collier à la baronne, devant tous, avec un mot d’excuse.", "v": "fin-geste", "e": { "coeur": 1 } }
+          ]
+        },
+        "fin-poche": {
+          "fin": "La poche de Ganimard",
+          "palme": "or",
+          "t": [
+            "On fouille jusqu’à deux heures du matin. On ne trouve rien. Ganimard, blême, vous présente des excuses que vous acceptez avec bonté.",
+            "Sur le trottoir, vous lui tendez la main, puis vous lui remettez son pardessus d’aplomb — on a de ces gestes. Il rentrera chez lui à pied, rue Pergolèse, les mains dans des poches vides, et ne comprendra que le lendemain, en lisant *L’Écho de France* : « Arsène Lupin remercie l’inspecteur principal Ganimard d’avoir bien voulu sortir lui-même les émeraudes. »"
+          ]
+        },
+        "fin-seau": {
+          "fin": "Frappé",
+          "palme": "argent",
+          "t": [
+            "La fouille ne donne rien. À trois heures, les extras desservent ; l’un d’eux, que personne n’a engagé, emporte le seau à l’office et ne reparaît plus.",
+            "C’est propre, c’est sûr, cela manque un peu de signature. Vous enverrez tout de même à la baronne une caisse de champagne : « Pour remplacer la glace. »"
+          ]
+        },
+        "fin-fenetre": {
+          "fin": "La Santé",
+          "palme": "noir",
+          "t": [
+            "Les massifs étaient gardés. On a de ces étourderies. Ganimard vous passe les menottes lui-même, avec une douceur de collectionneur.",
+            "Dans le fiacre, vous regardez Paris par la portière. « Ne faites pas cette tête, mon cher Ganimard. La Santé, c’est une affaire de quelques semaines : j’ai pris mes dispositions pour ne pas assister à mon procès. » Il hausse les épaules. Il a tort."
+          ]
+        },
+        "fin-geste": {
+          "fin": "Le beau geste",
+          "palme": "argent",
+          "t": [
+            "Vous posez la rivière d’émeraudes dans la main de la baronne. « Madame, je vous l’avais écrit : je venais les admirer. C’est fait. Elles sont d’ailleurs fausses, vous le savez mieux que moi ; mais vous les portez comme des vraies, et cela vaut tous les écrins. »",
+            "Dans le silence, vous saluez, et vous sortez par la grande porte, entre deux agents qui n’ont pas d’ordre pour un monsieur qui vient de rendre quelque chose. Ganimard en mangera son plateau."
+          ]
+        },
+        "fin-meubles": {
+          "fin": "Les meubles authentiques",
+          "palme": "or",
+          "t": [
+            "La nuit même, un coffre de la rue Laffitte s’ouvre sans se plaindre. Au matin, la baronne d’Estreville reçoit par porteur ses hypothèques, acquittées d’une écriture qui ressemble beaucoup à celle de monsieur Varnier ; et mademoiselle Geneviève, dans un écrin, une émeraude — une seule — avec une carte : « Pour la dot. »",
+            "Les six autres ? Il faut bien vivre. Mais vous êtes revenu avenue du Bois, comme promis sur une autre carte, il y a longtemps : cette fois, les meubles étaient authentiques."
+          ]
+        }
+      }
+    },
+    {
+      "id": "trois-messieurs",
+      "titre": "Trois messieurs en habit",
+      "role": "l’inspecteur Ganimard",
+      "lieu": "Grand Hôtel des Bains, Dieppe",
+      "annee": 1907,
+      "oeuvre": "en-prison",
+      "argument": "Lupin a annoncé qu’il volerait à minuit le petit Memling du coffre de l’hôtel. Trois clients sont arrivés hier. L’un d’eux, peut-être.",
+      "depart": "a",
+      "noeuds": {
+        "a": {
+          "t": [
+            "Vous étiez en congé. Vous pêchiez. C’est le directeur du Grand Hôtel des Bains, monsieur Destieux, qui est venu vous chercher sur la jetée, la carte à la main : « Arsène Lupin prie monsieur le directeur de tenir prêt, jeudi à minuit, le Memling déposé au coffre. Il lui épargnera la peine de l’emballer. »",
+            "Le tableau — une Vierge grande comme un missel — appartient à un client. Trois messieurs seuls sont descendus hier : un prince roumain, un médecin de Lyon, un baron collectionneur. Il est neuf heures du soir. Par lequel commencer ?"
+          ],
+          "c": [
+            { "t": "Le prince. Les princes roumains, à Dieppe, en août, vous en avez arrêté deux.", "v": "prince" }
+          ]
+        },
+        "prince": {
+          "t": [
+            "Le prince Arescu occupe le 12, sur la mer. Il dîne. Sa clef est au tableau."
+          ],
+          "c": [
+            { "t": "Monter au 12 avec le passe du gérant et regarder sans rien déranger.", "v": "prince-a", "e": { "ruse": 1 } },
+            { "t": "Aller à sa table, vous nommer, et lui demander ses papiers devant toute la salle.", "v": "prince-b", "e": { "panache": 1 } }
+          ]
+        },
+        "prince-a": {
+          "t": [
+            "Une malle fatiguée, du linge reprisé sous des chiffres brodés, trois reconnaissances du mont-de-piété de Bucarest, et la lettre d’une mère. Les faux princes ont de meilleures malles. Celui-ci est vrai, et il est ruiné : il vient vendre à Dieppe ses derniers bijoux, discrètement.",
+            "Vous refermez tout. Ce n’est pas un homme qui vole un Memling ; c’est un homme qui en a vendu."
+          ],
+          "c": [ { "t": "Passer au médecin.", "v": "docteur" } ]
+        },
+        "prince-b": {
+          "t": [
+            "Il se lève, très pâle, et vous tend un passeport en règle. Toute la salle regarde. « Monsieur, dit-il, je suis venu ici vendre ce qui me reste. Vous venez de l’apprendre à cinquante personnes. » Il se rassied. Vous avez été brutal, et vous n’êtes pas plus avancé qu’en regardant sa malle : c’est un vrai prince, et un pauvre."
+          ],
+          "c": [ { "t": "Passer au médecin, un peu moins fier.", "v": "docteur", "e": { "coeur": -1 } } ]
+        },
+        "docteur": {
+          "t": [
+            "Le docteur Vernes fume au jardin. Bon gros homme, la barbe en éventail, qui ne demande qu’à causer."
+          ],
+          "c": [
+            { "t": "Le laisser parler de ce qu’il veut. Les gens disent tout quand on ne leur demande rien.", "v": "docteur-a", "e": { "coeur": 1 } },
+            { "t": "Lui demander à brûle-pourpoint où il était hier à minuit.", "v": "docteur-b", "e": { "panache": 1 } }
+          ]
+        },
+        "docteur-a": {
+          "t": [
+            "Il parle de Lyon, du foie de ses malades, puis de l’hôtel. « Maison bien tenue. Encore que le directeur… Je l’ai soigné ce matin pour une migraine. Figurez-vous qu’il ne savait pas où était la pharmacie de la Grande-Rue. Un directeur ! Il est vrai qu’il n’est là que depuis huit jours : l’ancien a pris un congé subit, pour sa santé. »",
+            "Vous notez cela comme on ramasse un caillou, sans savoir encore dans quelle poche le mettre."
+          ],
+          "c": [ { "t": "Remercier, et passer au baron.", "v": "baron", "e": { "ruse": 1 } } ]
+        },
+        "docteur-b": {
+          "t": [
+            "« À minuit ? Je dormais, monsieur, comme tout médecin qui n’est pas appelé. Demandez au veilleur. » Le veilleur confirme. Le docteur, froissé, ne vous dira rien de plus ; il avait pourtant, sur la maison, une ou deux remarques au bout de la langue."
+          ],
+          "c": [ { "t": "Passer au baron.", "v": "baron" } ]
+        },
+        "baron": {
+          "t": [
+            "Le baron d’Hauteville tient la banque au petit salon de jeu. C’est lui, le propriétaire du Memling."
+          ],
+          "c": [
+            { "t": "Vous asseoir à sa table, perdre deux louis, et regarder ses mains.", "v": "baron-a", "e": { "ruse": 1 } },
+            { "t": "Le prendre à part : « Monsieur le baron, pourquoi ce tableau est-il au coffre de l’hôtel plutôt qu’à votre banque ? »", "v": "baron-b", "e": { "coeur": 1 } }
+          ]
+        },
+        "baron-a": {
+          "t": [
+            "Il triche. Petitement, mal, du pouce, comme un homme qui a toujours eu besoin de vingt louis. Lupin ne triche pas à ce prix-là — et Lupin ne perdrait pas contenance, comme le baron vient de le faire en reconnaissant votre moustache.",
+            "« Le tableau ? balbutie-t-il. C’est le directeur qui a insisté pour que je le dépose. Il a dit que les chambres n’étaient pas sûres. »"
+          ],
+          "c": [ { "t": "Regarder la pendule : minuit moins le quart.", "v": "minuit" } ]
+        },
+        "baron-b": {
+          "t": [
+            "« Mais c’est le directeur, monsieur ! Je le gardais dans ma chambre. Il est venu lui-même, dès mon arrivée, me dire que les chambres n’étaient pas sûres et que son coffre l’était. Il a même tenu à le descendre de ses mains. »",
+            "Le baron a l’air sincère, et sot. Vous le remerciez."
+          ],
+          "c": [ { "t": "Regarder la pendule : minuit moins le quart.", "v": "minuit", "e": { "ruse": 1 } } ]
+        },
+        "minuit": {
+          "t": [
+            "Le directeur vous attend dans son bureau, devant le coffre. Il a tout prévu, dit-il : « Mettez un de vos hommes devant chacune des trois chambres, monsieur l’inspecteur principal. Vous-même, surveillez le hall. Moi, je ne quitte pas le coffre : j’en ai seul la clef. »",
+            "Un prince trop pauvre, un médecin trop bavard, un baron trop petit. Et un homme qui ne connaît pas sa ville, qui a fait descendre le tableau, et qui vous a choisi votre poste."
+          ],
+          "c": [
+            { "t": "Faire comme il dit. C’est son hôtel.", "v": "fin-hall" },
+            { "t": "Arrêter le baron : un tricheur qui assure son tableau, cela s’est vu.", "v": "fin-baron", "e": { "panache": 1 } },
+            { "t": "Arrêter le prince : un homme ruiné a toutes les raisons.", "v": "fin-baron" },
+            { "t": "« Je reste ici avec vous, monsieur le directeur. Et donnez-moi vos poignets. »", "v": "fin-menottes", "si": { "ruse": 3 } }
+          ]
+        },
+        "fin-hall": {
+          "fin": "Avec mes remerciements",
+          "palme": "noir",
+          "t": [
+            "Minuit sonne. Rien. Minuit un quart : rien encore. À la demie, vous poussez la porte du bureau. Le coffre est ouvert, le directeur n’est plus là, et sur le buvard une carte attend : « Arsène Lupin remercie l’inspecteur Ganimard d’avoir si bien gardé le hall. Le vrai monsieur Destieux est à Étretat, aux frais de la maison ; il rentre lundi. »",
+            "Vous retournerez pêcher. Les goujons, eux, mordent."
+          ]
+        },
+        "fin-baron": {
+          "fin": "Le mauvais homme",
+          "palme": "noir",
+          "t": [
+            "Il proteste, on l’emmène ; vous tenez votre homme. À minuit dix, pendant que vous verbalisez, quelqu’un a ouvert le coffre avec sa propre clef et pris le train de Paris.",
+            "La carte, cette fois, était épinglée à votre pardessus : « On n’arrête pas les clients, mon cher Ganimard. On regarde qui tient la caisse. »"
+          ]
+        },
+        "fin-menottes": {
+          "fin": "Ganimard, enfin",
+          "palme": "or",
+          "t": [
+            "Il rit. Ce rire-là, vous le connaissez depuis le pont de *La Provence*. « Bravo, Ganimard. Qui a parlé ? Le docteur, n’est-ce pas ? Je n’aurais pas dû avoir la migraine. »",
+            "Vous serrez les menottes jusqu’au dernier cran, vous l’attachez au radiateur, et vous allez à la porte appeler vos hommes. Quand vous vous retournez, les menottes pendent au radiateur, fermées, la fenêtre bat sur la nuit — et le Memling est sur le bureau, intact, avec deux mots au crayon : « Vous l’avez mérité. »",
+            "Le baron retrouvera sa Vierge. Vous, vous garderez les deux mots."
+          ]
+        }
+      }
+    },
+    {
+      "id": "cadran-de-l-abbaye",
+      "titre": "Le Cadran de l’abbaye",
+      "role": "Isidore Beautrelet",
+      "lieu": "Ruines d’une abbaye du pays de Caux",
+      "annee": 1909,
+      "oeuvre": "aiguille-creuse",
+      "argument": "Élève de rhétorique, détective par goût. Une devise latine sur un cadran solaire, un gardien trop savant, et un billet : « N’allez pas plus loin. »",
+      "depart": "a",
+      "noeuds": {
+        "a": {
+          "t": [
+            "Les vacances de Pâques. Vous avez pris le train de Rouen avec un Tacite, un carnet et l’idée fixe d’un lycéen : dans les ruines de l’abbaye, sur le mur du cloître, un cadran solaire porte une devise que nul guide ne traduit de la même façon. « Septima hora regi » — la septième heure au roi.",
+            "Ce matin, à l’auberge, on a glissé sous votre porte un billet d’une écriture élégante : « Mon jeune ami, la pierre est vieille et le latin trompeur. N’allez pas plus loin. » Pas de signature. Il n’en faut pas."
+          ],
+          "c": [
+            { "t": "Y aller tout de suite. On ne vous écrit pas ainsi pour une pierre sans intérêt.", "v": "cloitre", "e": { "panache": 1 } },
+            { "t": "Passer d’abord à la mairie, lire ce que l’abbé Cochet a relevé de ces ruines.", "v": "archives", "e": { "ruse": 1 } }
+          ]
+        },
+        "archives": {
+          "t": [
+            "Le secrétaire de mairie vous sort un in-octavo poussiéreux. Vous y trouvez ceci : le cadran n’a jamais marqué que six heures, de midi à six, car le mur regarde le couchant. Il n’y a pas de septième heure. Quand le soleil est trop bas pour le cadran, l’ombre du style sort de la pierre et va tomber plus loin — sur le dallage du cloître.",
+            "Vous refermez le livre le cœur battant. La septième heure n’est pas sur le cadran. Elle est par terre."
+          ],
+          "c": [ { "t": "Courir aux ruines avant le soir.", "v": "cloitre", "e": { "ruse": 1 } } ]
+        },
+        "cloitre": {
+          "t": [
+            "Les ruines sont à vous, ou presque : un vieux gardien à casquette, voûté, qui taille un rosier, vous salue d’un « monsieur l’étudiant » un peu trop juste. Le cadran est là, entre deux arcades, le style de fer encore droit. Il est cinq heures. L’ombre glisse vers le bord de la pierre.",
+            "Le gardien s’approche, bavard. Il sait le latin, pour un gardien. Il sait même l’année où l’on a regravé la devise."
+          ],
+          "c": [
+            { "t": "Faire l’innocent, dessiner des chapiteaux, attendre que l’ombre sorte du cadran.", "v": "ombre", "e": { "ruse": 1 } },
+            { "t": "Lui montrer le billet : « C’est vous qui écrivez si bien ? »", "v": "face", "e": { "panache": 1 } },
+            { "t": "Lui demander simplement, comme à un homme qui aime ce lieu, ce qu’il en sait.", "v": "confidence", "e": { "coeur": 1 } }
+          ]
+        },
+        "ombre": {
+          "t": [
+            "Six heures passées. L’ombre quitte la pierre, descend le mur, s’allonge sur le dallage et s’arrête — le soleil touche les collines — sur une dalle que rien ne distingue, sinon qu’une fleur de lys, usée, y est gravée dans un angle.",
+            "Le gardien ne taille plus son rosier. Il vous regarde, droit soudain, plus grand d’une tête, et il sourit. « Sept heures au roi. Vous avez mis moins de temps que les bénédictins, Beautrelet. »"
+          ],
+          "c": [ { "t": "« Et vous moins que moi, monsieur Lupin. Qu’y a-t-il sous la dalle ? »", "v": "dalle" } ]
+        },
+        "face": {
+          "t": [
+            "Il prend le billet, le lit avec intérêt, vous le rend. « Belle main. Un peu penchée. » Puis la voix change, et le dos se redresse : « Vous êtes un enfant terrible, Beautrelet. J’écris pour vous épargner une déception, et vous accourez. Soit. Mais alors trouvez seul : je ne souffle pas. »",
+            "Il retourne à son rosier. L’ombre, sur le cadran, touche le bord de la pierre."
+          ],
+          "c": [
+            { "t": "Suivre l’ombre des yeux, sans plus s’occuper de lui.", "v": "ombre", "e": { "ruse": 1 } },
+            { "t": "Sonder le mur sous le cadran : c’est là que tout le monde cacherait quelque chose.", "v": "fin-mur" }
+          ]
+        },
+        "confidence": {
+          "t": [
+            "Il pose son sécateur. « Ce que j’en sais ? Qu’un abbé, sous Charles VII, a caché ici quelque chose pour son roi, et qu’il a confié le secret au soleil plutôt qu’aux hommes. C’était prudent. Les hommes parlent. » Il vous considère. « Vous, par exemple : si vous trouviez, vous parleriez ? »",
+            "Ce n’est plus une voix de gardien. Vous le saviez depuis le premier mot."
+          ],
+          "c": [
+            { "t": "« Je publierais, monsieur. La vérité n’appartient à personne. »", "v": "ombre", "e": { "panache": 1 } },
+            { "t": "« Cela dépend de ce qu’il y a à trouver, et de qui en souffrirait. »", "v": "ombre", "e": { "coeur": 1 } }
+          ]
+        },
+        "dalle": {
+          "t": [
+            "Il lève la dalle d’une main — elle était descellée de la veille. Dessous, un coffret de plomb, vide, et un parchemin sous verre : la liste, scellée par l’abbé, des trésors de sept abbayes cauchoises mis à l’abri des Anglais. Rien d’autre.",
+            "« Le coffret était vide avant moi, dit Lupin. Depuis quatre siècles peut-être. Il ne reste que la liste — et un secret de famille : le dernier descendant de l’abbé est un vieil instituteur du bourg, qui croit dur comme fer que le trésor dort toujours là, et que ses petits-enfants seront riches. Il vient tous les dimanches regarder la dalle. Voilà pourquoi je vous écrivais. Maintenant, monsieur le détective, à vous. »"
+          ],
+          "c": [
+            { "t": "Tout publier dans *Le Grand Journal* : la devise, l’ombre, le coffret vide.", "v": "fin-journal", "e": { "panache": 1 } },
+            { "t": "Remettre la dalle, garder le silence, laisser au vieil homme son dimanche.", "v": "fin-silence", "si": { "coeur": 2 } },
+            { "t": "« Et si le coffret n’était pas vide avant vous ? Ouvrez donc votre veste, monsieur le gardien. »", "v": "fin-veste", "si": { "ruse": 3 } }
+          ]
+        },
+        "fin-mur": {
+          "fin": "Le mur",
+          "palme": "noir",
+          "t": [
+            "Vous sondez, vous grattez, vous descellez une pierre qui ne cachait qu’un nid de lézards. Quand vous relevez la tête, le soleil est couché, l’ombre a fait sans vous son chemin sur les dalles, et le gardien a disparu.",
+            "Sur le rosier, piqué à une épine, un bristol : « La septième heure ne se cherche pas dans la pierre, mon jeune ami, mais après elle. Revenez l’an prochain : même jour, même soleil. »"
+          ]
+        },
+        "fin-journal": {
+          "fin": "À la une",
+          "palme": "argent",
+          "t": [
+            "Trois colonnes, votre nom en capitales, et les félicitations du proviseur. Vous avez dit vrai, tout entier, comme on vous l’a appris.",
+            "Le dimanche suivant, on vous l’écrira, le vieil instituteur n’est pas venu au cloître. Vous recevez aussi un mot, sans reproche, ce qui est pire : « Vous aviez raison, Beautrelet. C’est même le seul tort qu’on puisse vous trouver. »"
+          ]
+        },
+        "fin-silence": {
+          "fin": "Le dimanche de l’instituteur",
+          "palme": "or",
+          "t": [
+            "Vous remettez la dalle vous-même, et vous tassez du pied la mousse entre les joints. Lupin vous regarde faire, sans ironie pour une fois.",
+            "« Vous n’aurez pas votre article. — J’aurai su, dit-on. Cela suffit. » Il vous tend la main. Vous hésitez — c’est un voleur — et vous la prenez : c’est aussi le seul homme qui sache, comme vous, ce que dit le soleil à sept heures."
+          ]
+        },
+        "fin-veste": {
+          "fin": "Échec au gardien",
+          "palme": "or",
+          "t": [
+            "Un silence. Puis il éclate de rire et tire de sa veste un rouleau de parchemin — le second, celui qui dit où furent portés les trésors, et qui était bel et bien dans le coffret la veille.",
+            "« On ne peut donc rien vous cacher ? Tenez. Portez-le aux Archives de Rouen, avec les compliments d’un gardien. J’en ai pris copie cette nuit ; nous verrons, vous à pied et moi en automobile, lequel de nous deux lit le plus vite. » La partie ne fait que commencer — et vous souriez, parce que c’est exactement ce que vous vouliez."
+          ]
+        }
+      }
+    },
+    {
+      "id": "nuit-sur-la-nonchalante",
+      "titre": "Une nuit sur la Seine",
+      "role": "la comtesse de Cagliostro",
+      "lieu": "Une péniche, entre Rouen et la mer",
+      "annee": 1894,
+      "oeuvre": "comtesse-de-cagliostro",
+      "argument": "Vous avez, dit-on, le secret de ne pas vieillir. Vous avez surtout un rival de vingt ans, qui vous aime, et qui vient de trouver avant vous la sixième branche du chandelier.",
+      "depart": "a",
+      "noeuds": {
+        "a": {
+          "t": [
+            "La péniche descend la Seine, tous feux éteints. Dans la cabine tendue de soie, vous avez devant vous six tiges de cuivre, chacune sertie d’une grosse pierre de couleur : six branches du chandelier à sept branches que vous cherchez depuis des années, d’abbaye en abbaye. La septième manque.",
+            "Et le jeune homme qui dort sur le pont, roulé dans un manteau, ce Raoul d’Andrésy que vous avez tiré d’un mauvais pas et qui vous regarde comme on regarde une image, a déchiffré hier, en se jouant, ce que vos hommes cherchaient depuis un an. Il a vingt ans. Il apprend trop vite."
+          ],
+          "c": [
+            { "t": "Le réveiller et lui demander, de votre voix la plus douce, où est la septième.", "v": "douceur", "e": { "coeur": 1 } },
+            { "t": "Fouiller son manteau pendant qu’il dort. Un garçon de vingt ans écrit tout.", "v": "fouille", "e": { "ruse": 1 } },
+            { "t": "Le faire monter dans la cabine et lui montrer les six branches, d’un geste de reine : qu’il sache à qui il a affaire.", "v": "reine", "e": { "panache": 1 } }
+          ]
+        },
+        "douceur": {
+          "t": [
+            "Il s’éveille d’un bloc, comme les bêtes jeunes. Il vous sourit. « La septième ? Je vous la donnerai, Josine. » Puis, tout de suite, ce pli au coin de la bouche que vous commencez à connaître : « À une condition. Plus personne ne sera bâillonné, ni jeté à l’eau, ni endormi pour cela. Plus personne. »",
+            "Il parle de vos méthodes. Il les a vues."
+          ],
+          "c": [
+            { "t": "Promettre. Une promesse n’est qu’une phrase.", "v": "marche", "e": { "ruse": 1 } },
+            { "t": "Lui dire la vérité : vous ne savez pas faire autrement, on ne vous a jamais appris.", "v": "marche", "e": { "coeur": 1 } }
+          ]
+        },
+        "fouille": {
+          "t": [
+            "Dans la poche intérieure, un carnet. Des chiffres, un croquis de la Grande Ourse, sept noms d’abbayes — et, sur la dernière page, d’une écriture appliquée : « Chère Josine, si vous lisez ceci, c’est que vous fouillez mes poches. La septième branche n’est pas écrite. Elle est dans ma tête, où vous n’avez pas encore la main. »",
+            "Sur le pont, il n’a pas bougé. Mais vous jureriez qu’il rit."
+          ],
+          "c": [
+            { "t": "Rire aussi, et le réveiller : la partie mérite d’être jouée à visage découvert.", "v": "marche", "e": { "panache": 1 } },
+            { "t": "Appeler Léonard. Il y a des moyens de vider une tête.", "v": "leonard", "e": { "coeur": -1 } }
+          ]
+        },
+        "reine": {
+          "t": [
+            "Il entre, il voit les six pierres, il siffle doucement. Puis il vous regarde, vous, et c’est pire : il n’a plus peur. « Vous êtes venue de loin pour cela. De plus loin que vous ne dites. Combien de gens l’ont payé, Josine ? »",
+            "On ne vous a pas parlé ainsi depuis longtemps. Depuis toujours, peut-être."
+          ],
+          "c": [
+            { "t": "« Assez pour que vous n’y ajoutiez pas votre nom, mon petit. Où est la septième ? »", "v": "leonard", "e": { "panache": 1 } },
+            { "t": "« Trop. Aidez-moi à ce que ce soit le dernier. »", "v": "marche", "e": { "coeur": 1 } }
+          ]
+        },
+        "leonard": {
+          "t": [
+            "Léonard attend derrière la porte, il attend toujours. Raoul a compris avant que vous ayez fini le geste : il a reculé jusqu’au hublot, et dans sa main, sortie on ne sait d’où, il tient l’une des six tiges, la pierre au-dessus de l’eau noire.",
+            "« Un pas, et la Seine en garde une. Vous savez ce que vaut un chandelier à cinq branches. » Il est très pâle. Il le ferait."
+          ],
+          "c": [
+            { "t": "Renvoyer Léonard d’un signe. On ne gagne pas contre quelqu’un qui est prêt à tout perdre.", "v": "marche", "e": { "ruse": 1 } },
+            { "t": "Avancer. Il ne lâchera pas : il aime trop les belles choses.", "v": "fin-eau", "e": { "panache": 1 } }
+          ]
+        },
+        "marche": {
+          "t": [
+            "L’aube vient sur les falaises de craie. Vous êtes tous deux sur le pont, les six branches entre vous, enveloppées dans un châle. Il a parlé : la septième est scellée dans une borne, à l’endroit que désigne la petite étoile, celle qu’on ne voit qu’avec de bons yeux. On y sera ce soir.",
+            "Il a parlé — et il vous regarde, il attend de voir ce que vous allez faire de lui, maintenant que vous n’en avez plus besoin. C’est la vraie énigme de cette nuit, et vous seule en avez la clef."
+          ],
+          "c": [
+            { "t": "Le débarquer à la première écluse, endormi, sans mal, avec de quoi rentrer. Et gagner la borne seule.", "v": "fin-seule", "e": { "ruse": 1 } },
+            { "t": "Y aller avec lui, part à deux — en sachant fort bien que l’un trahira l’autre au dernier pas.", "v": "fin-deux", "si": { "panache": 2 } },
+            { "t": "Lui laisser les six branches et descendre à terre. Il y a un âge pour les chandeliers.", "v": "fin-adieu", "si": { "coeur": 3 } }
+          ]
+        },
+        "fin-eau": {
+          "fin": "Cinq branches",
+          "palme": "noir",
+          "t": [
+            "Il a lâché. Un petit bruit, un rond sur l’eau, plus rien. Puis il a sauté lui-même, par le hublot, dans le courant de mars, et Léonard a tiré trop tard.",
+            "Il vous reste cinq branches, une promesse de noyé, et un nom à retenir : celui d’un garçon qui préfère perdre que plier. Vous le retrouverez. Il aura changé de nom."
+          ]
+        },
+        "fin-seule": {
+          "fin": "La borne",
+          "palme": "argent",
+          "t": [
+            "Le soir, à la borne, vous creusez. La septième branche y est, la pierre vous brûle la paume. Vous avez gagné.",
+            "Sous la tige, plié en quatre, un papier : « Je savais que vous viendriez seule. J’ai donc pris ce matin, dans le châle, pendant que vous regardiez les falaises, les pierres des six autres : vous n’avez plus que du cuivre. Sans rancune, Josine. On me débarque, je me sers. — R. » Il a vingt ans. Il apprend vraiment trop vite."
+          ]
+        },
+        "fin-deux": {
+          "fin": "Part à deux",
+          "palme": "or",
+          "t": [
+            "Vous y êtes allés ensemble, vous avez creusé ensemble, et quand la septième pierre a paru, vous avez eu tous deux le même geste vers elle — et le même rire, parce que chacun avait, dans l’autre main, de quoi endormir l’autre.",
+            "On a partagé, cette fois. Cela ne durera pas ; rien ne dure, vous le savez mieux que personne. Mais il y aura eu ce soir-là, sur la route du pays de Caux, deux voleurs à égalité, et vous n’aviez encore jamais rencontré votre égal."
+          ]
+        },
+        "fin-adieu": {
+          "fin": "L’âge des chandeliers",
+          "palme": "or",
+          "t": [
+            "Vous posez le châle dans ses bras. Il ne comprend pas — c’est la première chose, depuis des jours, qu’il ne comprend pas.",
+            "« Trouvez-la. Soyez riche, soyez insupportable. Et quand on vous parlera de la comtesse de Cagliostro, qui ne vieillit pas et qui n’a pas de cœur, souvenez-vous d’un matin où elle a vieilli d’un coup, et de bon gré. » Vous descendez la passerelle sans vous retourner. Derrière vous, pour une fois, c’est lui qu’on vient de voler."
+          ]
+        }
+      }
+    }
+  ]
+}

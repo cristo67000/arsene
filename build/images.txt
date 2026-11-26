@@ -1,0 +1,250 @@
+# Images d'époque de l'application — lu par build/images.py (format décrit en tête du script).
+# Domaine public ou CC0 seulement, auteur mort avant 1956 (ou image anonyme d'avant 1915).
+
+# ── Lupin et Leblanc ─────────────────────────────────────────────────────────
+
+= leblanc-1910
+commons: Maurice Leblanc - photo Henri Manuel.jpg
+legende: Maurice Leblanc, le père d'Arsène Lupin, photographié par Henri Manuel ; portrait paru dans « Touche à tout », novembre 1910.
+auteur: Henri Manuel
+mort: 1947
+annee: 1910
+sujets: leblanc, lupin
+
+= leblanc-et-lupin-1914
+commons: Maurice Leblanc et Arsène Lupin.jpg
+legende: Maurice Leblanc tenant la marionnette d'Arsène Lupin, caricature d'Henri-Edmond Rudaux, 1914.
+auteur: Henri-Edmond Rudaux
+mort: 1927
+annee: 1914
+sujets: leblanc, lupin, presse
+
+= je-sais-tout-1905
+commons: Je Sais Tout 2.jpg
+legende: Couverture du n° 2 de « Je sais tout » (15 mars 1905), le magazine de Pierre Lafitte où Lupin paraît en juillet de la même année ; dessin de Jules-Alexandre Grün.
+auteur: Jules-Alexandre Grün
+mort: 1938
+annee: 1905
+sujets: lupin, presse
+
+= lupin-athenee-1908
+commons: Arsène Lupin à l'Athénée.jpg
+legende: « Arsène Lupin à l'Athénée » : André Brulé, créateur du rôle, entre Maurice Leblanc (à gauche) et Francis de Croisset, les auteurs de la pièce ; « Femina », 15 novembre 1908.
+auteur: Anonyme (Femina)
+mort: anonyme
+annee: 1908
+sujets: lupin, theatre, presse
+
+= lupin-herlock-sholmes
+commons: Arsène Lupin contre Herlock Sholmès.jpg
+legende: « Arsène Lupin contre Herlock Sholmès », couverture d'Henri Goussé pour les éditions Pierre Lafitte, 1910.
+auteur: Henri Goussé
+mort: 1914
+annee: 1910
+sujets: lupin, leblanc
+
+= georgette-leblanc-1903
+commons: Georgette Leblanc Le Théatre 1903.jpg
+legende: Georgette Leblanc, cantatrice et comédienne, sœur de Maurice Leblanc, en couverture de la revue « Le Théâtre », juillet 1903 ; photographie de Paul Boyer.
+auteur: Paul Boyer
+mort: 1952
+annee: 1903
+sujets: leblanc, theatre, musique
+
+# ── Lieux ────────────────────────────────────────────────────────────────────
+
+= etretat-monet-aiguille
+commons: Monet, Claude - L'Aiguille vue à travers la Porte d'Aval (1885-1886) W 1049.jpg
+legende: L'Aiguille d'Étretat vue à travers la porte d'Aval, tableau de Claude Monet, 1885-1886 — l'« Aiguille creuse » de Lupin.
+auteur: Claude Monet
+mort: 1926
+annee: 1886
+sujets: etretat, normandie, lupin
+
+= etretat-courbet
+commons: Gustave Courbet-Cliffs at Etretat after the storm-1870.jpg
+legende: La Falaise d'Étretat après l'orage : la porte d'Aval peinte par Gustave Courbet, 1870 (musée d'Orsay).
+auteur: Gustave Courbet
+mort: 1877
+annee: 1870
+sujets: etretat, normandie
+
+= jumieges-1845
+commons: Unknown maker, British or French - Abbaye de Jumièges - Google Art Project.jpg
+legende: L'abbaye de Jumièges au loin, dans la boucle de la Seine ; gravure anonyme, vers 1843-1845.
+auteur: Anonyme
+recadrer: 0.04 0.05 0.96 0.81
+mort: anonyme
+annee: 1845
+sujets: normandie
+
+= rouen-gros-horloge
+commons: The great clock, Rouen, France-LCCN2001698689.tif
+legende: Rouen, la rue du Gros-Horloge, photochrome, entre 1890 et 1900 — la ville natale de Maurice Leblanc.
+auteur: Anonyme (Photoglob, Zurich)
+mort: anonyme
+annee: 1895
+sujets: normandie, leblanc
+
+# ── Belle Époque ─────────────────────────────────────────────────────────────
+
+= expo-1900-champ-de-mars
+commons: Champs de Mars, Exposition Universal, 1900, Paris, France.jpg
+legende: Le Champ-de-Mars vu de sous la tour Eiffel, vers le Château d'eau et le palais de l'Électricité ; Exposition universelle de 1900, photochrome.
+auteur: Anonyme (Photoglob, Zurich)
+mort: anonyme
+annee: 1900
+sujets: expo-1900, paris
+
+= expo-1900-palais-electricite
+commons: Le Chateau d'eau and plaza, Exposition Universal, 1900, Paris, France.jpg
+legende: Le Château d'eau et le palais de l'Électricité, Exposition universelle de 1900, photochrome.
+auteur: Anonyme (Photoglob, Zurich)
+mort: anonyme
+annee: 1900
+sujets: expo-1900, paris, techniques
+
+= expo-1900-pont-alexandre
+commons: Le pont Alexandre III et le Grand Palais, Exposition Universelle 1900.jpg
+legende: Le pont Alexandre-III et le Grand Palais, inaugurés pour l'Exposition universelle de 1900.
+auteur: Anonyme
+mort: anonyme
+annee: 1900
+sujets: expo-1900, paris
+
+= mucha-job-1896
+commons: Alphonse Mucha - Advertisment for Job cigarettes, 1896.jpg
+legende: Affiche d'Alphonse Mucha pour le papier à cigarettes Job, 1896.
+auteur: Alphonse Mucha
+mort: 1939
+annee: 1896
+sujets: art-nouveau, affiche
+recadrer: 0.09 0.11 0.92 0.875
+
+= mucha-zodiaque-1896
+commons: Alphonse Mucha - Zodiac, 1869.jpg
+legende: « Zodiaque », lithographie d'Alphonse Mucha, 1896.
+auteur: Alphonse Mucha
+mort: 1939
+annee: 1896
+sujets: art-nouveau, affiche, esoterisme
+
+= cheret-palais-de-glace
+commons: Champs-Elysées, Palais de Glace - affiche - Jules Chéret - btv1b9004079x.jpg
+legende: Affiche de Jules Chéret pour le Palais de Glace des Champs-Élysées, 1896.
+auteur: Jules Chéret
+mort: 1932
+annee: 1896
+sujets: affiche, mondanites, paris
+
+= lautrec-moulin-rouge-1891
+commons: Moulin Rouge- La Goulue MET DT11780.jpg
+legende: « Moulin Rouge — La Goulue », affiche d'Henri de Toulouse-Lautrec, 1891.
+auteur: Henri de Toulouse-Lautrec
+mort: 1901
+annee: 1891
+sujets: affiche, musique, paris
+
+= moulin-rouge-1900
+commons: Moulin Rouge, circa 1900.jpg
+legende: Le Moulin Rouge, boulevard de Clichy, photographie anonyme, vers 1900.
+auteur: Anonyme
+mort: anonyme
+annee: 1900
+sujets: paris, musique, mondanites
+
+= beraud-boulevard
+commons: Béraud - Le boulevard des Capucines, le soir, devant le Café Napolitain, Vers 1880.jpg
+legende: Le boulevard des Capucines, le soir, devant le Café Napolitain, par Jean Béraud, vers 1880.
+auteur: Jean Béraud
+mort: 1935
+annee: 1880
+sujets: paris, mondanites
+
+= beraud-soiree-1878
+commons: Une soirée (Jean Béraud) (Musée d'Orsay)-WUS-07543.jpg
+legende: « Une soirée », par Jean Béraud, 1878 (musée d'Orsay) : le grand monde où Lupin se glissera.
+auteur: Jean Béraud
+mort: 1935
+annee: 1878
+sujets: mondanites, paris
+recadrer: 0.15 0.20 0.86 0.80
+
+= mode-redfern-1905
+commons: Manteau du soir par Redfern 1905.jpg
+legende: Manteau du soir de la maison Redfern, photographie de Léopold-Émile Reutlinger, novembre 1905.
+auteur: Léopold-Émile Reutlinger
+mort: 1937
+annee: 1905
+sujets: mondanites, presse
+
+# ── Police et crime ──────────────────────────────────────────────────────────
+
+= bertillon-fiche
+commons: Bertillon, Alphonse, fiche anthropométrique recto-verso.jpg
+legende: Alphonse Bertillon sur sa propre fiche anthropométrique : le « bertillonnage » de la préfecture de police, 7 août 1912.
+auteur: Service de l'identité judiciaire (Alphonse Bertillon)
+mort: 1914
+annee: 1912
+sujets: police, crime, techniques
+
+= jacob-1903
+commons: Alexandre Marius Jacob.jpg
+legende: Alexandre Marius Jacob, cambrioleur anarchiste, un des modèles prêtés à Lupin ; photographie de l'identité judiciaire, 28 avril 1903.
+auteur: Anonyme
+mort: anonyme
+annee: 1903
+sujets: crime, police, lupin
+
+= bonnot-petit-journal-1912
+commons: La fin du bandit - Le Petit Journal.jpg
+legende: La fin de Bonnot à Choisy-le-Roi, une du supplément illustré du « Petit Journal », 12 mai 1912.
+auteur: Anonyme (Le Petit Journal)
+mort: anonyme
+annee: 1912
+sujets: crime, police, presse
+
+# ── Musique ──────────────────────────────────────────────────────────────────
+
+= debussy-nadar
+commons: Claude Debussy by Atelier Nadar.jpg
+legende: Claude Debussy photographié par l'atelier Nadar, vers 1900-1908.
+auteur: Atelier Nadar (Paul Nadar)
+mort: 1939
+annee: 1908
+sujets: musique
+
+= satie-valadon-1893
+commons: Suzanne Valadon - Portrait d'Erik Satie.jpg
+legende: Erik Satie peint par Suzanne Valadon, 1893.
+auteur: Suzanne Valadon
+mort: 1938
+annee: 1893
+sujets: musique, paris
+
+= phonographe-pathe-1898
+commons: Pathe phonograph 1898.jpg
+legende: Le phonographe à cylindre de Pathé frères, gravure publiée en août 1898.
+auteur: Anonyme
+mort: anonyme
+annee: 1898
+sujets: musique, techniques, presse
+
+# ── Ésotérisme ───────────────────────────────────────────────────────────────
+
+= cagliostro
+commons: Portret van Alessandro Cagliostro, RP-P-1909-4425.jpg
+legende: Le comte de Cagliostro (Joseph Balsamo), gravure de la fin du XVIIIe siècle (Rijksmuseum).
+auteur: Anonyme
+mort: avant-1850
+annee: 1786
+sujets: esoterisme, lupin
+
+= rose-croix-1892
+commons: Salon de la Rose+Croix lithographie.jpg
+legende: Affiche de Carlos Schwabe pour le premier Salon de la Rose-Croix, galerie Durand-Ruel, 1892.
+auteur: Carlos Schwabe
+mort: 1926
+annee: 1892
+sujets: esoterisme, affiche, paris
+

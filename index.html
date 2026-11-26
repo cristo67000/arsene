@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="application-version" content="v1.0.0">
+<meta name="theme-color" content="#120d18">
+<meta name="description" content="Arsène — un labyrinthe à travers les aventures d'Arsène Lupin et la Belle Époque : résumés, énigmes, jeux de rôle, arcanes et musique d'époque.">
+<title>Arsène — le labyrinthe de la Belle Époque</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/arsene.css">
+</head>
+<body>
+<div class="voile-nuit" aria-hidden="true"></div>
+
+<header class="entete">
+  <a class="marque" href="#/seuil" aria-label="Arsène, retour au seuil">
+    <span class="marque-embleme" data-ornement="embleme"></span>
+    <span class="marque-texte"><b>Arsène</b><i>le labyrinthe de la Belle Époque</i></span>
+  </a>
+  <button class="bouton-phono" id="bouton-phono" type="button" aria-label="Salon de musique" title="Salon de musique">
+    <span data-ornement="note"></span><span class="phono-titre" id="phono-titre"></span>
+  </button>
+</header>
+
+<main id="vue" class="vue" tabindex="-1"></main>
+
+<nav class="barre" aria-label="Rubriques">
+  <a href="#/labyrinthe" data-onglet="labyrinthe"><span data-ornement="i-labyrinthe"></span><em>Labyrinthe</em></a>
+  <a href="#/aventures" data-onglet="aventures"><span data-ornement="i-livre"></span><em>Aventures</em></a>
+  <a href="#/arcanes" data-onglet="arcanes"><span data-ornement="i-etoile"></span><em>Arcanes</em></a>
+  <a href="#/epoque" data-onglet="epoque"><span data-ornement="i-iris"></span><em>Belle Époque</em></a>
+  <a href="#/theatre" data-onglet="theatre"><span data-ornement="i-masque"></span><em>Théâtre</em></a>
+  <a href="#/musique" data-onglet="musique"><span data-ornement="i-phono"></span><em>Musique</em></a>
+</nav>
+
+<div class="visionneuse" id="visionneuse" hidden>
+  <button type="button" class="visionneuse-fermer" aria-label="Fermer">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<div class="bandeau" id="bandeau" hidden></div>
+<audio id="lecteur" preload="none"></audio>
+
+<script src="js/outils.js"></script>
+<script src="js/ornements.js"></script>
+<script src="js/etat.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/musique.js"></script>
+<script src="js/enigmes.js"></script>
+<script src="js/labyrinthe.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/theatre.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

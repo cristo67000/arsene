@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "demoiselle-aux-yeux-verts",
+    "titre": "La Demoiselle aux yeux verts",
+    "annee": 1927,
+    "prepublication": "Le Journal, 8 déc. 1926 – 18 janv. 1927",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 50,
+    "epoque": "Quelques années avant la guerre : du 26 avril (départ du rapide) au 15 août (lac de Juvains), épilogue à l’automne",
+    "accroche": "Pour deux yeux couleur de jade entrevus dans une pâtisserie, Lupin se fait le protecteur obstiné d’une jeune fille que tout accuse d’un triple meurtre.",
+    "resume": [
+      "Paris, un jour d’avril, quelques années avant la guerre. Raoul de Limézy — Arsène Lupin — suit par jeu une Anglaise aux yeux bleus, elle-même filée par un bellâtre pommadé, puis s’éprend, dans une pâtisserie du boulevard Haussmann, d’une jeune fille aux yeux verts. Le soir, il monte dans le rapide de Marseille auprès de l’Anglaise, Constance Bakefield, qui a deviné son vrai nom. Dans la nuit, trois hommes masqués l’assomment et étranglent sa voisine ; deux voyageurs sont abattus au bout de la voiture. Parmi les fuyards, Raoul reconnaît la demoiselle aux yeux verts. Le bellâtre, le commissaire Marescal, prend l’enquête en main à la gare de Beaucourt ; la jeune fille est arrêtée, Raoul la fait évader, lui vole un baiser, et elle s’enfuit.",
+      "Il la retrouve et la sauve encore : à Nice, villa Faradoni, où une brute nommée Jodot l’enlève ; à Monte-Carlo, où Marescal la prend au piège d’un chantage monté par son compagnon Guillaume ; à Toulouse, puis au couvent Sainte-Marie, près de Luz, où elle a grandi. Elle s’appelle Aurélie d’Asteux, belle-fille de Brégeac, le supérieur de Marescal au ministère de l’Intérieur. Tous la persécutent pour un secret : à six ans, son grand-père lui a montré un lieu qui doit l’enrichir à sa majorité ; elle n’en garde que des images et un bruit de cloches.",
+      "À Paris, Raoul escamote une bouteille étiquetée « Eau de Jouvence » que se disputent Jodot, Brégeac et Marescal : elle renferme un aveu signé de Brégeac. Le 12 juillet, Marescal vient arrêter Aurélie. Mais son agent Sauvinoux n’est autre que Raoul, qui rétablit la vérité. Dix-huit ans plus tôt, Brégeac a lancé Jodot, Loubeaux et Ancivel sur le vieux d’Asteux, mort sous leurs coups sans parler. Dans le rapide, Jodot et les frères Loubeaux voulaient enlever Aurélie ; ils ont étranglé miss Bakefield par méprise, puis Guillaume Ancivel, en se défendant, a tué les deux frères et entraîné Aurélie, déguisée de force. Elle se taisait parce que Jodot menaçait de dénoncer Brégeac, que sa mère mourante lui avait demandé de ne jamais accuser. Tenu par ses lettres galantes, Marescal capitule ; Brégeac se suicide.",
+      "Le 15 août, Raoul conduit Aurélie en Auvergne, au lac de Juvains, domaine du marquis de Talençay, ami du grand-père. Mais Jodot et Guillaume ont tué le marquis, fermé l’écluse et tiennent la grotte sous leurs fusils : l’eau monte, Aurélie avoue son amour. Raoul traverse le lac à la nage, bluffe les bandits, se nomme et leur fait ouvrir les vannes. Au matin, le lac vidé découvre une ville thermale romaine et sa source radioactive. Revenus piller les ruines, Jodot et Guillaume se battent, sont ensevelis sous un mur et noyés par l’eau qui remonte. Bouleversée par tant de morts, Aurélie déchire le testament qui la faisait héritière et devient cantatrice à Bruxelles sous le nom de Lucie Gautier, toute à son amour. Raoul achète le domaine et en garde le secret."
+    ],
+    "personnages": [
+      "Raoul de Limézy — baron et prétendu explorateur, trente-quatre ans : Arsène Lupin",
+      "Aurélie d’Asteux — la demoiselle aux yeux verts, héritière malgré elle d’un secret d’enfance",
+      "Rodolphe Marescal — commissaire aux recherches internationales, bellâtre ambitieux, amoureux éconduit d’Aurélie",
+      "Brégeac — beau-père d’Aurélie, directeur des affaires judiciaires au ministère de l’Intérieur, instigateur du crime d’autrefois",
+      "Jodot — ancien associé des frères Loubeaux, étrangleur de miss Bakefield et meurtrier du grand-père",
+      "Guillaume Ancivel — coulissier et cambrioleur, faux protecteur d’Aurélie",
+      "Constance Bakefield — fille de lord Bakefield, journaliste et voleuse internationale, étranglée par méprise",
+      "Arthur et Gaston Loubeaux — placiers en champagne de Neuilly, agresseurs tués dans le rapide",
+      "Le marquis de Talençay — vieil original de Juvains, ami d’Étienne d’Asteux, gardien du lac",
+      "Victoire — vieille nourrice de Raoul"
+    ],
+    "lieux": [
+      "Paris (boulevard Haussmann, hôtel Concordia, gare de Lyon, rue de Courcelles, rue de Rivoli, rue Duplan)",
+      "Gare de Beaucourt et Romillaud, sur la ligne de Marseille, après Laroche",
+      "Nice (villa Faradoni, route de Cimiez, Majestic Palace)",
+      "Monte-Carlo (hôtel Bellevue)",
+      "Toulouse (théâtre municipal, Grand-Rond)",
+      "Luz et Saint-Sauveur (couvent des sœurs Sainte-Marie), Pierrefitte-Nestalas, Lourdes",
+      "Neuilly, bords de Seine (villa des frères Loubeaux)",
+      "Clermont-Ferrand et Royat",
+      "Village et lac de Juvains (Auvergne)",
+      "Bruxelles (bois de la Cambre, Théâtre-Royal)",
+      "Cherbourg (évoqué)"
+    ],
+    "identites": [
+      "Raoul de Limézy, parfois écrit Limésy (baron, explorateur retour du Tibet)",
+      "Sauvinoux (agent de police au service de Marescal)",
+      "un paysan en limousine et béret basque (route de Pierrefitte)",
+      "M. Lenormand, chef de la Sûreté (épilogue)",
+      "Horace Velmont et Raoul d’Andrésy (pseudonymes rappelés par miss Bakefield)"
+    ],
+    "themes": [
+      "innocence persécutée",
+      "secret d’enfance",
+      "cité engloutie",
+      "fontaine de Jouvence",
+      "duel avec la police",
+      "amour"
+    ],
+    "enigme": "L’étiquette de la bouteille « Eau de Jouvence » (bicarbonate de soude 1,349 g, de potasse 0,435, de chaux 1,000, « millicuries ») reproduit, à une ligne près, l’analyse des eaux de Royat : Raoul en déduit le lac de Juvains (du latin Juventia, Jouvence), où le vent du nord-est apporte les cloches de Clermont-Ferrand. Sous le petit lac dort une ville thermale romaine — forum, voie triomphale, temple de la Jeunesse et source tiède très radioactive — noyée après la mort de Théodose par le proconsul Fabius Aralla (« en prévision des Scythes et des Borusses, les eaux du lac ont recouvert les dieux que j’aimais ») ; une écluse à manivelle retient l’eau, et quatre poignées de fer, tirant par des chaînes des plaques de fonte, ouvrent les vannes qui vident le lac en sept à huit heures.",
+    "citation": {
+      "texte": "Je n’ai pas besoin de regarder pour voir, ni de réfléchir pour deviner.",
+      "source": "chapitre I, « …Et l’Anglaise aux yeux bleus »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Demoiselle_aux_yeux_verts",
+      "https://fr.wikipedia.org/wiki/La_Demoiselle_aux_yeux_verts"
+    ]
+  },
+  {
+    "id": "homme-a-la-peau-de-bique",
+    "titre": "L’Homme à la peau de bique",
+    "annee": 1927,
+    "prepublication": "Version anglaise dès 1912 (« A Tragedy in the Forest of Morgues », dans The Confessions of Arsène Lupin) ; texte français dans le recueil collectif L’Amour selon des romanciers français (Baudinière, 1927)",
+    "genre": "nouvelle",
+    "recueil": null,
+    "ordre": 51,
+    "epoque": "un dimanche d’automne, aux premières gelées",
+    "accroche": "Une automobile folle traverse un village à la sortie de la messe ; ce que l’on trouve ensuite défie toute logique — sauf celle d’Arsène Lupin, qui tranche l’affaire sans quitter Paris.",
+    "resume": [
+      "Un dimanche d’automne, à la sortie de la messe, une automobile lancée à toute allure traverse le village de Saint-Nicolas : au volant, un homme en peau de bique, casquette de fourrure et grosses lunettes ; près de lui, une femme ensanglantée qui hurle. La voiture culbute au tournant de la forêt de Morgues. On y trouve la femme, la tête écrasée sous un bloc de pierre apporté de quarante mètres ; le conducteur a disparu. À dix-huit kilomètres de là, on découvre ensuite le cadavre d’un homme au crâne fracassé, près d’une demi-bouteille de cognac au goulot brisé. L’assassin, lui, revient déposer sa fourrure, sa casquette, ses lunettes, fait disparaître deux chiens-loups et plante en terre un canon de fusil orné d’une colchique.",
+      "Mis au défi par un journal, Arsène Lupin répond par lettre : tant d’actes absurdes désignent une brute, rendue furieuse par l’eau-de-vie ; qu’on cherche en l’air, dans les arbres. Quatre hobereaux y abattent le coupable : l’homme-singe que M. et Mme Bragoff, ses victimes, ramenaient d’Australie. Enfermé au Jardin d’Acclimatation sous le nom de Trois Étoiles, il reçoit la visite de Lupin, qui avoue en riant avoir repris la démonstration d’Edgar Poe."
+    ],
+    "personnages": [
+      "Arsène Lupin — résout l’affaire à distance, par un télégramme et une lettre à un journal",
+      "M. Bragoff — archéologue venu d’Australie, première victime",
+      "Mme Bragoff — son épouse, emportée mourante sur le siège de l’auto",
+      "Trois Étoiles — l’homme-singe domestique des Bragoff, l’« homme à la peau de bique »",
+      "Le narrateur — familier de Lupin, qui lui reproche d’avoir copié Edgar Poe"
+    ],
+    "lieux": [
+      "Saint-Nicolas",
+      "forêt de Morgues",
+      "Marseille",
+      "Paris",
+      "Jardin d’Acclimatation",
+      "Australie"
+    ],
+    "identites": [],
+    "themes": [
+      "crime absurde",
+      "hommage à Edgar Poe",
+      "homme-singe",
+      "détective en fauteuil",
+      "presse"
+    ],
+    "enigme": "L’assassin n’est pas un homme : c’est l’homme-singe des Bragoff qui, ayant avalé d’un coup une demi-bouteille de cognac Trois Étoiles, tue ses maîtres à coups de pierre, s’enfuit dans l’auto qu’il sait à peine conduire, puis se cache à la cime des arbres, à deux ou trois cents mètres du tournant.",
+    "citation": {
+      "texte": "Le drame Saint-Nicolas est un mystère pour enfants en nourrice.",
+      "source": "texte unique, sans chapitres (télégramme d’Arsène Lupin)"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Homme_à_la_peau_de_bique",
+      "https://fr.wikipedia.org/wiki/L'Homme_à_la_peau_de_bique"
+    ]
+  },
+  {
+    "id": "agence-barnett",
+    "titre": "L’Agence Barnett et Cie",
+    "annee": 1928,
+    "prepublication": "Trois nouvelles dans Lectures pour tous, oct. 1927 – janv. 1928",
+    "genre": "recueil",
+    "recueil": null,
+    "ordre": 52,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "Une agence de détective qui ne demande jamais un sou : huit affaires pour comprendre comment son patron, le goguenard Jim Barnett, s’arrange pour ne jamais travailler à perte.",
+    "resume": [
+      "Rue de Laborde, une modeste boutique porte l’enseigne « Agence Barnett et Cie — Renseignements gratuits ». Sous sa redingote râpée et derrière son monocle, Jim Barnett débrouille en se jouant les affaires qui laissent court l’inspecteur Béchoux, élève de Ganimard, policier élégant, honnête et vite dépassé. Béchoux vient chercher son aide, puis enrage : car si Barnett ne réclame jamais un centime à ses clients, il se paie lui-même, aux dépens des coupables ou des fautifs — un bijou, un autographe, des liasses, parfois mieux encore.",
+      "L’avant-propos, « Rendons à César », lève le masque : Barnett n’est autre qu’Arsène Lupin, et ces huit aventures se placent peu d’années avant la guerre. De l’une à l’autre, le duel amical du détective et de l’inspecteur tourne à la comédie, jusqu’à une arrestation pour rire."
+    ],
+    "personnages": [
+      "Jim Barnett — détective privé à la redingote luisante, masque d’Arsène Lupin",
+      "L’inspecteur Béchoux — policier de la Sûreté, élève de Ganimard, collaborateur et dupe de Barnett",
+      "Olga Vaubant — chanteuse-acrobate des Folies-Bergère, ancienne femme de Béchoux",
+      "M. Formerie — juge d’instruction ambitieux et susceptible"
+    ],
+    "lieux": [
+      "Paris",
+      "rue de Laborde",
+      "faubourg Saint-Germain",
+      "Marly",
+      "Rouen",
+      "Vaneuil",
+      "Mazurech (Creuse)",
+      "Guéret"
+    ],
+    "identites": [
+      "Jim Barnett",
+      "baron de Laureins",
+      "Sylvestre, valet de chambre"
+    ],
+    "themes": [
+      "détective privé",
+      "justicier voleur",
+      "duel Barnett-Béchoux",
+      "humour",
+      "notables démasqués"
+    ],
+    "enigme": "Chaque affaire a double détente : Barnett reconstitue le crime sous les yeux du coupable, qui s’effondre alors qu’aucune preuve n’existe, puis il opère en sourdine un « prélèvement » que Béchoux ne découvre qu’après coup.",
+    "citation": {
+      "texte": "L’Agence Barnett est entièrement gratuite, madame la baronne.",
+      "source": "chapitre I, Les Gouttes qui tombent"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie",
+      "https://fr.wikipedia.org/wiki/L'Agence_Barnett_et_Cie"
+    ]
+  },
+  {
+    "id": "gouttes-qui-tombent",
+    "titre": "Les Gouttes qui tombent",
+    "annee": 1928,
+    "prepublication": "Lectures pour tous, oct. 1927",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 1,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "Un cambriolage où rien n’a disparu, un mari mourant qui réclame l’eau du robinet : la baronne Assermann va apprendre ce que coûtent des renseignements gratuits.",
+    "resume": [
+      "La baronne Valérie Assermann, femme d’un vieux banquier cardiaque, appelle Barnett après un cambriolage manqué dans son boudoir, où l’on a ramassé le poinçon et la demi-bougie d’un plombier pourtant parti pour Bruxelles. En quelques minutes, Barnett devine le coffre-fort caché, puis établit que le collier de perles à trois rangs, estimé cinq cent mille francs, a été remplacé par sa copie — et par le mari lui-même, pour punir une épouse volage. Congédié, il laisse Béchoux fouiller huit jours en vain. Le baron meurt en murmurant « les gouttes qui tombent », après s’être fait ouvrir le robinet de son lavabo ; un second testament déshérite Valérie au profit de deux cousines.",
+      "Ruinée, elle court rue de Laborde. Barnett explique tout : les perles attendaient dans le tuyau de vidange que l’eau les emporte. Mais il les en avait retirées la nuit même, avec le testament. Le marché est simple : le collier ou l’héritage de dix millions. Valérie sort sans un mot, laissant les trois cent quarante-cinq perles, que Barnett empoche."
+    ],
+    "personnages": [
+      "Jim Barnett — détective de l’agence, qui se démaquille en fin de récit",
+      "Valérie Assermann — « la belle Valérie », baronne orgueilleuse et légère",
+      "Le baron Assermann (Léon-Joseph) — banquier mourant, mari rancunier",
+      "L’inspecteur Béchoux — policier qui a recommandé Barnett et fouille l’hôtel",
+      "Le notaire — dépositaire des deux testaments"
+    ],
+    "lieux": [
+      "Paris",
+      "faubourg Saint-Germain",
+      "rue de Laborde",
+      "Bruxelles",
+      "Anvers"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "vengeance conjugale",
+      "collier de perles",
+      "cachette",
+      "testament",
+      "chantage élégant"
+    ],
+    "enigme": "Le baron a fait relever par un plombier le tuyau de vidange de son lavabo pour y former un cul-de-sac, percé d’un trou d’un centimètre que ferme un bouchon de caoutchouc : il y a glissé les vraies perles, que l’eau du robinet, ouvert par sa femme au moment de sa mort, devait entraîner à jamais.",
+    "citation": {
+      "texte": "Une jolie femme n’est jamais l’obligée de personne.",
+      "source": "chapitre I, Les Gouttes qui tombent"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_I"
+    ]
+  },
+  {
+    "id": "lettre-d-amour-du-roi-george",
+    "titre": "La Lettre d’amour du roi George",
+    "annee": 1928,
+    "prepublication": "",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 2,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "Trois témoins jurent l’avoir vu fuir le lieu du crime, cinq autres l’ont vu au même instant fumer sa pipe chez lui : qui ment, autour du cadavre d’un vieux bouquineur ?",
+    "resume": [
+      "Béchoux, méfiant mais embarrassé, emmène Barnett près de Marly : le bonhomme Vaucherel, ancien libraire, a été poignardé dans sa « Chaumière », un tiroir fracturé. Les trois cousins Gaudu jurent avoir vu fuir M. Leboc, l’ami de la victime ; or cinq passants ont vu Leboc fumer à sa fenêtre, à Fontines. Barnett fait saisir dans le portefeuille de Leboc une carte percée de quatre trous, celle de miss Élisabeth Lovendale. La vieille Anglaise raconte qu’elle offrait cinquante mille francs à Vaucherel pour le tome XIV d’un Richardson dont la reliure cachait une lettre d’amour de George IV à son aïeule.",
+      "Le juge Formerie exhibe triomphalement le volume, trouvé chez les Gaudu… jusqu’au moment où il aperçoit Leboc à sa fenêtre et à son bras tout ensemble. Leboc s’effondre : il a tué son ami, qui refusait de partager, puis chargé les Gaudu. La lettre, dit-il, est dans le fourneau d’une pipe : elle n’y est plus. Trois mois plus tard, à Londres, un gentleman très distingué la cède aux Lovendale pour cent mille francs — et détourne en prime un wagon d’épicerie fine."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, « collectionneur d’autographes des rois d’Angleterre »",
+      "L’inspecteur Béchoux — qui commence à comprendre la gratuité de l’agence",
+      "M. Formerie — juge d’instruction pointilleux, pressé de briller",
+      "M. Leboc — fonctionnaire en retraite, ami placide du bonhomme Vaucherel",
+      "Miss Élisabeth Lovendale — Anglaise volubile, sœur des plus gros épiciers de Londres",
+      "Les trois cousins Gaudu — valets de ferme et braconniers, accusateurs accusés"
+    ],
+    "lieux": [
+      "Fontines",
+      "forêt de Marly",
+      "la Chaumière",
+      "Paris",
+      "quai Voltaire",
+      "Londres"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "faux alibi",
+      "trompe-l’œil",
+      "bibliophilie",
+      "juge ridiculisé",
+      "lettre compromettante"
+    ],
+    "enigme": "L’alibi de Leboc est une toile peinte : son portrait, la pipe aux lèvres, brossé par la même main que celui de Vaucherel et dressé dans le cadre de sa fenêtre, que les passants voyaient à vingt mètres derrière la grille. La lettre n° 14 était roulée au creux d’une pipe pendue au mur, sous les cendres.",
+    "citation": {
+      "texte": "L’agence est gratuite. Rien dans les mains, rien dans les poches.",
+      "source": "chapitre II, La Lettre d’amour du roi George"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_II"
+    ]
+  },
+  {
+    "id": "partie-de-baccara",
+    "titre": "La Partie de baccara",
+    "annee": 1928,
+    "prepublication": "",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 3,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "À Rouen, une nuit de jeu entre gens honorables s’achève par un mort dans la rotonde du cercle ; pour une fois, jure Béchoux, il n’y aura rien à prélever.",
+    "resume": [
+      "À Rouen, Béchoux appelle Barnett au secours de l’ingénieur Fougeraie. Au Cercle, après une nuit de baccara, le riche Paul Erstein a été tué dans la rotonde d’un coup à la tempe ; l’arme, un coup de poing américain, a été retrouvée dans une caisse à fleurs du balcon voisin, celui de Fougeraie, dont la femme écrivait à la victime. Les quatre industriels de Maromme qui jouaient avec Erstein — Auvard, Dupin, Batinet et Maxime Tuillier — affirment que les trois derniers coups avaient annulé leurs pertes.",
+      "Barnett obtient cinq jours, puis une reconstitution. Béchoux tient la banque et, cette fois, gagne jusqu’au bout ; Barnett, mimant Tuillier, le suit dans la rotonde et revient distribuer les liasses. Tuillier, au bord de la ruine, s’écroule et avoue. Barnett accable ensuite ses trois amis, qui ont repris leur argent sans vouloir comprendre et se sont tus. Il refuse toute récompense… mais les billets remis aux magistrats sont faux. Béchoux n’en doute pas : dans la rotonde, Barnett a troqué contre des imitations les vraies liasses, qui revenaient aux héritiers d’Erstein."
+    ],
+    "personnages": [
+      "Jim Barnett — détective et comédien, qui rejoue le crime",
+      "L’inspecteur Béchoux — banquier d’un soir, puis dupe furieuse",
+      "Paul Erstein — rentier et joueur, la victime",
+      "Maxime Tuillier — jeune industriel de Maromme, endetté",
+      "Alfred Auvard — le plus notable des joueurs, porte-parole des trois amis",
+      "M. et Mme Fougeraie — l’ingénieur soupçonné et son épouse"
+    ],
+    "lieux": [
+      "Rouen",
+      "le Cercle (Centre Normand)",
+      "quais de la Seine",
+      "Maromme"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "jeu",
+      "reconstitution",
+      "complicité du silence",
+      "notables",
+      "faux billets"
+    ],
+    "enigme": "Erstein n’a pas perdu les trois « quitte ou double » : il les a gagnés. Tuillier l’a suivi dans la rotonde, l’a assommé, a enjambé le mètre vingt qui sépare les balcons pour enfouir l’arme chez le voisin, puis a rendu leur argent à ses amis en prétendant qu’Erstein n’en voulait pas ; leur silence l’a couvert.",
+    "citation": {
+      "texte": "C’est sa force et sa noblesse. Nous travaillons pour la gloire.",
+      "source": "chapitre III, La Partie de baccara"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_III"
+    ]
+  },
+  {
+    "id": "homme-aux-dents-d-or",
+    "titre": "L’Homme aux dents d’or",
+    "annee": 1928,
+    "prepublication": "",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 4,
+    "epoque": "un 4 mars, peu d’années avant la guerre",
+    "accroche": "Le curé a vu deux dents d’or à gauche ; le suspect en porte deux à droite. Sur ce détail minuscule, Barnett bâtit toute une histoire d’amour et de convoitise.",
+    "resume": [
+      "À Vaneuil, l’abbé Dessole garde un trésor de neuf pièces d’orfèvrerie légué au dix-huitième siècle. Une nuit, il surprend dans sa chambre un homme à chapeau gris et col marron, deux dents d’or luisant à gauche : le reliquaire et tout le trésor ont disparu. Béchoux arrête aussitôt M. Vernisson, commis voyageur en épingles, qui passe à Vaneuil chaque 4 mars ; tout concorde, sauf que ses dents d’or sont à droite.",
+      "Barnett s’amuse, rôde une nuit, puis explique. Vernisson vient pleurer en secret, à l’insu d’une épouse jalouse, sur la tombe d’Angélique, son amour d’autrefois. Quelqu’un du pays a copié sa silhouette pour le faire accuser : le baron de Gravières, voisin du presbytère, ruiné par la spéculation. Confondu sans l’ombre d’une preuve, le baron avoue et conduit tout le monde à la meule de foin où dorment les neuf objets ; le curé pardonne. Mais, la nuit précédente, les meubles anciens, pendules et tapisseries que le baron comptait vendre ont quitté sa remise — dans sa propre auto. Porter plainte ? Barnett le lui déconseille en souriant."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, qui démontre plus qu’il ne prouve",
+      "L’inspecteur Béchoux — sûr de tenir son coupable",
+      "L’abbé Dessole — curé de Vaneuil, gardien anxieux du trésor",
+      "Alexandre Vernisson — commis voyageur en épingles, dit « M. Quatre-Mars »",
+      "Le baron de Gravières — hobereau voisin, fidèle paroissien"
+    ],
+    "lieux": [
+      "Vaneuil",
+      "le presbytère et l’église",
+      "auberge Hippolyte",
+      "Chantilly",
+      "Arras"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "trésor d’église",
+      "faux coupable",
+      "miroir",
+      "amour secret",
+      "voleur volé"
+    ],
+    "enigme": "Réveillé en sursaut et tourné vers la cheminée, le curé a éclairé non le voleur mais son reflet dans la glace, qui met à gauche ce qui est à droite. Quant aux dents, c’était une feuille de papier doré, achetée trois mois plus tôt à Vaneuil par le baron, déguisé en Vernisson.",
+    "citation": {
+      "texte": "Qu’on n’avertisse pas ma femme…",
+      "source": "chapitre IV, L’Homme aux dents d’or"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_IV"
+    ]
+  },
+  {
+    "id": "douze-africaines-de-bechoux",
+    "titre": "Les Douze Africaines de Béchoux",
+    "annee": 1928,
+    "prepublication": "Lectures pour tous, nov. 1927",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 5,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "Cette fois, c’est Béchoux lui-même qu’on a volé : toutes ses économies se sont évanouies dans une maison dont personne n’a pu sortir — et Barnett y prend des leçons de flûte.",
+    "resume": [
+      "Nicolas Gassire, homme d’affaires du quartier des Invalides, se fait voler dans sa chambre, à neuf heures moins cinq, un paquet de titres — dont les douze actions des Mines Africaines où Béchoux a mis toutes ses économies. Personne n’a pu sortir : Béchoux boucle la maison, fouille locataires, colis et logements, jusqu’à celui du député Touffémont, ancien ministre. Rien. Barnett, appelé puis chassé, s’installe quand même : leçons de flûte chez Mlle Haveline, dictée de ses mémoires chez Mlle Legoffier, et chaque soir un carton de vieilleries que Béchoux fouille en rageant.",
+      "Une dispute entre les deux demoiselles livre un nom : la concierge, Mme Alain, qui a volé pour un fils vaurien. Elle nie, et les titres restent introuvables. Vaincu, Béchoux se rend rue de Laborde : ses douze Africaines sont déjà dans sa poche. Barnett a repris le paquet en faisant bousculer le député, une nuit. Quant aux titres de Gassire, fripouille qui s’apprêtait à filer à Bruxelles avec l’argent de ses clients, ils sont vendus et l’argent « distribué » : Barnett garde le magot."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, élève flûtiste et mémorialiste d’occasion",
+      "L’inspecteur Béchoux — volé, en congé, prêt à toutes les concessions",
+      "Nicolas Gassire — homme d’affaires et usurier, propriétaire de la maison",
+      "M. Touffémont — député, ancien ministre, inséparable de son portefeuille",
+      "Mme Alain — la concierge, femme active et réjouie",
+      "Mlle Haveline et Mlle Legoffier — professeur de flûte et dactylographe du troisième"
+    ],
+    "lieux": [
+      "Paris",
+      "quartier des Invalides",
+      "rue de Laborde",
+      "Chambre des députés",
+      "Bruxelles"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "huis clos",
+      "objet invisible",
+      "satire politique",
+      "voleur volé",
+      "Béchoux complice malgré lui"
+    ],
+    "enigme": "Affolée, la concierge a fourré le paquet dans une poche à soufflet du portefeuille d’ancien ministre que Touffémont avait posé sur la cheminée de la loge. Le député, qui ne l’ouvre jamais, a sorti et rentré les titres deux fois par jour sous les yeux de Béchoux, lequel fouillait tout sauf cela.",
+    "citation": {
+      "texte": "Ça ne s’envole pas à travers les plafonds, douze Africaines, que diable !",
+      "source": "chapitre V, Les Douze Africaines de Béchoux"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_V"
+    ]
+  },
+  {
+    "id": "hasard-fait-des-miracles",
+    "titre": "Le hasard fait des miracles",
+    "annee": 1928,
+    "prepublication": "Lectures pour tous, janv. 1928",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 6,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "Au pied d’un donjon de trente mètres que nul ne peut gravir, un jeune comte gît sur les roches de la Creuse ; sa sœur parle de crime, et d’un coup de fusil qui n’a touché personne.",
+    "resume": [
+      "Béchoux est envoyé à Mazurech, dans la Creuse : le jeune comte Jean d’Alescar a été trouvé mort sur les roches de la rivière, au pied du Vieux-Donjon. Accident, dit-on ; sa sœur Élisabeth accuse le châtelain, Georges Cazévon, dont le père avait jadis pris le domaine en gage d’un prêt de deux cent mille francs. Jean croyait cette somme cachée par leur père au sommet de la tour, haute de trente mètres et sans escalier ; il attendait un miracle. À six heures et quart, un coup de feu a retenti.",
+      "Barnett, arrivé avant Béchoux, pêche, rêvasse, court à Guéret, puis se présente seul chez Cazévon, tireur émérite. Là, il déroule tout : le prêt avait été remboursé, c’est le reçu qui dormait là-haut ; Jean l’a atteint, et Cazévon l’a fait tomber. Barnett exhibe le reçu, que Jean avait lié à une pierre jetée de la tour. Devant Béchoux ébahi, Cazévon « offre » le domaine à Mlle d’Alescar, avec un chèque de cent mille francs. Elle déchire le chèque — un vieux chèque périmé : le vrai, Barnett vient de l’encaisser."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, « collaborateur de l’inspecteur Béchoux »",
+      "L’inspecteur Béchoux — envoyé spécial de la Préfecture, qui ne voit rien",
+      "Élisabeth d’Alescar — sœur de la victime, dernière de sa lignée",
+      "Jean d’Alescar — jeune comte obsédé par le donjon de ses ancêtres",
+      "Georges Cazévon — riche industriel, président du Conseil général, fin tireur",
+      "Le sieur Gréaume — ancien comptable des Cazévon, à Guéret"
+    ],
+    "lieux": [
+      "Mazurech",
+      "le Vieux-Donjon",
+      "le Manoir",
+      "la Creuse",
+      "Guéret",
+      "Paris"
+    ],
+    "identites": [
+      "Jim Barnett"
+    ],
+    "themes": [
+      "donjon inaccessible",
+      "héritage spolié",
+      "hasard",
+      "tireur d’élite",
+      "reçu caché"
+    ],
+    "enigme": "Un ballon libre, passé dans la nuit, a lâché un rouleau de corde qui s’est pris aux créneaux du donjon et dans un arbre de la terrasse : Jean en a noué les deux bouts et a grimpé. De sa fenêtre, à deux cent cinquante mètres, Cazévon a coupé la corde d’une balle.",
+    "citation": {
+      "texte": "Il n’y a plus que le hasard qui fasse des miracles.",
+      "source": "chapitre VI, Le hasard fait des miracles"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_VI"
+    ]
+  },
+  {
+    "id": "gants-blancs-guetres-blanches",
+    "titre": "Gants blancs… guêtres blanches…",
+    "annee": 1928,
+    "prepublication": "",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 7,
+    "epoque": "peu d’années avant la guerre",
+    "accroche": "On a volé une chambre à coucher tout entière, lit de la Pompadour compris, dans une maison où nul n’entre sans sonner. La victime ? L’ancienne femme de Béchoux.",
+    "resume": [
+      "Béchoux, divorcé depuis six ans d’Olga Vaubant, chanteuse-acrobate des Folies-Bergère, reçoit d’elle un pneumatique : on a déménagé en une soirée toute sa chambre Louis XV, après avoir encapuchonné sa mère. Or la maison, près du Luxembourg, ne s’ouvre qu’au cordon, et les concierges jurent que personne n’a sonné de la nuit. Troublé par son ancienne épouse, Béchoux supplie Barnett de l’aider — et de ne rien prélever. Barnett promet la chambre pour le mardi suivant, se fait traiter de bluffeur, puis fume six jours dans son fauteuil.",
+      "Le lundi, il guette dans la loge, après avoir tendu un piège : un coffret d’argenterie laissé en dépôt par un faux baron de Laureins. Il démasque Del Prego, le professeur de gymnastique d’Olga, déjà assassin sous les noms de Ben-Vali et d’Avernoff, terrasse seul les deux bandits et laisse la gloire à Béchoux. Le mardi, Del Prego désigne le hangar de banlieue où dort la chambre. Pas un sou de bénéfice, cette fois : Barnett enlève Olga, et l’agence ferme « pour cause de flirt »."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, acrobate à ses heures",
+      "L’inspecteur Béchoux — ex-mari encore amoureux",
+      "Olga Vaubant — chanteuse-acrobate des Folies-Bergère, gamine de Paris",
+      "Del Prego — professeur de gymnastique, masseur et marchand de pommades",
+      "La mère d’Olga — « presque assassinée » par les cambrioleurs"
+    ],
+    "lieux": [
+      "Paris",
+      "quartier du Luxembourg",
+      "Folies-Bergère",
+      "galeries de l’Odéon",
+      "rue de Laborde",
+      "Rome",
+      "Sicile"
+    ],
+    "identites": [
+      "Jim Barnett",
+      "baron de Laureins"
+    ],
+    "themes": [
+      "cambriolage impossible",
+      "déguisement voyant",
+      "music-hall",
+      "piège",
+      "rivalité amoureuse"
+    ],
+    "enigme": "Del Prego se rend voyant — complet gris, chapeau clair, gants et guêtres blancs — et multiplie les allées et venues : nul ne remarque qu’il est entré une fois de plus qu’il n’est sorti. La dernière entrée est celle d’un complice vêtu comme lui, qui se cache dans un placard du vestibule et opère la nuit.",
+    "citation": {
+      "texte": "On a volé ma chambre à coucher. Ma pauvre mère presque assassinée. Viens. — Olga.",
+      "source": "chapitre VII, Gants blancs… guêtres blanches…"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_VII"
+    ]
+  },
+  {
+    "id": "bechoux-arrete-jim-barnett",
+    "titre": "Béchoux arrête Jim Barnett",
+    "annee": 1928,
+    "prepublication": "",
+    "genre": "nouvelle",
+    "recueil": "agence-barnett",
+    "ordre": 8,
+    "epoque": "un peu avant la Grande Guerre",
+    "accroche": "Un député se laisse accuser d’assassinat plutôt que de parler ; tout dépend d’une photographie introuvable. Béchoux tient enfin l’occasion de coffrer Barnett — croit-il.",
+    "resume": [
+      "Le député Jean Desroques, chef de l’opposition, est écroué : on l’accuse d’avoir enlevé au Bois de Boulogne Christiane Véraldy, femme d’un puissant financier, puis de l’avoir jetée de son automobile sur la route de Chartres. Il avoue le rapt, nie le meurtre et se tait. Pendant la perquisition, il a arraché à Béchoux une photographie roulée, aussitôt disparue. Béchoux, qui croit surprendre Barnett avec une bohémienne au Trocadéro, s’installe chez le père de l’inculpé, le général Desroques, et finit par y amener le gardien de la paix Rimbourg, seul témoin de la scène.",
+      "Aussitôt le valet Sylvestre marche sur les mains : c’est Barnett, qui s’est servi de Béchoux pour approcher l’agent. La photographie et les lettres jointes disent tout : Christiane, jadis ouvrière, avait eu de Jean un fils ; le général avait empêché le mariage. L’enfant mort, elle s’est tuée. Le général proclamera la vérité. Béchoux « arrête » pour la forme Barnett, qui s’évade… en gardant une lettre prouvant que Véraldy savait tout : il la lui vendra cher. Béchoux, lui, passe brigadier."
+    ],
+    "personnages": [
+      "Jim Barnett — détective, de retour d’un voyage amoureux en Espagne",
+      "L’inspecteur Béchoux — chargé d’intercepter la photographie et d’arrêter Barnett",
+      "Jean Desroques — député, chef de l’opposition, muet par scrupule",
+      "Le général Desroques — son père, vieil officier passionné",
+      "Christiane Véraldy — épouse du financier, morte sur la route de Chartres",
+      "Rimbourg — gardien de la paix, ancien camarade de régiment du député"
+    ],
+    "lieux": [
+      "Paris",
+      "Préfecture de police",
+      "place du Trocadéro",
+      "avenue Kléber",
+      "Bois de Boulogne",
+      "route de Chartres",
+      "Grenade"
+    ],
+    "identites": [
+      "Jim Barnett",
+      "Sylvestre, valet de chambre du général Desroques"
+    ],
+    "themes": [
+      "scandale politique",
+      "cachette introuvable",
+      "honneur et silence",
+      "mystification",
+      "adieux de Béchoux"
+    ],
+    "enigme": "La photographie était dans le bâton blanc de l’agent Rimbourg : un bâton de frêne évidé, dont le manche se dévisse sur une virole de cuivre et qui renferme un tube où tenaient le portrait roulé, quatre lettres et un télégramme. Barnett l’a pris au ceinturon en le remplaçant par un autre.",
+    "citation": {
+      "texte": "Je vous arrête, Jim Barnett.",
+      "source": "chapitre VIII, Béchoux arrête Jim Barnett"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/L’Agence_Barnett_et_Cie/Chapitre_VIII"
+    ]
+  },
+  {
+    "id": "demeure-mysterieuse",
+    "titre": "La Demeure mystérieuse",
+    "annee": 1929,
+    "prepublication": "Le Journal, 25 juin – 31 juil. 1928",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 53,
+    "epoque": "Année non précisée ; l’action court sur un printemps et se dénoue fin avril (départ des Mélamare fixé au « jeudi vingt-huit avril », vente la veille), l’épilogue se passant deux semaines plus tard « sous l’éclatant soleil de juillet »",
+    "accroche": "Deux jeunes femmes enlevées reconnaissent, marche pour marche, l’hôtel d’un comte irréprochable — et pourtant ni elles ni lui ne mentent.",
+    "resume": [
+      "À l’Opéra, pendant un gala de charité où défilent des robes de couturiers, un début d’incendie provoqué permet à un inconnu d’enlever l’actrice Régine Aubry, parée d’une tunique de diamants appartenant au lapidaire Van Houben. Conduite en auto dans un hôtel particulier, elle y est dépouillée par l’homme et une complice, puis relâchée. Huit jours plus tard, le même couple enlève Arlette Mazolle, mannequin chez Chernitz, qui s’échappe par le jardin. Jean d’Enneris, gentilhomme navigateur en qui le brigadier Béchoux reconnaît Jim Barnett, s’empare de l’affaire : un nom donné par Arlette et une annonce réclamant quelques babioles volées le mènent 13, rue d’Urfé, chez le comte Adrien de Mélamare et sa sœur Gilberte. Les deux victimes reconnaissent tout : le perron de six marches, le vestibule dallé, l’escalier de vingt-cinq marches, le salon bleu, jusqu’à la bague de Gilberte. Béchoux découvre la tunique, sans ses diamants, dans la bibliothèque. Le comte, arrêté, tente de se tuer ; d’Enneris fait évader Gilberte.",
+      "On parle d’atavisme : en 1840 puis en 1868, deux Mélamare ont déjà été accusés de vol et d’assassinat, l’un mort dans sa cellule, l’autre suicidé. Gilberte jure qu’ils étaient innocents et croit à une malédiction attachée à l’hôtel. Surgit Antoine Fagerault, ancien soupirant de Gilberte, qui persuade Régine et Arlette d’atténuer leurs témoignages et fait libérer le comte. D’Enneris, qui l’a croisé chez une revendeuse de la rue Saint-Denis mêlée au recel des objets volés, le tient pour le chef de la bande. Or Fagerault le sauve, avec Arlette, d’un garage de Levallois que les Martin — le vieux Dominique et ses filles Laurence et Victorine — allaient incendier, le jour même où ils ont abattu le conseiller municipal Lecourceux. Fiancé à Arlette, prêt à acheter l’hôtel, Fagerault fait dénoncer d’Enneris comme Arsène Lupin.",
+      "Le jour de la vente, d’Enneris l’étend d’un coup de poing, le chloroforme et emmène tout le monde dans le Marais, rue Vieille-des-Marais. Derrière une porte délavée se dresse la réplique exacte de l’hôtel Mélamare. Au XVIIIe siècle, François de Mélamare l’avait fait bâtir et meubler à l’identique pour y retrouver sa maîtresse, l’actrice la Valnéry ; congédiée, celle-ci le fit guillotiner, puis ses descendants, les Martin, commirent leurs crimes dans le salon jumeau pour en accabler les Mélamare. Fagerault, petit-fils de Dominique, a volé les diamants et enlevé les deux femmes ; épris d’Arlette, il s’est retourné contre les siens et a poignardé Victorine au Champ-de-Mars.",
+      "Réveillé, se croyant rue d’Urfé, Fagerault est confondu, tandis que Dominique et Laurence sont pris dans le jardin. Il avoue avoir accroché les diamants au lustre du boudoir : ils n’y sont plus. D’Enneris berne Béchoux avec une issue secrète imaginaire et fait passer Fagerault en Belgique dans l’auto de Van Houben, payé en cristaux de lustre. Les Martin se suicident. Lupin, qui avait pris les diamants la nuit précédente, retrouve Arlette au bord de la Seine : elle l’aime, mais veut qu’il les rende. Il promet de les envoyer à Béchoux et l’emmène en péniche."
+    ],
+    "personnages": [
+      "Jean d’Enneris — gentilhomme navigateur et détective amateur, c’est-à-dire Arsène Lupin",
+      "Arlette Mazolle — mannequin chez le couturier Chernitz, qui rêve d’une « Caisse dotale » pour les ouvrières",
+      "Régine Aubry — actrice, enlevée à l’Opéra avec la tunique de diamants",
+      "Van Houben — lapidaire, « l’Empereur du diamant », propriétaire des pierres volées",
+      "Béchoux — brigadier de la Sûreté, ancien « collaborateur » malgré lui de Jim Barnett",
+      "Adrien de Mélamare — comte, accusé du vol et des enlèvements",
+      "Gilberte de Mélamare — sa sœur, divorcée, que d’Enneris fait évader",
+      "Antoine Fagerault — ami des Mélamare et fiancé d’Arlette, né à Buenos-Ayres, petit-fils de Dominique Martin",
+      "Dominique Martin — vieillard à la jambe fléchissante, petit-fils de la Valnéry, assassin du conseiller Lecourceux",
+      "Laurence et Victorine Martin — ses filles ; Victorine est « la mère Trianon », revendeuse rue Saint-Denis"
+    ],
+    "lieux": [
+      "Paris : l’Opéra, boulevard Haussmann, rue de Mogador",
+      "Hôtel de Mélamare, 13, rue d’Urfé (faubourg Saint-Germain)",
+      "Hôtel de la Valnéry (Folie-Valnéry), rue Vieille-des-Marais, dans le Marais, près de la place des Vosges",
+      "Maison de couture Chernitz, rue du Mont-Thabor",
+      "Rue Verdrel, 55, à Montmartre (logis d’Arlette)",
+      "Avenue Henri-Martin et place du Trocadéro (Régine Aubry)",
+      "Boutique « Le Petit Trianon », rue Saint-Denis",
+      "Rue Lafayette (bureau du conseiller Lecourceux, café Rochambeau)",
+      "14, boulevard de Courcy, à Levallois-Perret (le garage)",
+      "Jardins du Champ-de-Mars",
+      "Parc Monceau (rez-de-chaussée de d’Enneris)",
+      "Rue Laborde (ancienne agence Barnett et Cie)",
+      "La frontière belge",
+      "Les bords de la Seine aux environs de Paris",
+      "Buenos-Ayres"
+    ],
+    "identites": [
+      "Jean d’Enneris (baron, puis vicomte, « gentilhomme-navigateur et gentleman-détective »)",
+      "Jim Barnett (identité antérieure, reconnue par Béchoux)",
+      "Un vieux paysan pêcheur à la ligne (épilogue)"
+    ],
+    "themes": [
+      "maison jumelle",
+      "vengeance héréditaire",
+      "famille maudite",
+      "vol de diamants",
+      "rivalité amoureuse",
+      "mystification de la police"
+    ],
+    "enigme": "Il existe deux hôtels identiques : celui des Mélamare, rue d’Urfé (façade datée de 1750, remeublé en 1772 par François de Mélamare), et sa copie exacte, la « Folie-Valnéry », rue Vieille-des-Marais, à environ trois kilomètres, que François fit bâtir et meubler à l’identique — seul le dehors diffère — pour sa maîtresse, l’actrice la Valnéry (« Florinde »). Congédiée, elle le fit guillotiner avec sa femme Henriette quelques jours avant Thermidor, épousa un sieur Martin, puis elle et son petit-fils Dominique Martin perdirent Jules (1840) et Alphonse de Mélamare (1868) en commettant leurs crimes dans le salon jumeau ; Laurence Martin et Antoine Fagerault recommencent contre Adrien, en volant rue d’Urfé les babioles qui manquaient à la copie, et les diamants sont pendus parmi les cristaux d’un lustre.",
+    "citation": {
+      "texte": "Les Mélamare ont attendu plus d’un siècle. Qu’ils attendent encore quelques minutes !",
+      "source": "Chapitre X, « Le coup de poing »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Demeure_mystérieuse",
+      "https://fr.wikipedia.org/wiki/La_Demeure_mystérieuse"
+    ]
+  },
+  {
+    "id": "cabochon-d-emeraude",
+    "titre": "Le Cabochon d’émeraude",
+    "annee": 1930,
+    "prepublication": "Les Annales politiques et littéraires, 15 nov. 1930",
+    "genre": "nouvelle",
+    "recueil": null,
+    "ordre": 54,
+    "epoque": "au temps de l’agence Barnett, raconté après coup",
+    "accroche": "Une bague de quatre-vingt mille francs disparaît d’un guéridon entre deux airs de piano ; le détective qui se présente ne cherche rien, ne déplace rien — et trouve.",
+    "resume": [
+      "Dans son salon, la princesse Olga raconte à ses amies comment elle a connu Arsène Lupin. Maxime Dervinol, fils d’un banquier escroc qui s’est pendu à la Santé, désintéressait les créanciers de son père et l’aimait sans oser le dire. Un jour, après un déjeuner au Bois, elle pose ses bagues et son sac sur un guéridon pour se mettre au piano ; quand elle se relève, son cabochon d’émeraude, estimé quatre-vingt mille francs, a disparu. Maxime, livide, interdit toute recherche : s’il retrouvait la bague, on pourrait croire qu’il l’a remise.",
+      "Olga téléphone à l’agence Barnett. À la place du détective se présente l’élégant baron d’Enneris, qui ne fouille rien, examine ses mains, bavarde, puis conclut : troublée par la déclaration qu’elle pressentait, elle a elle-même mis l’émeraude à l’abri. Vexé, Dervinol envoie dix mille francs à l’agence ; le chèque revient à Olga, épinglé à une corbeille de fleurs, avec un mot signé Arsène Lupin. Rien n’a été prélevé, cette fois. Dervinol ne pardonne pas le doute ; et Olga, l’émeraude au doigt, se tait quand on lui demande si elle a revu son visiteur."
+    ],
+    "personnages": [
+      "La princesse Olga — jeune veuve blonde et secrète, narratrice",
+      "Maxime Dervinol — fils probe d’un banquier faussaire, amoureux ombrageux",
+      "Le baron d’Enneris — explorateur et détective amateur, envoyé par l’agence Barnett",
+      "Les amies d’Olga — auditoire curieux et taquin"
+    ],
+    "lieux": [
+      "Paris",
+      "le salon de la princesse Olga",
+      "le Bois",
+      "prison de la Santé"
+    ],
+    "identites": [
+      "baron d’Enneris",
+      "Jim Barnett"
+    ],
+    "themes": [
+      "inconscient",
+      "soupçon",
+      "bague disparue",
+      "enquête psychologique",
+      "séduction"
+    ],
+    "enigme": "Il n’y a pas de vol : par un geste de défiance inconscient envers le fils du banquier escroc, Olga a glissé dans son sac à main, resté sur le guéridon, la seule de ses bagues qui ne fût pas fausse. D’Enneris le déduit des autres bagues et du trouble des deux personnages.",
+    "citation": {
+      "texte": "L’énigme, en elle-même, ne signifie pas grand’chose.",
+      "source": "texte unique, sans chapitres (récit de la princesse Olga)"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Le_Cabochon_d’émeraude",
+      "https://fr.wikipedia.org/wiki/Le_Cabochon_d'émeraude"
+    ]
+  },
+  {
+    "id": "barre-y-va",
+    "titre": "La Barre-y-va",
+    "annee": 1931,
+    "prepublication": "Le Journal, 8 août – 15 sept. 1930",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 55,
+    "epoque": "Du 8 mai (jour du meurtre) au 13 septembre, épilogue trois semaines plus tard ; année non précisée, moins de deux ans après l’affaire de la Demeure mystérieuse",
+    "accroche": "Dans un manoir normand où la rivière rebrousse chemin à l’heure de la marée, trois saules ont changé de place, un homme tombe devant une tour vide — et deux sœurs se disputent sans le savoir le cœur de Lupin.",
+    "resume": [
+      "Une nuit, à Paris, Raoul d’Avenac — Arsène Lupin — trouve chez lui une jeune fille blonde et terrifiée, Catherine Montessieux, venue implorer son secours. Au même instant, le brigadier Béchoux, en convalescence à Radicatel, lui téléphone du Havre : au manoir de la Barre-y-va, M. Guercin, beau-frère de Catherine, vient d’être abattu d’une balle en ouvrant la porte du vieux pigeonnier, dans l’île de l’Aurelle, sous les yeux de Béchoux et du domestique Arnold. La tour est vide. Raoul ramène Catherine en auto et s’installe sur place.",
+      "Catherine se confie. À son retour au domaine, fermé depuis la mort de son grand-père, les trois saules de son enfance n’étaient plus sur leur tertre, mais cent mètres plus loin. Une vieille paysanne à demi folle, la mère Vauchel, l’avertit qu’on la tuera ; son fils, bûcheron, meurt écrasé sous un chêne avant d’avoir parlé, puis la vieille tombe d’une échelle sciée. On serre la gorge de Catherine en pleine nuit, on tire sur sa sœur Bertrande, un rôdeur au grand chapeau hante le pays : les deux sœurs fuient au Havre.",
+      "Raoul fait boire à Rouen le clerc de notaire Fameron, qui avoue avoir glissé pour vingt mille francs le testament disparu de Michel Montessieux dans le dossier de maître Bernard. Ce testament partage le domaine selon une ligne partant du saule central, lègue à Bertrande trente-cinq mille francs d’une poudre d’or que le vieillard prétendait fabriquer — on la retrouve dans de vieux pots du grenier — et s’achève sur une ligne de chiffres. Raoul établit que Guercin avait dérobé le testament et fait transplanter les saules ; Bertrande, en larmes, avoue sa complicité.",
+      "Les sœurs annoncent leur départ pour le 10 ou le 12 septembre. La veille, Raoul, attiré dans les ruines de la serre, y est enseveli vivant ; la femme de chambre Charlotte le fait délivrer. Feignant l’épuisement, il revient de nuit, le 12, et tire du menu plomb sur deux ombres qui barrent la rivière avec des draps : Arnold, ancien acrobate de cirque et « homme au grand chapeau », et Charlotte, sa femme, qui avait enjôlé Béchoux. Arnold avoue tout : il semait l’épouvante pour vider le manoir. Mais Guercin n’a pas été assassiné : il a déclenché un piège posé jadis par Montessieux.",
+      "Le 13, par tempête, le mascaret refoule l’Aurelle ; au reflux, le tamis de Montessieux retient des paillettes. L’or vient d’un trésor romain caché dans la Butte-aux-Romains : Raoul y découvre trois jarres pleines et emporte deux sacs. Pour éviter le scandale, Arnold et Charlotte sont relâchés avec un peu d’or. À Paris, les deux sœurs, que Raoul aime autant l’une que l’autre, viennent tour à tour lui dire adieu et disparaissent ; il se console en enlevant Béchoux vers de nouvelles enquêtes."
+    ],
+    "personnages": [
+      "Raoul d’Avenac — Arsène Lupin, appelé par Catherine puis par Béchoux, qui dénoue toute l’affaire",
+      "Théodore Béchoux — brigadier de la Sûreté en convalescence à Radicatel, amoureux de Charlotte",
+      "Catherine Montessieux — la cadette, blonde et rêveuse, fiancée au comte Pierre de Basmes, héritière du manoir",
+      "Bertrande Guercin — sa sœur aînée, veuve de la victime, complice repentie de son mari",
+      "Robert Guercin — industriel, mari de Bertrande, voleur du testament, tué devant le pigeonnier",
+      "Michel Montessieux — le grand-père, mort vingt mois plus tôt, « alchimiste » et maître du secret de l’or",
+      "M. Arnold — valet de chambre et intendant, ancien acrobate, l’« homme au grand chapeau »",
+      "Charlotte — femme de chambre-cuisinière de Bertrande, épouse secrète et complice d’Arnold",
+      "La mère Vauchel et son fils Dominique — la vieille folle des « trois chaules » et le bûcheron qui a transplanté les saules",
+      "Maître Bernard et le sieur Fameron — le notaire de Lillebonne et son second clerc, acheté vingt mille francs"
+    ],
+    "lieux": [
+      "Radicatel (village et banc de sable de la Seine, entre Lillebonne et Tancarville)",
+      "Manoir et domaine de la Barre-y-va",
+      "L’Aurelle (jadis le Bec-Salé)",
+      "Le pigeonnier de l’île",
+      "La Butte-aux-Romains",
+      "Château et hameau de Basmes, bois Morillot",
+      "Lillebonne",
+      "Quillebeuf",
+      "Rouen (rue des Charrettes)",
+      "Le Havre et Sainte-Adresse",
+      "Saint-Jean-de-Folleville",
+      "Paris"
+    ],
+    "identites": [
+      "Vicomte Raoul d’Avenac, « de vieille noblesse périgourdine »"
+    ],
+    "themes": [
+      "mascaret et grandes marées",
+      "trésor gallo-romain",
+      "testament détourné",
+      "faux crime en lieu ouvert",
+      "pays de Caux",
+      "rivalité amoureuse de deux sœurs"
+    ],
+    "enigme": "L’or n’est ni fabriqué ni charrié naturellement : c’est le trésor en poudre d’un proconsul de Juliabona (Lillebonne), enfermé dans quatre jarres au cœur d’un tumulus, la Butte-aux-Romains, que l’Aurelle entoure aux trois quarts ; aux grandes marées d’équinoxe, quand le vent grossit la « barre » (le mascaret), le flot refoule la rivière jusqu’à noyer la butte, puis l’eau se retire par les fissures en entraînant des paillettes que l’on arrête, devant le pigeonnier, avec un tamis glissé entre deux pieux à coulisses — d’où la ligne 3141516913141531011129121314, à lire 14-15-16 mars, 13-14-15 septembre, 10-11-12 mars, 12-13-14 septembre. Le testament fixant la limite des deux lots par une droite allant du saule central au dernier pilier ouest de la grille, Guercin a fait transplanter les trois saules de cent mètres (et gratter le plan) pour faire passer rivière, roches, île et moitié de la butte dans la part de sa femme ; quant à lui, nul ne l’a tué : Montessieux avait relié à la porte du pigeonnier, par les fils électriques de son laboratoire souterrain, un revolver placé à hauteur d’homme qui fait feu sur qui ouvre.",
+    "citation": {
+      "texte": "Tout est facile, quand on aime, et qu’on veut plaire.",
+      "source": "Chapitre XV, « Les richesses du proconsul »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Barre-y-va",
+      "https://fr.wikipedia.org/wiki/La_Barre-y-va"
+    ]
+  },
+  {
+    "id": "femme-aux-deux-sourires",
+    "titre": "La Femme aux deux sourires",
+    "annee": 1933,
+    "prepublication": "Le Journal, 6 juil. – 20 août 1932",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 56,
+    "epoque": "Prologue un 13 août ; l’action reprend quinze ans plus tard, du 4 juin au 3 juillet (année non précisée)",
+    "accroche": "Une cantatrice foudroyée en plein chant devant quarante-deux témoins, des colliers envolés, et, quinze ans après, une jeune fille blonde dont le sourire change d’un jour à l’autre.",
+    "resume": [
+      "Un 13 août, au château de Volnic, près de Vichy, la cantatrice Élisabeth Hornain, invitée des Jouvelle, chante dans les ruines devant quarante-deux témoins. Elle s’écroule soudain, l’épaule gauche ouverte par une plaie inexplicable, et ses colliers ont disparu. Ni arme ni assassin : le jeune policier Gorgeret s’y casse les dents, et le château est racheté en secret.",
+      "Quinze ans plus tard, le 4 juin, Gorgeret, devenu inspecteur principal, guette gare Saint-Lazare Clara la Blonde, maîtresse du bandit qu’on appelle le grand Paul. La jeune fille qu’il file, Antonine, arrive de Lisieux avec une lettre de sa mère pour le marquis Jean d’Erlemont ; quai Voltaire, elle se trompe d’étage et sonne chez « M. Raoul » — Lupin, installé à l’entresol pour flairer un héritage que le marquis recherche en vain. Raoul la soustrait au policier puis, la nuit, surprend chez le marquis une blonde qu’il prend pour elle, penchée sur un tiroir secret. Dehors, il corrige le grand Paul et reconnaît en lui Valthex, neveu d’Élisabeth et familier du marquis. À Volnic, que d’Erlemont, acquéreur secret et ancien amant de la chanteuse, met en vente, Raoul ligote Gorgeret, emporte l’enchère à 950 000 francs sous le nom de don Luis Perenna et promet toute la vérité pour le 3 juillet.",
+      "À Paris, il manque Valthex au bar des Écrevisses, puis au Casino Bleu, d’où il enlève, au nez de la police, une danseuse masquée : sa blonde, qui devient sa maîtresse à Auteuil et demande qu’on l’appelle Clara. Attirée par une fausse lettre dans l’entresol, elle y est assaillie par Valthex, qui accuse le marquis d’avoir fait tuer Élisabeth par un berger armé d’une fronde pour garder les bijoux ; lorsqu’il saisit un revolver, Clara le poignarde. Les amants fuient par les toits et se perdent ; Gorgeret arrête « Clara » sur le quai. Raoul, fou d’angoisse, séquestre Mme Gorgeret, Zozotte, pour faire pression — et voit revenir Clara à l’aube, libre. Il comprend enfin : elles sont deux. Antonine Gautier et Clara, filles naturelles du marquis nées de deux mères, se ressemblent comme des sœurs ; Clara, jalouse de la « petite provinciale » dont Raoul s’était épris, a entretenu la confusion. Antonine, arrêtée à sa place, s’est tue pour ne pas le desservir ; son alibi la fait relâcher. Gorgeret, apprenant par un calepin de Valthex que Raoul est Arsène Lupin, donne l’assaut au pavillon : rideau de fer, souterrain, les amants s’éclipsent.",
+      "Le 3 juillet, à quatre heures, Raoul attend sur le banc de Volnic, devant le marquis, Antonine et Gorgeret. Les bijoux — l’héritage du grand-père nabab, prêté à Élisabeth — n’ont pas été volés : elle les avait déposés dans un vieux vase avant de chanter. Cinq colliers y dorment sous l’humus ; le sixième, de perles, manque, et Raoul laisse entendre qu’il s’est servi. Nul n’a tué la chanteuse : un aérolithe des Perséides l’a frappée. Cerné, Raoul reçoit un baiser d’Antonine, descend la falaise et file vers l’Espagne avec Clara. Valthex, accablé de charges pour deux autres crimes, se pend."
+    ],
+    "personnages": [
+      "Raoul (Arsène Lupin) — locataire de l’entresol du quai Voltaire, « collaborateur » imposé du marquis",
+      "Antonine Gautier — jeune provinciale de Lisieux, fille naturelle du marquis, qu’elle appelle « parrain »",
+      "Clara la Blonde — danseuse, ancienne maîtresse du grand Paul, demi-sœur et sosie d’Antonine",
+      "Jean d’Erlemont — marquis ruiné, ancien amant d’Élisabeth Hornain, propriétaire secret de Volnic",
+      "Élisabeth Hornain — cantatrice morte en chantant dans les ruines de Volnic",
+      "Valthex, dit le grand Paul — neveu d’Élisabeth, homme du monde et chef de bande, maître chanteur",
+      "Gorgeret — inspecteur principal, brutal et obstiné, hanté par l’affaire de Volnic",
+      "Courville — vénérable secrétaire à barbe blanche, placé par Raoul chez le marquis",
+      "Zozotte — la coquette Mme Gorgeret, enlevée par Raoul",
+      "L’Arabe — bras droit du grand Paul, qui le trahit"
+    ],
+    "lieux": [
+      "Château de Volnic (Auvergne, à une douzaine de kilomètres de Vichy)",
+      "Vichy",
+      "Gare Saint-Lazare",
+      "63, quai Voltaire (hôtel du marquis d’Erlemont)",
+      "Bar des Écrevisses, à Montmartre",
+      "Casino Bleu, aux Champs-Élysées",
+      "Pavillon de l’avenue du Maroc, à Auteuil",
+      "Préfecture de police et police judiciaire",
+      "Dancing de la rue Saint-Antoine",
+      "Île Saint-Louis",
+      "Lisieux"
+    ],
+    "identites": [
+      "M. Raoul",
+      "Don Luis Perenna, sujet portugais d’origine française",
+      "Un jockey anglais (déguisement au bar des Écrevisses)"
+    ],
+    "themes": [
+      "sosies et demi-sœurs",
+      "mort inexpliquée",
+      "bijoux disparus",
+      "hasard",
+      "duel avec la police",
+      "amour et jalousie"
+    ],
+    "enigme": "(a) Ni crime ni vol : le 13 août, jour où la Terre traverse l’averse des Perséides (du 9 au 14 août), un aérolithe gros comme une noix, retrouvé par Raoul avec des fragments de tissu humain carbonisés, a frappé Élisabeth Hornain au sommet de l’épaule gauche ; avant de monter chanter, elle avait posé ses colliers sur la terre d’un vieux vase de pierre de l’avenue d’aucubas, où cinq des six dorment encore sous l’humus (le collier de perles manque, prélevé par Raoul). (b) « La femme aux deux sourires » est en réalité deux femmes : Antonine Gautier, 23 ans, fille de Thérèse, de Lisieux, et Clara, fille d’Armande Morin, toutes deux filles naturelles du marquis d’Erlemont, demi-sœurs qui se ressemblent à s’y méprendre ; Clara a laissé Raoul les confondre par jalousie.",
+    "citation": {
+      "texte": "une maison bien comprise doit avoir trois sorties : l’une officielle ; l’autre dérobée et apparente, pour la police ; et la troisième dérobée et invisible, pour servir de retraite.",
+      "source": "chapitre XX, « Austerlitz ? Waterloo ? »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Femme_aux_deux_sourires",
+      "https://fr.wikipedia.org/wiki/La_Femme_aux_deux_sourires"
+    ]
+  },
+  {
+    "id": "victor-brigade-mondaine",
+    "titre": "Victor, de la Brigade mondaine",
+    "annee": 1933,
+    "prepublication": "Paris-Soir, 17 juin – 15 juil. 1933",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 57,
+    "epoque": "Un printemps (le drame de Garches a lieu vers la mi-mai), sans année précisée ; l’action dure environ un mois, alors que Lupin refait parler de lui « après quelques années de silence »",
+    "accroche": "Un vieil inspecteur hargneux, aussi rusé que les voleurs qu’il traque, se jure d’arrêter lui-même Arsène Lupin — et s’introduit dans sa bande pour y parvenir.",
+    "resume": [
+      "Un dimanche, l’inspecteur Victor, de la Brigade mondaine — vieux policier revêche et indépendant —, remarque au Ciné-Balthazar une femme superbe aux cheveux fauves, puis arrête Alphonse Audigrand, employé de la Banque centrale de l’Est, qui a volé à Strasbourg neuf Bons de la Défense nationale, soit neuf cent mille francs. L’enveloppe jaune a déjà changé de mains : la dactylographe Ernestine, la comptable Mme Chassain, puis son amant, le père Lescot, de Garches. Celui-ci est abattu une nuit dans son pavillon, « La Bicoque », d’où Victor voit s’enfuir la dame du cinéma. Les soupçons tombent sur le baron Maxime d’Autrey, mais sa femme Gabrielle jure qu’il a dormi dans ses bras. Sa maîtresse, Élise Masson, est bientôt étranglée rue de Vaugirard.",
+      "Une lettre signée « Ars. L. » apprend à la police que Lupin, qui a manqué les Bons, prépare une affaire de dix millions. Dès lors Victor s’acharne. Il devine que d’Autrey a cousu les Bons dans le coussin d’un taxi, pendant un détour entre la gare du Nord et la gare Saint-Lazare ; on n’y trouve qu’une carte d’Arsène Lupin, et le baron se tue dans sa cellule. Victor démonte ensuite l’alibi : ivre, le propriétaire Gustave Géraume est rentré par habitude dans son ancien appartement, dont il gardait une clef, et a pris dans le noir la place du mari. D’Autrey a donc tué Lescot, seul ; quant aux charges qui accablaient Géraume, elles avaient été fabriquées par Félix Devalle, amant de sa femme Henriette.",
+      "Entre-temps, grimé en Péruvien sous le nom de Marcos Avisto, Victor s’est installé à l’hôtel Cambridge auprès de la dame du cinéma, la princesse russe Alexandra Basileïef, névrosée avide de peur. Il se fait passer pour un voleur, lui dérobe une agrafe, l’emmène à un faux cambriolage, puis, quand le commissaire Mauléon cerne l’hôtel, signe le faux laissez-passer grâce auquel s’échappe Antoine Bressacq, l’homme que tous prennent pour Lupin. Celui-ci l’associe alors au coup des dix millions : le « dossier A. L. B. » du Grec Sériphos, boulevard Maillot. Victor lui explique au passage que d’Autrey a aussi étranglé Élise, remonté chez elle pendant que l’inspecteur téléphonait ; Alexandra n’a fait que découvrir le corps.",
+      "La nuit du cambriolage, Bressacq inventorie la pièce en vain tandis que Victor l’affole, écarte l’échelle, puis appelle son chef, M. Gautier, et se nomme. Il terrasse Bressacq et le démasque devant Alexandra : ce n’est qu’un imposteur qui a volé le nom de Lupin. Le vrai Lupin, c’est Victor lui-même, qui avait pris les papiers d’un fonctionnaire colonial mort, Victor Hautin. Il remet les neuf Bons, trouvés dès la première nuit dans une ancienne canalisation de la villa de Neuilly, livre Bressacq, puis enlève Alexandra dans l’auto de la Préfecture et disparaît. Un communiqué signé Arsène Lupin explique le reste : A. L. B. voulait dire « album », et les dix millions étaient une collection de timbres rarissimes, dans un album d’enfant qu’il a empoché et qu’il garde. Il retrouve Alexandra au square Saint-Jacques, fait évader Bressacq huit mois plus tard et vient fleurir le mariage de Géraume et de la baronne."
+    ],
+    "personnages": [
+      "Victor Hautin, dit Victor, de la Brigade mondaine — vieil inspecteur bourru et solitaire, en réalité Arsène Lupin",
+      "Alexandra Basileïef — princesse russe rescapée de la Tchéka, la « dame du cinéma », en quête de sensations fortes",
+      "Antoine Bressacq — chef de bande qui se fait passer pour Arsène Lupin",
+      "Beamish — complice anglais de Bressacq, logé au Cambridge",
+      "Baron Maxime d’Autrey — négociant ruiné de Garches, voleur des Bons et double meurtrier",
+      "Gabrielle d’Autrey — son épouse dévote, qui lui fournit de bonne foi un alibi",
+      "Élise Masson — ancienne figurante des Folies-Bergère, maîtresse du baron, étranglée rue de Vaugirard",
+      "Gustave Géraume et sa femme Henriette — propriétaires des d’Autrey ; lui est arrêté à tort, elle est la maîtresse de Félix Devalle",
+      "Commissaire Mauléon — supérieur et rival de Victor, partisan des coups de filet bruyants",
+      "M. Gautier — directeur de la Police judiciaire, protecteur de Victor ; Larmonat, vieil agent dévoué, est son auxiliaire"
+    ],
+    "lieux": [
+      "Paris : Ciné-Balthazar (boulevard de Clichy), rue de Vaugirard, hôtel Cambridge (Champs-Élysées), bar de la rue Marbeuf, square de la tour Saint-Jacques, Préfecture (quai des Orfèvres)",
+      "Strasbourg",
+      "Saint-Cloud",
+      "Garches : le pavillon « La Bicoque », le Café des Sports",
+      "Neuilly : la villa de Bressacq avenue du Roule, l’hôtel de Sériphos au 98 bis, boulevard Maillot"
+    ],
+    "identites": [
+      "Victor Hautin, inspecteur Victor, de la Brigade mondaine (identité prise à un fonctionnaire colonial décédé)",
+      "Marcos Avisto, Péruvien de soixante-deux ans, client de l’hôtel Cambridge"
+    ],
+    "themes": [
+      "double identité",
+      "usurpation du nom de Lupin",
+      "infiltration",
+      "faux alibi",
+      "goût de la peur",
+      "rivalités policières"
+    ],
+    "enigme": "Le policier qui traque « Lupin » est Lupin lui-même, sous les papiers du défunt Victor Hautin, et le Lupin arrêté n’est que l’imposteur Antoine Bressacq. Les neuf Bons (900 000 francs), que d’Autrey avait cousus sous le coussin droit du taxi du chauffeur Nicolas par une fente d’une dizaine de centimètres, ont été repris par Bressacq puis retrouvés par Victor dans une ancienne canalisation de la villa de Neuilly ; quant aux dix millions du « dossier A. L. B. », ces lettres ne désignent pas l’ALBanie mais un ALBum : un album d’enfant garni de timbres-poste rarissimes.",
+    "citation": {
+      "texte": "En police, chef, tous nos actes dépendent du raisonnement… ou du hasard.",
+      "source": "Chapitre VI — Les Bons de la Défense"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Victor,_de_la_Brigade_mondaine",
+      "https://fr.wikipedia.org/wiki/Victor,_de_la_Brigade_mondaine"
+    ]
+  },
+  {
+    "id": "cagliostro-se-venge",
+    "titre": "La Cagliostro se venge",
+    "annee": 1935,
+    "prepublication": "Le Journal, 21 juil. – 23 août 1934",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 58,
+    "epoque": "Année non précisée : de janvier à la mi-septembre (mariage le samedi 18 septembre), puis un épilogue quinze mois plus tard ; Lupin approche de la cinquantaine, « si, même, il n’a pas franchi la ligne d’arrivée »",
+    "accroche": "Pour avoir suivi un rentier chargé de billets jusqu’au paisible Vésinet, Lupin se retrouve devant une tuerie inexplicable — et devant un jeune homme qui est peut-être son fils.",
+    "resume": [
+      "Un matin de janvier, Arsène Lupin, qui approche de la cinquantaine et vit sous le nom de Raoul d’Averny, suit jusqu’au Vésinet un rentier, Philippe Gaverel, porteur de huit ou neuf cent mille francs en billets soustraits au fisc. Pour les lui voler à loisir, il achète la villa voisine, Clair-Logis, et en confie la restauration à un jeune architecte recommandé par le docteur Delattre, Félicien Charles. Au début de l’été, la veille de son retour, le drame éclate : Élisabeth Gaverel, nièce de Philippe et fiancée de Jérôme Helmas, tombe à l’eau quand les marches de bois de l’étang cèdent sous elle, puis meurt étranglée par un rôdeur, Barthélemy, qui lui arrache son collier de perles et que Jérôme abat d’un coup de carabine. Dans la nuit, Jérôme et un rapin, Simon Lorient, sont poignardés ; les billets ont disparu.",
+      "Raoul établit que les pieux des marches avaient été sciés aux trois quarts : deux drames se sont croisés par hasard. Le second le vise. Barthélemy — Auguste Daileron, ancien complice de Lupin — et ses fils, Simon Lorient et Thomas Le Bouc, ont placé Félicien chez lui pour le faire chanter : l’enfant, élevé dans une ferme du Poitou, serait Jean, le fils de Lupin et de Claire d’Étigues, enlevé jadis par la comtesse de Cagliostro. Faustine Cortina, maîtresse corse de Simon, qui a juré de le venger, livre l’unique pièce conservée : un ordre de la Cagliostro, morte en Corse six ans plus tôt, prescrivant de faire de l’enfant un voleur, puis de l’opposer à son père. Rien ne prouve qu’il concerne Félicien. Déguisé en ivrogne, Raoul a piégé Le Bouc ; il le paie pour s’accuser à la place de Félicien, arrêté, qui obtient un non-lieu.",
+      "Reste le premier drame. Rolande, sœur d’Élisabeth, épouse Jérôme le 18 septembre — et, le soir des noces, le démasque devant Félicien, qu’elle aime. Jérôme, coureur de dot, avait lu en cachette le testament du cousin Georges Dugrival : l’héritière n’était pas Élisabeth, mais Rolande (sa fille, à en croire des lettres que Raoul découvre à Caen). Ne pouvant rompre sans perdre la cadette, il a scié les pieux, comptant sur une rechute de la convalescente. Il a ensuite ramassé le sac de billets, frappé Simon Lorient qui l’avait vu faire, puis chargé Félicien par des lettres anonymes et un mouchoir taché de sang. Félicien se taisait pour ne pas compromettre Rolande, qu’il avait rejointe en barque cette nuit-là. La preuve : la bague offerte au retour de l’église, jumelle de celle que Félicien est allé prendre dans le coffre de Dugrival, avec les clefs du vieil homme. Jérôme signe ses aveux et s’en va.",
+      "Au matin, on le trouve mort chez lui, une balle dans la région du cœur : suicide, conclut-on ; Faustine laissera entendre plus tard qu’elle l’attendait devant sa porte. Raoul remet les aveux au juge Rousselain, garde pour lui les billets, ramassés dans l’herbe dès le premier matin, et renonce à savoir : fils ou non, Félicien ignorera tout de Lupin. Il envoie les deux jeunes gens à Nice attendre leur mariage. La vengeance de la Cagliostro a fait long feu. Quinze mois plus tard, il retrouve Faustine à Monte-Carlo et lui ouvre, près d’Aspremont, la villa qui porte son nom, où trône la Phryné du sculpteur Alvard dont elle fut le modèle."
+    ],
+    "personnages": [
+      "Arsène Lupin, alias Raoul d’Averny — propriétaire du Clair-Logis, enquêteur malgré lui",
+      "Félicien Charles — jeune architecte secret, enfant trouvé du Poitou, peut-être le fils de Lupin",
+      "Rolande Gaverel — sœur cadette d’Élisabeth, qui se marie pour confondre l’assassin",
+      "Élisabeth Gaverel — l’aînée, fiancée de Jérôme, première victime",
+      "Jérôme Helmas — fiancé d’Élisabeth puis mari de Rolande, le coupable",
+      "Faustine Cortina — Corse, maîtresse de Simon Lorient, modèle de la Phryné, tout entière à sa vengeance",
+      "Barthélemy (Auguste Daileron) — ancien complice de Lupin, cambrioleur de l’Orangerie et maître chanteur",
+      "Simon Lorient et Thomas Le Bouc — fils de Barthélemy, l’un rapin poignardé, l’autre bookmaker de Grenelle",
+      "M. Rousselain — juge d’instruction débonnaire, pêcheur à la ligne ; il est flanqué de l’inspecteur principal Goussot",
+      "Georges Dugrival — cousin de Caen, malade, qui lègue sa fortune à Rolande"
+    ],
+    "lieux": [
+      "Le Vésinet (villas des Clématites, de l’Orangerie et du Clair-Logis, l’étang, le grand lac et son île)",
+      "Chatou",
+      "Paris (Banque des Provinces, gare Saint-Lazare, square de l’Alboni, Préfecture, le Ranelagh)",
+      "Grenelle (le Zanzi-Bar, rue Hardevoux, les quais, l’île aux Cygnes)",
+      "Saint-Germain et Le Pecq",
+      "Garches (asile de vieillards)",
+      "Route de Rambouillet",
+      "Caen (hôtel de Georges Dugrival) et Cabourg",
+      "Une ferme du Poitou",
+      "Un village de Corse",
+      "Monte-Carlo",
+      "Aspremont, au-dessus de Nice (villa Faustine)"
+    ],
+    "identites": [
+      "Raoul d’Averny",
+      "le « Gentleman » (déclassé ivrogne du Zanzi-Bar)",
+      "Raoul de Limésy (nom ancien, celui du père de l’enfant enlevé ; simplement rappelé)"
+    ],
+    "themes": [
+      "vengeance",
+      "paternité incertaine",
+      "deux drames entrecroisés",
+      "héritage",
+      "chantage",
+      "faux coupable"
+    ],
+    "enigme": "Deux affaires se croisent devant l’Orangerie : les trois marches de bois où Élisabeth allait chaque jour, à la même heure, prendre la barque reposaient sur deux pieux « sciés récemment aux trois quarts » (par Jérôme, pour l’héritage Dugrival), et sa chute la livre au cambrioleur Barthélemy ; la preuve tient à une bague volée à Caen, jumelle de celle restée dans l’écrin. Le chantage s’appuie sur un billet de la Cagliostro, paraphé d’une double épée : « Faire de l’enfant un voleur, un criminel si possible. Plus tard, l’opposer à son père. » — sans que rien établisse qu’il vise Félicien.",
+    "citation": {
+      "texte": "Je connais mes limites, et j’éprouve même, à les sentir, quelque satisfaction, ayant horreur de tout ce qui est surhumain, anormal, excessif et disproportionné.",
+      "source": "Préface d’Arsène Lupin"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Cagliostro_se_venge",
+      "https://fr.wikipedia.org/wiki/La_Cagliostro_se_venge"
+    ]
+  },
+  {
+    "id": "milliards-arsene-lupin",
+    "titre": "Les Milliards d’Arsène Lupin",
+    "annee": 1941,
+    "prepublication": "L’Auto, 10 janv. – 11 févr. 1939 (29 feuilletons)",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 59,
+    "epoque": "Du mois de mars à l’automne d’une année non précisée (enveloppe à ouvrir le 5 septembre, assemblée fixée au « mardi 20 octobre ») ; Lupin a « près de cinquante ans » et sa première arrestation par Ganimard remonte à « un quart de siècle ».",
+    "accroche": "Deux mots griffonnés sur un bloc-notes new-yorkais, « Paule Sinner », lancent une journaliste américaine sur la piste d’une société secrète qui n’a qu’une proie : la fortune d’Arsène Lupin.",
+    "resume": [
+      "À New York, Patricia Johnston, secrétaire de James Mac Allermy, directeur du journal de criminologie Allo-Police, lit sur un bloc-notes deux mots : « Paule Sinner ». Le soir même, son patron, qui vient de lui offrir le mariage et de lui confier une enveloppe à n’ouvrir que le 5 septembre, réunit dix hommes dans une boutique de la place de la Liberté. Il y est poignardé, comme l’est peu après son ami l’attorney Frédéric Fildes, et son portefeuille de cuir fauve disparaît. L’assassin est « le Sauvage », secrétaire occulte d’Allermy, qui poursuit Patricia de son désir ; un inconnu l’a tirée de ses griffes et lui a laissé un sifflet d’argent.",
+      "Patricia suit la piste en France et en Angleterre, recueille deux cartes marquées « (M) — Paule Sinner » et câble un article retentissant. À Paris, à la fête du banquier Angelmann, elle retrouve son sauveur : Horace Velmont, c’est-à-dire Arsène Lupin, près de cinquante ans, las des aventures et décidé à jouir de ses milliards. Il lui montre que Paule Sinner est l’anagramme d’Arsène Lupin : les deux puritains ont ressuscité une « Maffia » pour confisquer la fortune du cambrioleur. Prévenu, Lupin s’y est fait affilier sous le numéro 11 en vendant lui-même la liste de ses cachettes. Le Sauvage, le Sicilien Maffiano, a pris la tête de la bande.",
+      "Maffiano enlève Rodolphe, le fils que Patricia a eu d’Henry Mac Allermy, puis séquestre la mère rue de La Baume ; l’enfant s’échappe et guide Lupin, qui les abrite tous deux à Maison-Rouge, près de Mantes, tout en raflant une à une les cartes des affiliés. Une nuit, sous une tente, Lupin croit étreindre Patricia : c’est la servante Angélique, maîtresse de Maffiano, que celui-ci poignarde. Patricia, héritière du château voisin des Corneilles, s’y cache sous la garde de Saïda, une tigresse échappée d’une ménagerie qu’elle a soignée.",
+      "À la banque Angelmann, où Lupin a rassemblé son or, quarante gangsters s’apprêtent à ouvrir les coffres. Le numéro 11 se démasque, Patricia surgit en numéro 12 ; blessé à la cuisse, Lupin siffle, et cent cinquante fusils de gardes mobiles sortent du plafond. Mais le brigadier Béchoux veut l’arrêter aussi : Saïda, appelée par le sifflet d’argent, met tout le monde en fuite. Les coffres, pourtant, sont vides. Angelmann, à qui Maffiano a livré le mot « Paule », arraché à Patricia, a expédié l’or dans dix-huit camions de cirque vers son château du Tarn ; renseigné par Mme Angelmann, Lupin rattrape le convoi.",
+      "Sur le Bonaparte, Lupin et Patricia regagnent New York, où Ganimard l’attend. Lupin prend à l’abordage le yacht d’Henry Mac Allermy, ligote celui-ci et Ganimard, laissé en caleçon, puis règle l’avenir : Henry divorcera, épousera Patricia et reconnaîtra Rodolphe… dans six mois, que les amants iront passer à Maison-Rouge. L’édition Hachette de 1941 a omis par erreur l’un des vingt-neuf feuilletons de L’Auto (le n° 23, du 3 février 1939), lacune reproduite dans l’édition « Bouquins » de 1987 et réparée seulement par l’édition Manucius de 2015."
+    ],
+    "personnages": [
+      "Arsène Lupin, alias Horace Velmont — milliardaire fatigué, affilié n° 11 de la Maffia montée contre lui",
+      "Patricia Johnston — secrétaire puis journaliste vedette d’Allo-Police, Française par sa mère",
+      "James Mac Allermy — fondateur et directeur d’Allo-Police, n° 1 de l’association, poignardé à New York",
+      "Frédéric Fildes — attorney, ami d’Allermy, n° 2, assassiné le même soir",
+      "Maffiano, dit « le Sauvage » (« The Rough »), alias comte Amalti di Amalto — Sicilien, secrétaire occulte d’Allermy, chef des militants et assassin",
+      "Henry Mac Allermy, dit Allermy junior — fils du directeur, ancien amant de Patricia et père de Rodolphe",
+      "Rodolphe — fils de Patricia, enfant intrépide que Lupin surnomme « prince Rodolphe »",
+      "Victoire — vieille nourrice de Lupin, rebaptisée « Samothrace »",
+      "Angelmann et sa femme Marie-Thérèse — banquier du faubourg Saint-Honoré, dépositaire infidèle, et la « belle madame Angelmann »",
+      "Béchoux — inspecteur promu brigadier grâce à Lupin, chargé de l’arrêter ; Ganimard, inspecteur principal, l’attend à New York"
+    ],
+    "lieux": [
+      "New York : bureaux d’Allo-Police, place de la Liberté, Bar de l’Océan",
+      "Paquebots Île-de-France et Bonaparte",
+      "Calais, Le Havre, Portsmouth (taverne Saint-George)",
+      "Paris : banque et hôtel Angelmann, faubourg Saint-Honoré ; rue de La Baume ; préfecture de police",
+      "Auteuil, 23, avenue de Saïgon",
+      "Maison-Rouge, domaine au bord de la Seine près de Mantes",
+      "Château des Corneilles et sa « Forêt Vierge »",
+      "Giverny, près de Vernon",
+      "Château d’Angelmann, au-dessus des gorges du Tarn"
+    ],
+    "identites": [
+      "Horace Velmont (« comte », descendant de navigateurs français émigrés au Transvaal)",
+      "« Archiduc d’Auteuil-Longchamp » (titre lancé par bravade chez Angelmann)",
+      "« Machin », collaborateur anonyme de la préfecture de police",
+      "Chauffeur et ami de M. Fildes (à New York)",
+      "Affilié « Paule Sinner, n° 11 », le « correspondant français » barbu à lunettes teintées",
+      "Ganimard (dont il endosse les vêtements pour fuir)",
+      "Rappelés dans le récit : le prince Paul Sernine et don Luis Perenna"
+    ],
+    "themes": [
+      "anagramme",
+      "société secrète",
+      "fortune de Lupin",
+      "gangsters américains",
+      "amour maternel",
+      "Lupin vieillissant"
+    ],
+    "enigme": "« Paule Sinner » n’est pas « Paule la Pécheresse » mais l’anagramme en onze lettres d’ARSÈNE LUPIN, mot de passe d’une « Maffia » (le M des cartes) fondée par onze associés munis de cartes numérotées et signées Mac Allermy, que contrôle un conseil de quarante, le C. O. D. I. : Lupin, affilié n° 11, rafle les cartes, seuls titres au partage. Ses milliards, convertis en or américain, dorment dans les coffres de la banque Angelmann, dont les serrures à cinq boutons s’ouvrent sur le mot « Paule » ; le banquier les vide dans dix-huit camions de cirque partis pour son château du Tarn, que Lupin rattrape en route.",
+    "citation": {
+      "texte": "Lupin n’est pas respectueux de la propriété d’autrui, mais, fichtre, ne touchez pas à la sienne !",
+      "source": "Chapitre IV, « La Maffia »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_Milliards_d’Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Les_Milliards_d'Arsène_Lupin"
+    ]
+  },
+  {
+    "id": "dernier-amour",
+    "titre": "Le Dernier Amour d’Arsène Lupin",
+    "annee": 2012,
+    "prepublication": "",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 60,
+    "epoque": "Prologue sous Napoléon Iᵉʳ ; action au début des années 1920 (décembre 1921 selon la présentation de l’éditeur)",
+    "accroche": "Un Lupin quadragénaire, devenu l’instituteur des gamins de la Zone, doit choisir entre le bonheur et la liberté — et c’est la femme aimée qui tranchera.",
+    "resume": [
+      "Le roman s’ouvre sur un prologue d’Empire. Un aïeul du héros, le général Lupin, reçoit de Napoléon une mission singulière : rapporter la version anglaise du « livre des Montcalmet », journal de famille qui renfermerait, d’après des révélations de Jeanne d’Arc absentes de la version française, les « hautes directives de la politique anglaise ». Il réussit, et finit par épouser la comtesse de Montcalmet : voilà Arsène Lupin doté d’un ancêtre et d’un héritage que d’autres convoiteront.",
+      "Un siècle plus tard, au début des années 1920, la belle Cora de Lerne, blonde aux yeux verts, vit entourée d’amis fidèles, parmi lesquels le capitaine André de Savery, la quarantaine, qui l’aime en silence. Le prince de Lerne se donne la mort par lassitude de vivre. Sa lettre d’adieu conseille Cora sur son bonheur et lui apprend que l’un de ses familiers n’est autre qu’Arsène Lupin ; le comte Hairfall lui révèle de son côté qu’elle est en réalité la fille de lord Harrington, proche de la famille royale d’Angleterre.",
+      "Survient le fait divers : deux sacs contenant quatre millions en or, envoyés par avion de la Banque d’Angleterre à la Banque de France, disparaissent après un atterrissage près du stade de Julainville, dans la « Zone », entre Gennevilliers et Pantin. Le juge d’instruction Fourvier et la police foncent vers le Zone-Bar, repaire d’un trio d’assassins. Savery — Lupin — les y a précédés. Car l’ancien cambrioleur, qui ne cache même plus son nom au juge, mène là une œuvre inattendue : sous le sobriquet de « capitaine Cocorico », il discipline, instruit et élève les enfants perdus de la banlieue. Deux d’entre eux, Joséphin et Marie-Thérèse, frère et sœur débrouillards, deviennent ses lieutenants.",
+      "L’affaire de l’or n’est qu’un prélude. Une intrigue d’espionnage se noue autour du vieux livre des Montcalmet, que des agents étrangers veulent reprendre à Lupin ; les amis de Cora ne sont pas tous des amis, et la jeune femme, dont il sait désormais qu’elle l’aime, se trouve exposée. Lupin déjoue ses adversaires avec son panache habituel et consacre sa fortune à la recherche scientifique.",
+      "Reste le dilemme qui donne son titre au livre : épouser Cora et rentrer dans le rang, ou la conduire vers le destin glorieux que sa naissance lui promet, au prix de leur séparation. La décision finale, les résumés consultés s’accordent à le dire, revient à Cora. Écrit vers 1936-1937, laissé sans révision après l’attaque qui frappa Leblanc, le tapuscrit de cent soixante pages a été retrouvé en 2011 par sa petite-fille, Florence Boespflug-Leblanc, et publié tel quel chez Balland en mai 2012, avec une préface de Jacques Derouard."
+    ],
+    "personnages": [
+      "André de Savery — capitaine d’une quarantaine d’années, « capitaine Cocorico » pour les enfants de la Zone : Arsène Lupin",
+      "Cora de Lerne — jeune femme blonde aux yeux verts, fille supposée du prince de Lerne",
+      "Le prince de Lerne — père officiel de Cora, qui se suicide en lui laissant une lettre",
+      "Le comte Hairfall — familier de Cora, qui lui révèle sa véritable naissance",
+      "Lord Harrington — père naturel de Cora, proche de la famille royale d’Angleterre",
+      "Fourvier — juge d’instruction chargé de l’affaire des sacs d’or",
+      "Joséphin et Marie-Thérèse — frère et sœur de la Zone, auxiliaires de Lupin",
+      "Le général Lupin — aïeul du héros, envoyé de Napoléon (prologue)"
+    ],
+    "lieux": [
+      "La « Zone », entre Gennevilliers et Pantin",
+      "Julainville (stade) et le Zone-Bar",
+      "Paris",
+      "Angleterre"
+    ],
+    "identites": [
+      "André de Savery",
+      "le capitaine Cocorico"
+    ],
+    "themes": [
+      "Lupin éducateur",
+      "la Zone",
+      "espionnage",
+      "ancêtre napoléonien",
+      "renoncement",
+      "roman posthume"
+    ],
+    "enigme": "Le « livre des Montcalmet », journal de famille dont la version anglaise, rapportée à Napoléon par l’aïeul de Lupin, contiendrait des révélations de Jeanne d’Arc sur les « hautes directives de la politique anglaise » ; autour de lui, la disparition de deux sacs d’or — quatre millions — tombés du ciel dans la Zone.",
+    "citation": null,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Le_Dernier_Amour_d'Arsène_Lupin",
+      "https://en.wikipedia.org/wiki/The_Last_Love_of_Arsène_Lupin",
+      "https://www.livreshebdo.fr/article/arsene-lupin-leducateur",
+      "https://www.critiqueslibres.com/i.php/vcrit/31526?alt=print"
+    ]
+  },
+  {
+    "id": "pieces-courtes",
+    "titre": "Pièces courtes et textes en marge",
+    "annee": 1932,
+    "prepublication": "",
+    "genre": "theatre",
+    "recueil": null,
+    "ordre": 61,
+    "epoque": "",
+    "accroche": "Un sketch de music-hall, un lever de rideau jamais joué, une saynète de casino et une nouvelle où Lupin ne s’invite qu’à la dernière page : les miettes du festin.",
+    "resume": [
+      "En marge des romans, Leblanc a donné à son héros quelques apparitions brèves, longtemps introuvables. « Une aventure d’Arsène Lupin » est une saynète jouée du 15 septembre au 15 octobre 1911 au music-hall La Cigale, intercalée dans une revue, avec André Brulé : venu de nuit voler un collier de perles chez le sculpteur Dimbleval, Lupin, dénoncé et cerné par la police, se retrouve enfermé avec la fille de la maison, Marceline, qu’il entreprend de séduire pour s’évader. « Le Retour d’Arsène Lupin », acte écrit avec Francis de Croisset, devait servir de lever de rideau à la pièce de 1908 ; jamais représenté, il a paru dans Je sais tout en septembre et octobre 1920. On y voit Georges Chandon-Géraud et ses amis commenter une lettre où Lupin annonce le vol d’un diadème, au moment où l’on introduit un certain comte d’Andrésy.",
+      "« Un quart d’heure avec Arsène Lupin », comédie en un acte, développe une saynète, « Cinq minutes montre en main », donnée le 20 août 1932 au casino d’Étretat pour une fête de bienfaisance. En villégiature à Étretat, Lupin enquête sur le vol des dix mille francs d’un touriste américain à l’hôtel des Roches Grises, et rafle au passage les bijoux des chambres qu’il visite. Le texte n’a été publié qu’en 2015. Le titre « Cinq minutes avec Arsène Lupin », parfois cité, semble désigner cette saynète d’origine : les sources consultées ne le confirment pas autrement.",
+      "« Le Pardessus d’Arsène Lupin » n’est pas une pièce mais une nouvelle. Leblanc avait publié en décembre 1924, dans Les Œuvres libres, « La Dent d’Hercule Petitgris », sans Lupin ; pour le public américain (The Popular Magazine, 7 octobre 1926, « The Overcoat of Arsène Lupin »), il en modifia la fin. Le ministre Jean Rouxval croit avoir établi que le comte de Bois-Vernay, aidé de l’ancien combattant Maxime Lériot, a fait placer son fils, tué à Verdun en 1916, dans la tombe du Soldat inconnu. Le policier Petitgris, pauvre hère à la canine énorme, écoute sans rien dire, puis échange son pardessus verdâtre contre celui du comte : forcé de revenir, celui-ci avoue, hors de la présence de sa femme, qu’il s’est arrêté avant le sacrilège et n’a fait que le lui laisser croire pour la sauver du désespoir. En sortant, Petitgris ôte sa fausse dent : « Mettons que je sois Arsène Lupin. » Le texte français n’a paru sous ce titre qu’en 2016.",
+      "Signalons enfin une pièce radiophonique, « Peggy rencontre de nouveau Arsène Lupin », donnée à Radio-Cité en 1936 et aujourd’hui perdue."
+    ],
+    "personnages": [
+      "Arsène Lupin — cambrioleur de music-hall, estivant d’Étretat ou policier d’occasion",
+      "Marceline Dimbleval — fille du sculpteur, enfermée avec le voleur (Une aventure d’Arsène Lupin)",
+      "Marescot — sous-chef de la Sûreté (Une aventure d’Arsène Lupin)",
+      "Georges Chandon-Géraud — riche fiancé de Germaine d’Avremesnil (Le Retour d’Arsène Lupin)",
+      "Le comte d’Andrésy — ami de Georges, annoncé à la fin de l’acte (Le Retour d’Arsène Lupin)",
+      "Jean Rouxval — ministre trop sûr de sa logique (Le Pardessus d’Arsène Lupin)",
+      "Hercule Petitgris — policier minable à la dent monstrueuse (Le Pardessus d’Arsène Lupin)",
+      "Le comte et la comtesse de Bois-Vernay, Maxime Lériot — les accusés du ministre"
+    ],
+    "lieux": [
+      "Paris (music-hall La Cigale ; cabinet du ministre)",
+      "Étretat (casino, hôtel des Roches Grises)",
+      "Verdun, Douaumont (évoqués)"
+    ],
+    "identites": [
+      "le comte d’Andrésy",
+      "Hercule Petitgris"
+    ],
+    "themes": [
+      "théâtre",
+      "music-hall",
+      "Étretat",
+      "Soldat inconnu",
+      "textes retrouvés"
+    ],
+    "enigme": "Dans « Le Pardessus », tout tient à un geste : en aidant le comte à se rhabiller, le policier lui passe son propre pardessus verdâtre, ce qui l’oblige à revenir seul, dix minutes plus tard, dans le cabinet du ministre — et à dire ce qu’il ne pouvait avouer devant sa femme.",
+    "citation": null,
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Une_aventure_d'Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Le_Retour_d'Arsène_Lupin_(pièce_de_théâtre)",
+      "https://fr.wikipedia.org/wiki/Un_quart_d'heure_avec_Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Le_Pardessus_d'Arsène_Lupin",
+      "https://fr.wikisource.org/wiki/Le_Pardessus_d’Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Arsène_Lupin"
+    ]
+  }
+]

@@ -1,0 +1,745 @@
+{
+  "articles": [
+    {
+      "id": "geometrie-sacree-definition",
+      "titre": "La géométrie sacrée : de quoi parle-t-on ?",
+      "statut": "histoire",
+      "categorie": "geometrie",
+      "chapo": "Sous ce nom, on range l’idée ancienne que certaines figures et certaines proportions auraient une valeur symbolique, voire divine. Le mot est moderne ; la chose est faite de strates très inégales.",
+      "texte": [
+        "L’expression « géométrie sacrée » désigne moins une discipline qu’une famille d’idées : le monde serait ordonné par le nombre, et l’édifice, le tableau ou le paysage pourraient en porter la marque. Ses sources avouées sont le pythagorisme, le Timée de Platon et ses solides réguliers, Vitruve, puis les traités de la Renaissance, au premier rang desquels le De divina proportione de Luca Pacioli (1509), consacré au partage en « moyenne et extrême raison ».",
+        "Le vocabulaire courant est plus récent qu’on ne croit. Le « nombre d’or » doit sa fortune aux livres de Matila Ghyka (Esthétique des proportions dans la nature et dans les arts, 1927 ; Le Nombre d’or, 1931) ; les « tracés régulateurs » sont popularisés par Le Corbusier dans Vers une architecture (1923). Les répertoires habituels — triangle équilatéral, étoile à cinq ou six branches, carré long, alignements d’édifices, correspondances entre le ciel et la terre — se fixent pour l’essentiel entre la fin du XIXe siècle et l’entre-deux-guerres, dans le sillage des occultistes et des compagnons-historiens de la cathédrale.",
+        "Il faut donc distinguer trois choses : les procédés géométriques réellement employés par les bâtisseurs (ils existent, et sont documentés par quelques carnets et épures) ; la symbolique que les contemporains y attachaient (attestée, mais plus sobre qu’on ne le dit) ; enfin les reconstructions tardives, qui retrouvent des pentagrammes sur n’importe quelle carte pourvu qu’on choisisse les points après coup.",
+        "Cette distinction commande tout ce dossier. Leblanc écrit ses grandes énigmes entre 1908 et 1924 : avant la vulgate du nombre d’or, mais en pleine vogue occultiste. Ce qu’on trouve chez lui n’est pas un savoir géométrique : ce sont des figures simples, mises au service d’une chasse au trésor."
+      ],
+      "oeuvres": [],
+      "reserve": "Une figure retrouvée sur une carte ne prouve une intention que si le choix des points n’a pas été fait pour l’obtenir.",
+      "sources": [
+        "Luca Pacioli, De divina proportione, Venise, 1509",
+        "Matila C. Ghyka, Le Nombre d’or, Paris, Gallimard, 1931",
+        "Le Corbusier, Vers une architecture, Paris, Crès, 1923",
+        "Marguerite Neveux et H. E. Huntley, Le Nombre d’or. Radiographie d’un mythe, Paris, Seuil, 1995"
+      ]
+    },
+    {
+      "id": "geometrie-chez-leblanc",
+      "titre": "Ce qu’il en est réellement chez Leblanc",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "Un triangle de villes, une constellation d’abbayes, un triangle de sacs d’or, l’ombre d’un style de cadran : la géométrie de Leblanc existe, mais elle est celle d’un romancier, non d’un initié.",
+      "texte": [
+        "À lire les textes, quatre figures reviennent. Le triangle : celui des trois villes cauchoises dans L’Aiguille creuse (1909), celui que dessinent des sacs d’or dans Le Triangle d’or (1917). La constellation : les sept abbayes de La Comtesse de Cagliostro (1924), disposées comme la Grande Ourse. La visée : dans L’Aiguille creuse, une ligne tendue de la chambre des Demoiselles au mur de Fréfossé, longue de dix-neuf toises. L’ombre portée : celle du cadran solaire du Signe de l’ombre (1911).",
+        "Aucune de ces figures n’est savante. On ne trouve dans le cycle ni nombre d’or, ni pentagramme, ni tracé régulateur, ni calcul d’angle. Les mesures sont rares et rustiques (une ficelle, un mètre de couturière, un atlas). Le héros ne démontre pas : il reconnaît une forme, d’un coup, et le texte insiste sur cette soudaineté — « un éclair », « un mouvement réflexe de mon esprit ».",
+        "Surtout, Leblanc désamorce lui-même le prestige de ses figures. Don Luis prévient que l’expression « Triangle d’or » « induisait en erreur en évoquant quelque chose de mystérieux et de fabuleux » : il ne s’agit que de sacs rangés en triangle. Raoul d’Andrésy, ayant percé le secret des abbayes, conclut que « les moines du moyen âge étaient des gourdes ». Lupin raille la prophétie de Sarek, rimée « par les nécessités de la rime ou de la césure ».",
+        "La géométrie sert donc à trois choses : rendre l’énigme visible sur une carte, donner au lecteur le plaisir d’une solution élégante, et ancrer la fable dans un pays réel que Leblanc connaît intimement. C’est beaucoup pour un romancier ; ce n’est pas un enseignement caché."
+      ],
+      "oeuvres": ["aiguille-creuse", "triangle-d-or", "comtesse-de-cagliostro", "signe-de-l-ombre"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse",
+        "https://fr.wikisource.org/wiki/Le_Triangle_d’or",
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro"
+      ]
+    },
+    {
+      "id": "triangle-cauchois",
+      "titre": "Le triangle cauchois : Rouen, Dieppe, Le Havre",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "Au chapitre « De César à Lupin », Isidore Beautrelet resserre l’énigme de l’Aiguille dans un triangle dont les trois sommets sont trois villes normandes.",
+      "texte": [
+        "Le raisonnement de Beautrelet est d’abord historique. Tous les épisodes que la brochure de 1815 rattache au secret de l’Aiguille se passent, remarque-t-il, dans l’ancienne Neustrie : Rollon et le traité de Saint-Clair-sur-Epte, Guillaume le Conquérant, Jeanne d’Arc brûlée à Rouen, Henri IV vainqueur à Arques, François Ier fondateur du Havre. Le texte conclut : « Rouen, Dieppe, Le Havre… les trois sommets du triangle, les trois grandes villes qui occupent les trois pointes. Au centre, le pays de Caux. »",
+        "Suit la formule que la postérité a retenue : « Rouen… Dieppe… Le Havre… Le triangle cauchois… Tout est là… D’un côté la mer. D’un autre la Seine. D’un autre, les deux vallées qui conduisent de Rouen à Dieppe. » Puis une seconde preuve, policière celle-là : les exploits antérieurs de Lupin — le château du baron de Cahorn, Thibermesnil, les cambriolages de Gruchet, de Montigny, de Crasville — tombent tous dans ce périmètre.",
+        "On voit ce qu’est ce triangle : un cadre de recherche, borné par des limites naturelles (la mer, le fleuve, deux vallées), et non une figure aux propriétés remarquables. Il n’est d’ailleurs pas régulier : à vol d’oiseau, Rouen est à un peu plus de cinquante kilomètres de Dieppe, à soixante-dix du Havre, et Le Havre à quelque quatre-vingt-cinq de Dieppe. Leblanc ne lui prête aucun centre géométrique : l’Aiguille n’est pas « au milieu », elle est sur le côté maritime, près d’un sommet.",
+        "La trouvaille est littéraire. En donnant un nom à ce morceau de plateau, Leblanc fait d’un pays familier — celui de son enfance et de ses étés — le coffre-fort de l’histoire de France."
+      ],
+      "oeuvres": ["aiguille-creuse", "gentleman-cambrioleur", "herlock-sholmes-arrive-trop-tard"],
+      "reserve": "Les distances sont des ordres de grandeur calculés à vol d’oiseau ; le roman n’en donne aucune.",
+      "points": [
+        {"nom": "Rouen", "lat": 49.44, "lon": 1.10},
+        {"nom": "Dieppe", "lat": 49.92, "lon": 1.08},
+        {"nom": "Le Havre", "lat": 49.49, "lon": 0.11},
+        {"nom": "Étretat (l’Aiguille)", "lat": 49.707, "lon": 0.194}
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VIII"
+      ]
+    },
+    {
+      "id": "document-aiguille-creuse",
+      "titre": "Le document de l’Aiguille creuse",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "Cinq lignes de chiffres et de points, sur un parchemin plié en quatre et marqué de cire rouge : le cryptogramme le plus célèbre du cycle est aussi l’un des plus simples.",
+      "texte": [
+        "Le papier est ramassé dans le parc d’Ambrumésy. Beautrelet observe que, dans quatre lignes sur cinq, aucun chiffre ne dépasse 5 : chacun vaut donc une voyelle, « dans l’ordre alphabétique », et les points tiennent lieu de consonnes. La clef, dit-il, est « à la fois très facile […] et très difficile, sinon impossible », puisque rien ne permet de restituer les consonnes. Deux mots seuls se laissent deviner : « demoiselles » et « aiguille creuse ».",
+        "La quatrième ligne est d’une autre nature. Elle porte des lettres — un D isolé, le groupe DF surmonté d’une barre, un F —, « une sorte de rectangle inégal, marqué d’un trait sur la gauche, en bas », et le nombre 19. Le livre retrouvé au château de Vélines prévient que cette ligne « contient les mesures et les indications », et que « pour déchiffrer cette énigme, il faut d’abord la connaître ».",
+        "La solution vient du terrain. À Étretat, Beautrelet restitue les quatre formules : « En aval d’Étretat — la chambre des Demoiselles — Sous le fort de Fréfossé — L’Aiguille creuse. » Le D et le F sont gravés dans le sol de la grotte ; le rectangle est sa lucarne ; le trait, un silex en saillie qui sert de point de mire ; 19, une distance en toises, soit trente-sept mètres, qui mène à une petite croix sculptée sur une brique.",
+        "Le texte attribue ce tableau à Louis XIII et fait de l’exemplaire de Marie-Antoinette, glissé dans son livre d’heures, la dernière copie. Rien n’y relève de la cryptographie savante : c’est un aide-mémoire pour qui sait déjà, et Leblanc le dit en toutes lettres."
+      ],
+      "oeuvres": ["aiguille-creuse"],
+      "reserve": "La reproduction exacte de la quatrième ligne varie selon les éditions ; on ne décrit ici que les signes commentés dans le récit.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/III",
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VII",
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VIII"
+      ]
+    },
+    {
+      "id": "chambre-des-demoiselles-frefosse",
+      "titre": "La chambre des Demoiselles et le fort de Fréfossé",
+      "statut": "texte",
+      "categorie": "lieux",
+      "chapo": "Les deux « stations » du cryptogramme sont des lieux réels de la falaise d’Aval, que Leblanc relie par une visée et par un souterrain imaginaire.",
+      "texte": [
+        "Dans le roman, Beautrelet franchit un mur, lit au-dessus d’une porte ogivale « Fort de Fréfossé », puis gagne par une arête munie d’une rampe une grotte exiguë creusée à la pointe du roc : la chambre des Demoiselles, où « des multitudes d’inscriptions » couvrent les parois et où une lucarne presque carrée regarde le fort, « à trente ou quarante mètres ». Un berger lui apprend le nom du lieu, et tout le document s’éclaire.",
+        "La mécanique est celle d’un instrument de visée. Les pieds sur les lettres D et F, l’œil à la lucarne, le regard guidé par une griffe de silex, on isole un pan de vieux mur de brique ; une ficelle de trente-sept mètres (dix-neuf toises) désigne une brique à croix. De là part l’escalier, puis le tunnel sous la mer qui conduit à l’Aiguille, aménagée en demeure et en musée.",
+        "Les deux lieux existent. La chambre des Demoiselles est une cavité de la falaise d’Aval, attachée à une légende locale de jeunes filles persécutées par un seigneur ; le fort de Fréfossé était une construction de fantaisie dans le goût médiéval, élevée au XIXe siècle sur la falaise et disparue peu après la parution du roman (la date de 1911 est couramment donnée). Leblanc invoque même l’abbé Cochet et son livre sur Étretat, authentique archéologue normand.",
+        "Le souterrain, lui, est inventé. L’Aiguille est un monolithe de craie pleine, haut d’une cinquantaine de mètres. Le romancier superpose une machinerie exacte à un décor exact, et laisse au lecteur le soin d’oublier où passe la couture."
+      ],
+      "oeuvres": ["aiguille-creuse"],
+      "reserve": "La date de démolition du fort de Fréfossé et la hauteur de l’Aiguille varient légèrement selon les sources.",
+      "points": [
+        {"nom": "Aiguille d’Étretat", "lat": 49.7075, "lon": 0.1935},
+        {"nom": "Falaise d’Aval (chambre des Demoiselles, ancien fort de Fréfossé)", "lat": 49.7065, "lon": 0.1965}
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/IX",
+        "Abbé Jean-Benoît-Désiré Cochet, Étretat, son passé, son présent, son avenir, Dieppe, années 1850 (plusieurs rééditions)"
+      ]
+    },
+    {
+      "id": "secret-des-rois-de-france",
+      "titre": "De César à Lupin : le secret des rois de France",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "L’Aiguille creuse fait d’un rocher normand le trésor et le refuge de la monarchie, transmis de règne en règne. La généalogie du secret est un pastiche d’érudition parfaitement maîtrisé.",
+      "texte": [
+        "Le dossier est présenté par une « lettre ouverte » de M. Massiban, de l’Académie des inscriptions et belles-lettres. Elle cite une brochure de juin 1815 selon laquelle le chef des Calètes, vaincu, aurait livré à César « le secret de l’Aiguille » ; le secret passe ensuite à Rollon, aux ducs de Normandie, aux rois d’Angleterre, revient aux rois de France — Jeanne d’Arc en aurait été « maîtresse » —, puis se transmet de souverain en souverain.",
+        "Sous Louis XIV, un inconnu fait imprimer cent exemplaires d’un livre qui révèle tout. Le roi les brûle, sauf deux ; l’auteur devient l’homme au Masque de fer ; un capitaine des gardes, Larbeyrie, sauve un volume. Pour égarer les curieux, Louis XIV fait bâtir en 1680, sur la Creuse, un « château de l’Aiguille » : fausse solution où tombe d’abord Beautrelet. Louis XVI brûle le dernier exemplaire royal ; Marie-Antoinette cache dans son livre d’heures la page chiffrée.",
+        "Dans l’Aiguille, Beautrelet lit la liste des possesseurs successifs : « César. Charlemagne. Roll. Guillaume le Conquérant. Richard, roi d’Angleterre. Louis le onzième. François. Henri IV. Louis XIV. Arsène Lupin. » Les cuves du trésor royal, creusées dans le roc, sont presque toutes vides ; le dernier maître des lieux y a substitué ses propres prises, jusqu’à « la Joconde de Vinci, la véritable ».",
+        "Le procédé est celui du faux savant : références précises (« livre III des Commentaires »), citations fabriquées de Voltaire, noms presque justes. Chez César, c’est Quintus Titurius Sabinus qui bat Viridovix, chef des Unelles du Cotentin et non des Calètes ; Leblanc écrit « G. Titulius Sabinus ». L’écart signale le jeu. Il n’existe aucune tradition historique d’un secret de l’Aiguille antérieure au roman."
+      ],
+      "oeuvres": ["aiguille-creuse", "collier-de-la-reine"],
+      "reserve": "Toute la chaîne de transmission est une invention de Leblanc ; elle ne s’appuie sur aucune source antérieure à 1908.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VI",
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VIII",
+        "César, Guerre des Gaules, III, 17-19"
+      ]
+    },
+    {
+      "id": "etretat-et-son-folklore",
+      "titre": "Étretat avant Lupin : falaises, grottes et légendes",
+      "statut": "histoire",
+      "categorie": "lieux",
+      "chapo": "Leblanc n’a pas inventé le mystère d’Étretat : il a hérité d’un site déjà chargé de récits, de peintres et de touristes, et lui a donné sa légende la plus durable.",
+      "texte": [
+        "Village de pêcheurs devenu station à la mode sous la monarchie de Juillet, Étretat doit sa réputation à Alphonse Karr, puis aux peintres — Courbet, Monet — et aux écrivains. Maupassant y passe une partie de son enfance et y fait bâtir La Guillette ; Offenbach y possède la villa Orphée. Quand Leblanc y prend ses habitudes, au tournant du siècle, la Porte d’Aval, l’Aiguille et la Manneporte sont déjà des images connues de toute l’Europe.",
+        "Le folklore local préexiste lui aussi. Le Trou à l’Homme doit son nom à un naufragé qu’on y aurait retrouvé vivant ; la chambre des Demoiselles à trois jeunes filles qu’un seigneur de Fréfossé y aurait fait périr, et dont les fantômes hantent la falaise. L’abbé Cochet, inspecteur des monuments de la Seine-Inférieure, a recueilli ces traditions et décrit les vestiges antiques du pays dans une monographie plusieurs fois rééditée, que le roman cite nommément.",
+        "Leblanc greffe donc sa fiction sur un terrain préparé : un rocher à silhouette d’obélisque, des grottes à noms de légende, un fortin pittoresque, un érudit local. Il y ajoute ce qui manquait — une raison d’État.",
+        "La greffe a pris au point de se substituer à la souche. Depuis 1909, on cherche à Étretat l’entrée de l’Aiguille creuse ; la maison de l’écrivain est devenue le Clos Lupin, et les lectures ésotériques du cycle, de Catogan à Ferté, partent toutes de ce rivage. L’historien note seulement que le folklore antérieur parle de fantômes et de naufrages, jamais de trésor royal."
+      ],
+      "oeuvres": ["aiguille-creuse", "comtesse-de-cagliostro"],
+      "reserve": "Les légendes d’Étretat sont connues par des recueils du XIXe siècle, eux-mêmes littéraires ; leur ancienneté réelle est difficile à établir.",
+      "points": [
+        {"nom": "Étretat", "lat": 49.707, "lon": 0.205}
+      ],
+      "sources": [
+        "Abbé Cochet, Étretat, son passé, son présent, son avenir, Dieppe, années 1850",
+        "Jacques Derouard, Maurice Leblanc. Arsène Lupin malgré lui, Paris, Séguier, 1989",
+        "https://fr.wikipedia.org/wiki/Étretat"
+      ]
+    },
+    {
+      "id": "quatre-enigmes-de-cagliostro",
+      "titre": "Les quatre énigmes de Cagliostro",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "En 1924, Leblanc relie après coup quatre de ses romans par une liste gravée sur un miroir : quatre secrets que Cagliostro aurait tenus de Marie-Antoinette.",
+      "texte": [
+        "La liste apparaît au début de La Comtesse de Cagliostro, dans un prétendu numéro saisi du Charivari de 1870. Joséphine Balsamo y montre un miroir d’or ayant appartenu à Cagliostro : « la date est inscrite sur la monture, 1783, et elle est suivie de quatre lignes qui sont l’énumération de quatre grandes énigmes. » Elle ajoute que Cagliostro les tenait « de la bouche même de la reine Marie-Antoinette » et que « celui qui en trouverait la clef serait roi des rois ».",
+        "Les quatre titres sont : « In robore fortuna », « La dalle des rois de Bohême », « La fortune des rois de France », « Le chandelier à sept branches ».",
+        "Une note de l’auteur donne aussitôt les renvois : « La première énigme a été expliquée par une jeune fille. (Voir Dorothée, danseuse de corde.) Les deux suivantes, par Arsène Lupin (voir l’Île aux trente Cercueils et l’Aiguille Creuse). La quatrième fait l’objet de ce livre. »",
+        "Il s’agit d’une construction rétrospective. L’Aiguille creuse date de 1909, L’Île aux trente cercueils de 1919, Dorothée de 1923 : aucun de ces livres ne mentionne Cagliostro comme dépositaire de son secret. En 1924, Leblanc invente une origine commune à des trésors qu’il avait imaginés séparément, et place la jeunesse de son héros (l’action est en 1894) sous le signe d’un programme à accomplir. La liste n’a pas de source ésotérique connue ; elle a la forme d’un sommaire d’œuvres complètes.",
+        "Elle a pourtant beaucoup servi aux lecteurs en quête de système : quatre énigmes, un mage, une reine, un miroir — tout y invite à croire à un plan d’ensemble."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro", "aiguille-creuse", "ile-aux-trente-cercueils"],
+      "reserve": "Dorothée, danseuse de corde n’appartient pas au cycle de Lupin, qui n’y paraît pas.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_II"
+      ]
+    },
+    {
+      "id": "in-robore-fortuna",
+      "titre": "In robore fortuna",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "La première énigme de Cagliostro est une devise latine à double entente, résolue hors du cycle de Lupin par l’héroïne de Dorothée, danseuse de corde (1923).",
+      "texte": [
+        "La formule joue sur le mot robur, qui désigne en latin le chêne — le rouvre — et, par extension, la force, la fermeté. « In robore fortuna » peut donc s’entendre comme une maxime morale (la fortune est dans la force d’âme) ou comme une indication matérielle (la fortune est dans le chêne). Tout le roman tient dans ce balancement.",
+        "Dorothée, princesse d’Argonne devenue directrice d’un petit cirque ambulant, découvre la devise au château de Roborey, puis sur des médailles d’or transmises dans plusieurs familles. Elles convoquent les héritiers d’un marquis de Beaugreval à un rendez-vous fixé deux siècles à l’avance, le 12 juillet 1921, dans les ruines d’un château breton, au pied d’un chêne. Un trésor de diamants les y attend, ainsi qu’un faux revenant qui prétend avoir dormi deux cents ans grâce à un élixir.",
+        "Leblanc reprend ici ses ressorts favoris : un testament chiffré, une date fatidique, un imposteur déguisé en miracle, et la victoire du raisonnement sur le merveilleux. Le prétendu ressuscité est un comédien ; l’élixir, un accessoire.",
+        "Le rattachement à Cagliostro n’intervient que l’année suivante, dans La Comtesse de Cagliostro, où une note déclare l’énigme « expliquée par une jeune fille ». Dans Dorothée même, la devise appartient à une famille, non à un mage. On tient là, sur un exemple net, la manière dont Leblanc fabrique de l’unité après coup."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "Résumé donné d’après le roman de 1923, qui ne figure pas parmi les œuvres du cycle ; les détails de l’intrigue sont rapportés de mémoire de lecture et mériteraient vérification ligne à ligne.",
+      "sources": [
+        "Maurice Leblanc, Dorothée, danseuse de corde, Paris, Pierre Lafitte, 1923",
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_II"
+      ]
+    },
+    {
+      "id": "dalle-des-rois-de-boheme",
+      "titre": "La dalle des rois de Bohême",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "Deuxième énigme de la liste : une pierre tombale venue de Bohême, échouée sur une île bretonne et devenue la « Pierre-Dieu qui donne mort ou vie ».",
+      "texte": [
+        "L’explication est donnée à la fin de L’Île aux trente cercueils par don Luis Perenna, dans un long récit qu’il présente lui-même avec désinvolture : « à quelques siècles près, je ne saurais dire la date exacte ». Une tribu celte quitte le pays « qui s’appelle aujourd’hui la Bohème », à l’endroit « où s’élève aujourd’hui la petite ville industrielle de Joachimsthal », en emportant la dalle sous laquelle reposaient ses rois. Elle la transporte jusqu’à l’île de Sarek, où les druides s’en font « les gardiens et les maîtres ».",
+        "La pierre guérit et tue. Au Moyen Âge, dit le texte, on y étendait les enfants chétifs, les femmes stériles, les vieillards. Maguennoc, qui l’a touchée, voit sa main « tomber en cendres ». Une légende de Bohême, parallèlement, promet la puissance au « fils de roi » qui retrouvera la pierre volée : c’est elle qui arme la folie de Vorski.",
+        "Le mot de l’énigme est scientifique : la dalle contient du radium. Leblanc choisit Joachimsthal parce que c’est de là que vient la pechblende ; le texte le dit, en citant Becquerel et Curie. Le miracle séculaire devient un phénomène de radioactivité. Lupin emporte la pierre et promet de la rapporter un jour en France pour en doter « un laboratoire national ».",
+        "La « dalle des rois de Bohême » n’est nommée ainsi que rétrospectivement, dans la note de 1924. Elle n’en est pas moins l’énigme la plus typique du système de Leblanc : une croyance très ancienne, un lieu réputé sacré, et, au fond du sanctuaire, un objet que la physique de 1919 sait nommer."
+      ],
+      "oeuvres": ["ile-aux-trente-cercueils", "comtesse-de-cagliostro"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils",
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_II"
+      ]
+    },
+    {
+      "id": "chandelier-a-sept-branches",
+      "titre": "Le chandelier à sept branches",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "Quatrième énigme, et sujet propre de La Comtesse de Cagliostro : un chandelier dispersé, sept bagues, sept abbayes et un trésor monastique enfermé dans une borne.",
+      "texte": [
+        "L’objet de la quête est d’abord matériel : un vieux chandelier de cuivre dont les sept branches ont été séparées, et sept bagues portant chacune une pierre de couleur. À l’intérieur de chaque anneau est gravé un nom d’abbaye. Autour de ces débris s’affrontent trois partis : la société de gentilshommes normands que dirige Beaumagnan, proche des jésuites ; Joséphine Balsamo et sa bande ; et le jeune Raoul d’Andrésy, vingt ans, qui apprend là son métier.",
+        "Le trésor est défini avec une précision de comptable. Les offrandes de la chrétienté médiévale, « canalisées à travers toutes les provinces, étaient envoyées aux sept principales abbayes de Caux et constituaient une masse commune gérée par […] sept administrateurs délégués, dont un seul connaissait l’emplacement du coffre-fort ». Converties en pierres précieuses, ces richesses dorment dans une borne de granit. Une note de l’auteur y voit l’origine de la « légende du Milliard des Congrégations » — clin d’œil à la polémique anticléricale des années 1900.",
+        "Le chandelier à sept branches est la ménorah du Temple de Jérusalem. Leblanc n’en tire rien de religieux : ni judaïsme, ni kabbale, ni symbolisme des planètes. Il retient un nombre et une forme — sept points reliés par des tiges —, c’est-à-dire le dessin même d’une constellation.",
+        "Le dénouement a lieu au Mesnil-sous-Jumièges, où la borne est éventrée à la dynamite. Raoul finit par reprendre les pierres à Joséphine : première fortune du futur Arsène Lupin, acquise aux dépens d’une Église, d’une conjuration royaliste et d’une magicienne."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro"
+      ]
+    },
+    {
+      "id": "sept-abbayes-grande-ourse",
+      "titre": "Les sept abbayes du pays de Caux et la Grande Ourse",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "La seule véritable figure « céleste » du cycle : sept abbayes normandes reportées sur une carte dessinent, selon Raoul d’Andrésy, la constellation de la Grande Ourse.",
+      "texte": [
+        "Les sept noms sont lus à l’intérieur des sept bagues. Le texte les donne dans cet ordre : « Fécamp, Saint-Wandrille, Jumièges, Valmont, Cruchet-le-Valasse, Montivilliers, Saint-Georges-de-Boscherville. » Raoul remarque que trois d’entre elles bordent la Seine.",
+        "La révélation vient plus tard, devant Joséphine. Raoul a relevé « sur un atlas la position exacte des sept abbayes » ; il réunit les points par des lignes et constate « que la figure ainsi formée représente exactement la Grande Ourse ». Il s’exclame : « Les sept abbayes du pays de Caux, les sept abbayes primordiales où convergeaient les richesses de la France chrétienne, étaient disposées comme les sept étoiles principales de la Grande-Ourse ! »",
+        "Le roman ne précise qu’une correspondance : Jumièges tient la place de l’étoile « située au milieu de la queue ». Le reste se déduit de la carte — Saint-Georges-de-Boscherville et Saint-Wandrille de part et d’autre dans le timon, Le Valasse, Valmont, Fécamp et Montivilliers formant le chariot. Cette attribution est la nôtre, non celle de Leblanc.",
+        "Raoul va plus loin, sur le mode de la rêverie : « Qui sait même si le lieu de leurs sept abbayes ne fut pas choisi au préalable pour reproduire sur le sol normand la figure gigantesque de la Grande Ourse ?… Qui sait… » La phrase reste en suspens. C’est d’elle que partiront, soixante-dix ans plus tard, les lectures qui prennent la figure pour un fait.",
+        "Les points ci-dessous situent les sept abbayes nommées. « Cruchet-le-Valasse » est la graphie du roman pour Gruchet-le-Valasse, siège de l’abbaye cistercienne du Valasse."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "Coordonnées approximatives, données pour situer les sites ; la répartition des abbayes entre les étoiles, hormis Jumièges, est une déduction et non une donnée du texte.",
+      "points": [
+        {"nom": "Fécamp (abbaye de la Trinité)", "lat": 49.757, "lon": 0.381},
+        {"nom": "Saint-Wandrille (abbaye de Fontenelle)", "lat": 49.529, "lon": 0.766},
+        {"nom": "Jumièges", "lat": 49.432, "lon": 0.819},
+        {"nom": "Valmont", "lat": 49.742, "lon": 0.513},
+        {"nom": "Gruchet-le-Valasse (abbaye du Valasse)", "lat": 49.553, "lon": 0.497},
+        {"nom": "Montivilliers", "lat": 49.546, "lon": 0.195},
+        {"nom": "Saint-Georges-de-Boscherville", "lat": 49.444, "lon": 0.963}
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_VIII",
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII"
+      ]
+    },
+    {
+      "id": "ad-lapidem-alcor",
+      "titre": "« Ad lapidem currebat olim regina » : le mot Alcor",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "Cinq mots latins, cinq initiales, une étoile à peine visible : la clef du trésor des abbayes est un acrostiche.",
+      "texte": [
+        "La formule est transmise avec le chandelier : « Ad lapidem currebat olim regina », « vers la pierre courait jadis la reine ». Raoul la juge sévèrement — « Quel latin de cuisine ! » — avant d’en tirer la solution : il fallait « tout bêtement la lire, assembler les cinq premières lettres ». A, L, C, O, R : Alcor.",
+        "Alcor est la petite compagne de Mizar, l’étoile du milieu du timon de la Grande Ourse. Leblanc rappelle exactement la tradition qui s’y attache : le nom vient des astronomes arabes, et l’étoile, « étant à peine visible, sert comme épreuve […] pour spécifier que telle personne a bonne vue ». D’où la glose de Raoul : « Alcor, c’est ce qu’il faut voir, ce qu’on cherche, la chose dissimulée, le trésor caché. »",
+        "Le passage de l’astre au terrain se fait par simple report : « À l’endroit même où Alcor se trouve sur la figure céleste, la borne doit fatalement se trouver sur la figure terrestre », soit « un peu à droite et au-dessous » de Jumièges. Or, au sud-est de l’abbaye, au Mesnil-sous-Jumièges, subsistent les vestiges du manoir d’Agnès Sorel, favorite de Charles VII : voilà la « reine » — reine d’amour — et la pierre où elle venait s’asseoir. Un curé de campagne confirme qu’on l’appelle « la pierre d’Agnès Sorel ».",
+        "L’ancrage historique est réel : Agnès Sorel est morte au Mesnil en 1450, et le manoir de la Vigne existe toujours. Le reste est jeu d’esprit, et le texte le sait : ces moines « confiaient un tel secret à la garde d’un mot si transparent ». Notons que « à droite et au-dessous » n’a de sens que pour une orientation donnée de la constellation, que le roman ne fixe pas."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "La position du manoir est indicative ; la « pierre d’Agnès Sorel » du roman n’est pas un monument attesté.",
+      "points": [
+        {"nom": "Jumièges (Mizar, dans la figure du roman)", "lat": 49.432, "lon": 0.819},
+        {"nom": "Le Mesnil-sous-Jumièges, manoir d’Agnès Sorel (Alcor)", "lat": 49.413, "lon": 0.853}
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII",
+        "https://fr.wikipedia.org/wiki/Le_Mesnil-sous-Jumièges"
+      ]
+    },
+    {
+      "id": "grande-ourse-a-l-epreuve-de-la-carte",
+      "titre": "La Grande Ourse à l’épreuve de la carte",
+      "statut": "histoire",
+      "categorie": "geometrie",
+      "chapo": "Les sept abbayes existent, et leur dessin évoque bien un chariot et son timon. Mais elles n’ont été ni fondées ensemble, ni choisies par d’autres que par le romancier.",
+      "texte": [
+        "Que vaut la figure ? Reportés sur une carte, Montivilliers, Fécamp, Valmont et Le Valasse forment un quadrilatère au nord-ouest ; Saint-Wandrille, Jumièges et Saint-Georges-de-Boscherville s’égrènent vers le sud-est en suivant les boucles de la Seine. La ressemblance avec la Grande Ourse est réelle à gros traits, et Leblanc, qui connaissait le pays, l’a certainement vue sur un atlas. « Exactement » est en revanche une licence de romancier : proportions et angles s’écartent sensiblement de ceux de la constellation.",
+        "L’histoire, elle, interdit d’y voir un plan concerté. Jumièges et Fontenelle (Saint-Wandrille) sont des fondations mérovingiennes du milieu du VIIe siècle, Fécamp et Montivilliers remontent à la même époque et sont relevées par les ducs autour de l’an mil ; Saint-Georges-de-Boscherville devient abbaye bénédictine au début du XIIe siècle, le Valasse est cistercien (vers 1150), Valmont date de la fin du XIIe siècle. Cinq siècles, plusieurs ordres, des fondateurs sans lien : rien qui ressemble à un dessein.",
+        "Enfin la liste est un choix. Le pays de Caux et ses abords comptaient d’autres maisons — Saint-Victor-l’Abbaye, Graville, Le Tréport, Saint-Ouen de Rouen à sa lisière. En retenant sept noms sur une dizaine de possibles, on obtient à peu près la figure qu’on veut.",
+        "Leblanc ne prétend d’ailleurs pas autre chose. Son héros hasarde l’idée d’un plan primitif, puis s’interrompt sur un « Qui sait… ». Le romancier a trouvé une coïncidence heureuse et l’a exploitée en artiste ; il ne l’a pas donnée pour une découverte."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "Les dates de fondation sont arrondies ; plusieurs de ces maisons ont connu ruines et refondations.",
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Abbaye_de_Jumièges",
+        "https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Wandrille_de_Fontenelle",
+        "https://fr.wikipedia.org/wiki/Abbaye_du_Valasse",
+        "Lucien Musset, Normandie romane, t. 2, La Pierre-qui-Vire, Zodiaque, 1974"
+      ]
+    },
+    {
+      "id": "josephine-balsamo-et-cagliostro",
+      "titre": "Joséphine Balsamo et le Cagliostro de l’histoire",
+      "statut": "histoire",
+      "categorie": "occultisme",
+      "chapo": "L’adversaire et l’initiatrice du jeune Lupin se dit fille de Cagliostro. Derrière elle, un aventurier bien réel et, surtout, sa légende romantique.",
+      "texte": [
+        "Giuseppe Balsamo naît à Palerme en 1743. Sous le nom de comte de Cagliostro, il parcourt l’Europe en guérisseur, alchimiste et fondateur d’une maçonnerie « égyptienne ». Installé à Paris en 1785, protégé du cardinal de Rohan, il est entraîné dans l’affaire du Collier, embastillé, acquitté puis expulsé en 1786. Arrêté à Rome en 1789, condamné par l’Inquisition, il meurt en 1795 dans la forteresse de San Leo.",
+        "Le XIXe siècle en fait un mythe. Alexandre Dumas, dans Joseph Balsamo (1846-1849) et Le Collier de la reine, lui prête l’immortalité, le don de prophétie et un rôle de grand conspirateur de la Révolution. Leblanc le dit sans détour : « Le roman d’Alexandre Dumas avait mis à la mode Joseph Balsamo. » Sa Cagliostro descend de Dumas plus que des archives.",
+        "Dans le roman, la comtesse paraît à Paris en mars 1870, à la cour de Napoléon III ; elle « se targuait d’être la fille de Cagliostro, affirmait connaître le secret de l’éternelle jeunesse » et désignait pour mère Joséphine de Beauharnais. Vingt-quatre ans plus tard, elle n’a pas vieilli. L’enquête de Beaumagnan, puis celle de Raoul, ramènent le prodige à une filiation : il y a eu plusieurs femmes, mère et fille, se ressemblant trait pour trait et se transmettant un rôle.",
+        "Leblanc traite donc la magicienne comme tous ses prodiges : il en garde le charme et en retire le surnaturel. Reste une figure de séductrice criminelle, « quelque chose de la Joconde », dont le héros apprend autant qu’il la combat. Elle reparaît, vengeresse posthume, dans La Cagliostro se venge (1935). Le cycle avait croisé plus tôt le Cagliostro historique, par l’affaire du Collier."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro", "cagliostro-se-venge", "collier-de-la-reine"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_II",
+        "https://fr.wikipedia.org/wiki/Joseph_Balsamo",
+        "Alexandre Dumas, Joseph Balsamo, 1846-1849"
+      ]
+    },
+    {
+      "id": "huit-cent-treize-et-apoon",
+      "titre": "813 et APOON",
+      "statut": "texte",
+      "categorie": "nombres",
+      "chapo": "Un nombre et un mot tronqué, tracés par un mourant : l’énigme de 813 n’a rien de numérologique, et sa solution tient dans une horloge.",
+      "texte": [
+        "Les deux signes sont le legs du grand-duc Hermann de Deux-Ponts-Veldenz : sur son lit de mort, il a écrit « 813 » et les lettres « Apoon », formules destinées à faire retrouver des lettres secrètes dont dépend la paix de l’Europe. Le financier Kesselbach a recopié le nombre sur ses étiquettes ; Herlock Sholmès lui-même « aurait pris l’engagement de découvrir le secret de l’Apoon ».",
+        "La première piste est mythologique. Au château de Veldenz, douze salles portent les initiales de divinités de l’Olympe : D pour Diane, J pour Jupiter, A pour Apollon… « Apoon » serait une contraction d’Apollon. Fausse piste : le mot incomplet « n’est pas une contraction du mot Apollon, mais du mot Napoléon », et désigne la chambre où l’Empereur a logé, marquée de deux N.",
+        "Le nombre se résout en deux temps. D’abord une addition, 8 + 1 + 3 = 12, qui désigne la douzième salle de la galerie. Puis une mécanique : en faisant sonner la vieille horloge, Lupin voit que « les pointes de la première, de la troisième et de la huitième heure étaient mobiles ». Poussées, elles libèrent la cachette. Le texte parle d’un « ordre fatidique », mais l’adjectif est de pure couleur.",
+        "On mesure la distance avec une arithmétique sacrée. 813 n’a aucune valeur symbolique ; c’est une combinaison de coffre-fort, que le mourant n’a pu noter autrement. Leblanc a peut-être goûté l’allure du nombre — le treize à l’envers, l’addition qui donne douze —, mais il n’en dit rien. Les spéculations ultérieures sur un sens caché de 813 ne trouvent aucun appui dans le roman, où le mystère s’épuise entièrement dans sa solution."
+      ],
+      "oeuvres": ["huit-cent-treize"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/813"
+      ]
+    },
+    {
+      "id": "le-triangle-d-or",
+      "titre": "Le Triangle d’or",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "Le titre le plus « ésotérique » du cycle recouvre l’énigme la plus prosaïque : des sacs d’or rangés en triangle sous un tas de sable, à Passy, en pleine guerre.",
+      "texte": [
+        "Le roman paraît en feuilleton dans Le Journal du 20 mai au 26 juillet 1917. Son sujet est d’actualité : un financier levantin, Essarès bey, draine l’or français vers l’étranger. Trois cents millions en or sont en jeu : dix-huit cents sacs, cachés quelque part dans sa propriété du quai de Passy. Un papier froissé, trouvé dans la main d’un mort, porte les mots « triangle d’or ».",
+        "Pendant tout le livre, l’expression fait rêver : on cherche une crypte, une figure sur un plan, un symbole. Le Sénégalais Ya-Bon, qui ne sait pas écrire, trace à la craie sur un mur deux lignes qui, avec l’arête de ce mur, « forment un triangle ». C’est la solution, littérale.",
+        "Don Luis Perenna la commente devant le président Valenglay, et sa mise au point vaut pour tout le cycle : « J’ai toujours pensé que cette expression : “Le Triangle d’or”, induisait en erreur en évoquant quelque chose de mystérieux et de fabuleux. Non, selon moi, il s’agissait simplement de l’espace où se trouvait l’or et qui avait la forme d’un triangle […] des sacs d’or disposés en triangle. » Et d’ajouter : « vous serez peut-être déçu, monsieur le Président ! »",
+        "L’or dormait sous un tas de sable, à la vue de tous. Leblanc applique la leçon de La Lettre volée d’Edgar Poe : ce qu’on cache le mieux est ce qu’on montre. Il s’offre en outre le plaisir d’un titre qui promet l’occulte et livre un chantier. Le lecteur qui cherche dans ce roman une géométrie symbolique y trouvera, noir sur blanc, l’avertissement de l’auteur contre cette tentation."
+      ],
+      "oeuvres": ["triangle-d-or"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Le_Triangle_d’or",
+        "https://fr.wikipedia.org/wiki/Le_Triangle_d’or"
+      ]
+    },
+    {
+      "id": "ile-aux-trente-cercueils-prophetie",
+      "titre": "L’Île aux trente cercueils : druides, dolmens et prophétie",
+      "statut": "texte",
+      "categorie": "occultisme",
+      "chapo": "Le roman le plus noir de Leblanc accumule tout l’appareil de l’occulte — île maudite, dolmen gravé, vers prophétiques, femmes crucifiées — pour le démonter pièce à pièce.",
+      "texte": [
+        "L’action se passe en 1917 sur l’île bretonne de Sarek, ceinturée de trente écueils que « l’instinct populaire » a changés en cercueils. Sur le Dolmen-aux-Fées, une inscription à demi effacée : « Quatre femmes en croix… trente cercueils… La Pierre-Dieu qui donne mort ou vie. » Véronique d’Hergemont y découvre son propre visage sur un vieux dessin de crucifiée, et ses initiales, « V. d’H. », gravées d’avance.",
+        "La prophétie complète est citée à la fin : « Dans l’île Sark, en l’an quatorze et trois, / Il y aura naufrages, deuils et crimes, / Flèches, poison, gémissements, effrois, / Chambres de mort, quatre femmes en croix, / Pour les trente cercueils trente victimes. » Elle annonce encore qu’« Abel tuera Caïn » et qu’un « prince cruel », « issu d’Alamanis », trouvera la pierre.",
+        "Tout s’accomplit — parce qu’un homme s’y emploie. Vorski, aventurier d’origine germanique, « croyant aux sortilèges, aux prédictions, aux rêves », se prend pour le prince annoncé et exécute le texte vers à vers. La prophétie ne prédit rien : elle sert de programme à un fou.",
+        "Lupin, grimé en « vieux Druide », fait justice du reste. Les vers sont d’un moine du XVe siècle, frère Thomas, « à l’imagination détraquée » ; chaque détail est « amené par les nécessités de la rime ou de la césure » — juin rime avec Caïn, trois avec croix. Quant au cérémonial attendu par Vorski, « chœurs antiques, théories d’eubages et de bardes, […] sacrifices humains, enfin du chichi, le grand jeu gaulois », il est tourné en farce.",
+        "Écrit au sortir de la guerre et publié en 1919, le livre fait du crédule superstitieux un « Superboche ». L’occultisme y est moins un savoir qu’une pathologie."
+      ],
+      "oeuvres": ["ile-aux-trente-cercueils"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils"
+      ]
+    },
+    {
+      "id": "pierre-dieu-et-radium",
+      "titre": "La Pierre-Dieu et le radium des Curie",
+      "statut": "histoire",
+      "categorie": "occultisme",
+      "chapo": "Quand Leblanc explique un miracle druidique par la radioactivité, il met en roman une science alors toute neuve, et un engouement bien réel.",
+      "texte": [
+        "Les faits sont proches. Henri Becquerel observe en 1896 le rayonnement des sels d’uranium ; Pierre et Marie Curie annoncent en 1898 la découverte du polonium, puis du radium, extraits de la pechblende de Joachimsthal (Jáchymov), en Bohême — précisément le lieu d’où Leblanc fait venir sa dalle. Le prix Nobel de physique de 1903 les réunit tous trois ; Marie Curie reçoit seule celui de chimie en 1911.",
+        "Le roman cite ces noms et ces expériences. Don Luis énumère « l’Uranium, le Thorium », puis « le Radium », rappelle que Becquerel, « ayant gardé dans la poche de son gilet un tube contenant un sel de Radium », en eut la peau ulcérée, et que « Curie répéta l’expérience ». La brûlure de Becquerel (1901) et celle que Pierre Curie s’infligea volontairement sont authentiques. Le texte vante encore la « radiumthérapie » et son action sur « rhumatismes articulaires, troubles nerveux, ulcérations, tumeurs ».",
+        "C’est le climat d’une époque. Entre 1900 et 1930, le radium passe pour une source de vie : eaux « radioactives » des stations thermales, crèmes, compresses, fontaines à radon. Les dangers ne sont pleinement reconnus qu’à la fin des années 1920. Leblanc y revient en 1927 dans La Demoiselle aux yeux verts, où une source est une « fontaine de jeunesse » par sa « radioactivité stupéfiante ».",
+        "La vraisemblance physique est mince — un bloc assez riche pour guérir et foudroyer depuis vingt siècles —, et le texte l’avoue en s’en remettant au « génie » de la nature. Mais le geste est caractéristique : là où un occultiste verrait un talisman, Leblanc, libre-penseur, loge un élément du tableau de Mendeleïev. Le merveilleux scientifique remplace le merveilleux tout court."
+      ],
+      "oeuvres": ["ile-aux-trente-cercueils", "demoiselle-aux-yeux-verts"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils",
+        "https://www.nobelprize.org/prizes/physics/1903/summary/",
+        "https://fr.wikipedia.org/wiki/Radium"
+      ]
+    },
+    {
+      "id": "celtomanie-et-druides",
+      "titre": "Celtomanie : des druides de cabinet aux druides de roman",
+      "statut": "histoire",
+      "categorie": "occultisme",
+      "chapo": "Dolmens-autels, sacrifices sanglants, collèges de druides : le décor de Sarek vient d’une longue tradition savante et populaire que la science de 1919 avait déjà largement défaite.",
+      "texte": [
+        "On appelle celtomanie le courant qui, du XVIIIe siècle au milieu du XIXe, attribue aux Celtes et à leurs druides tout ce que le sol de France a de mystérieux. La Tour d’Auvergne, Jacques Cambry (Monuments celtiques, 1805), l’Académie celtique fondée en 1804 fixent une imagerie : les mégalithes seraient des temples et des tables de sacrifice. Le romantisme la répand, de Chateaubriand (la Velléda des Martyrs) à la Norma de Bellini ; Hersart de La Villemarqué donne à la Bretagne ses bardes avec le Barzaz Breiz (1839).",
+        "La préhistoire naissante corrige le tableau dès les années 1860-1880 : dolmens et menhirs sont néolithiques, antérieurs de plusieurs millénaires aux Celtes, et les dolmens sont des sépultures. Mais l’image survit dans les manuels, les guides, les cartes postales — et dans le néo-druidisme, bien vivant vers 1900 avec la création du Gorsedd de Bretagne.",
+        "Leblanc joue sur les deux registres. Sarek a son Dolmen-aux-Fées, ses cellules interprétées comme celles « d’une sorte d’université druidique », ses druides qui « présidaient aux sacrifices humains, dirigeaient la cueillette du gui, de la verveine ». Le narrateur de ces merveilles est toutefois Lupin déguisé, qui se moque de sa propre érudition et du « grand jeu gaulois ».",
+        "S’y ajoute, en 1919, une pointe nationale : le Celte est l’ancêtre revendiqué, opposé au Germain Vorski. La Pierre-Dieu, enlevée à la Bohême, est promise à un laboratoire français. Le druidisme de Leblanc relève donc de l’imagerie patriotique et du roman d’aventures. Il ne doit rien, que l’on sache, aux cercles néo-druidiques ou occultistes du temps."
+      ],
+      "oeuvres": ["ile-aux-trente-cercueils"],
+      "reserve": "",
+      "sources": [
+        "Jacques Cambry, Monuments celtiques, Paris, 1805",
+        "Jean-Louis Brunaux, Les Druides. Des philosophes chez les Barbares, Paris, Seuil, 2006",
+        "https://fr.wikipedia.org/wiki/Celtomanie"
+      ]
+    },
+    {
+      "id": "signe-de-l-ombre",
+      "titre": "Le Signe de l’ombre : un trésor à l’heure solaire",
+      "statut": "texte",
+      "categorie": "geometrie",
+      "chapo": "Dans cette nouvelle de 1911, la cachette n’est indiquée ni par un plan ni par un chiffre, mais par une ombre : celle du style d’un cadran solaire, un 15 avril, à deux heures.",
+      "texte": [
+        "Tout part d’un tableau médiocre daté « 15-4-2 », soit 15 avril an II : un coin de jardin avec rotonde, puits, bassin et cadran solaire. Trois exemplaires existent. Chaque 15 avril, les héritiers du fermier général Louis-Agrippa d’Ernemont, guillotiné sous la Terreur, se retrouvent à Passy dans ce jardin même, autour d’une fortune introuvable depuis plus d’un siècle.",
+        "L’histoire familiale est précise. Arrêté un 15 avril, le fermier général a eu le temps de cacher ses biens ; son fils Charles, devenu fou, peint le lieu et la date, puis revient chaque année s’asseoir au jardin, d’où il repart « à cinq heures vingt-sept minutes ». Les descendants perpétuent le pèlerinage sans plus rien chercher.",
+        "Lupin raisonne sur la seule donnée constante : « toute l’aventure était dominée par une question primordiale : la question de temps. » Le fermier général avait converti sa fortune en « dix-huit diamants merveilleux ». Surpris par la patrouille, « ses yeux tombèrent sur le cadran. Il était deux heures. L’ombre de la flèche suivait alors la cassure du marbre. Il obéit à ce signe de l’ombre », et enfonça les pierres dans la fissure.",
+        "La gnomonique de Leblanc est élémentaire. L’ombre du style retombe sur la même ligne horaire tous les jours à la même heure solaire, et le texte se fait lui-même l’objection : elle rencontre la cassure « tous les jours à deux heures […] et non pas seulement le 15 avril ». La date n’est qu’un anniversaire. Rien n’est dit de la longueur de l’ombre, qui seule varie avec la saison.",
+        "La nouvelle n’en est pas moins le prototype d’une formule : une tradition que l’on répète sans la comprendre, et dont le sens tenait à un geste simple."
+      ],
+      "oeuvres": ["signe-de-l-ombre", "confidences"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/3"
+      ]
+    },
+    {
+      "id": "cadrans-horloges-et-nombres",
+      "titre": "Cadrans, horloges et nombres",
+      "statut": "texte",
+      "categorie": "nombres",
+      "chapo": "Du cadran solaire de Passy à la pendule du domaine de Halingre, le temps mesuré est chez Leblanc un déclencheur d’aventures — parfois un talisman, jamais une arithmologie.",
+      "texte": [
+        "Les Huit Coups de l’horloge (1922-1923) tient son titre d’une scène inaugurale. Dans Au sommet de la tour, le prince Rénine et Hortense Daniel pénètrent dans un château fermé depuis vingt ans ; une vieille horloge de campagne s’y remet en marche et « sonna huit fois, d’une voix grave que la jeune femme ne devait jamais oublier ». Une longue-vue braquée sur une tour révèle deux squelettes enlacés. Rénine propose alors un pacte : sept autres aventures, la dernière devant s’achever « dans trois mois, le 5 décembre, à l’instant même où le huitième coup de cette horloge sonnera ».",
+        "Le huit est donc un cadre narratif : huit nouvelles, un délai. La dernière, Au dieu Mercure, y ajoute une note de croyance. Hortense réclame une agrafe de cornaline qui portait bonheur à sa mère ; Rénine la retrouve chez un brocanteur à l’enseigne du dieu des voleurs, et commente : « Ne rions pas de ces petites superstitions. Elles sont bien souvent le principe de nos actes les meilleurs. » Le receleur, corse, croit à la jettatura. Leblanc observe la superstition en moraliste, comme un ressort des conduites.",
+        "Ailleurs, l’horloge est une serrure. Dans 813, trois pointes mobiles du cadran — la première, la troisième, la huitième heure — commandent la cachette de Veldenz. Dans Le Signe de l’ombre, c’est l’heure solaire qui garde les diamants. Dans Les Jeux du soleil, des éclats de lumière renvoyés par un miroir de poche composent un message chiffré.",
+        "Partout le nombre est opératoire. Il ouvre, il compte, il date. Leblanc aime les chiffres qui frappent — 813, le 15 avril, « l’an quatorze et trois » —, mais il ne leur prête pas de vertu. La mise en garde vaut contre les gloses qui additionnent ses titres pour y lire un message."
+      ],
+      "oeuvres": ["huit-coups-de-l-horloge", "au-sommet-de-la-tour", "au-dieu-mercure", "huit-cent-treize", "signe-de-l-ombre", "jeux-du-soleil"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Au_sommet_de_la_tour",
+        "https://fr.wikisource.org/wiki/«_Au_dieu_Mercure_»",
+        "https://fr.wikisource.org/wiki/Les_confidences_d’Arsène_Lupin/1"
+      ]
+    },
+    {
+      "id": "barre-y-va-alchimie",
+      "titre": "La Barre-y-va : le faux alchimiste et l’or des marées",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "Un vieil original passe pour avoir fabriqué de l’or. La vérité est hydraulique : la marée d’équinoxe lave un trésor romain enfoui dans un tumulus.",
+      "texte": [
+        "Le roman (1930) se passe près de Lillebonne et de Tancarville, dans un domaine traversé par l’Aurelle, petite rivière que le mascaret de la Seine fait refluer. Le nom vient, dit Raoul d’Avenac, de « cette petite chapelle juchée sur la côte, près de Caudebec, et où va la barre, c’est-à-dire le flot ». La chapelle de Barre-y-va existe bel et bien à Caudebec-en-Caux.",
+        "Le grand-père Montessieux, industriel retiré, s’occupait de sciences occultes — « ou plutôt d’alchimie », rectifie Raoul. Il a remis à son notaire de la poudre d’or et laissé croire qu’il la produisait. Autour de ce secret : un testament disparu, trois saules déplacés pour fausser un bornage, un meurtre et une mort suspecte.",
+        "La solution élimine le grand œuvre en une phrase : « Nous ne sommes pas en face d’une fabrication, comme aurait voulu le faire croire M. Montessieux, ni d’une production spontanée […] mais [d’un] gisement d’or entassé par les hommes. » Un proconsul de Juliobona — la Lillebonne antique — aurait caché dans la Butte-aux-Romains ses richesses réduites en poudre d’or. Aux grandes marées d’équinoxe, l’eau envahit le tumulus et en entraîne une part, que l’on recueille en aval. Les dates notées par le grand-père sont celles des forts coefficients.",
+        "Raoul fonde sa certitude sur la toponymie : les noms de lieux « tirent toujours leur origine d’une cause réelle et se perpétuent bien au-delà du temps où cette cause est oubliée ». C’est la méthode constante de Leblanc — et, à bien des égards, celle de l’érudition locale normande dont il est nourri.",
+        "L’alchimie n’est ici qu’un paravent : celui d’un vieillard qui préfère passer pour sorcier que révéler sa source."
+      ],
+      "oeuvres": ["barre-y-va"],
+      "reserve": "",
+      "points": [
+        {"nom": "Chapelle de Barre-y-va, Caudebec-en-Caux", "lat": 49.522, "lon": 0.713},
+        {"nom": "Lillebonne (Juliobona)", "lat": 49.520, "lon": 0.536}
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Barre-y-va",
+        "https://fr.wikipedia.org/wiki/La_Barre-y-va"
+      ]
+    },
+    {
+      "id": "fontaine-de-jouvence",
+      "titre": "La fontaine de jouvence",
+      "statut": "texte",
+      "categorie": "tresors",
+      "chapo": "Dans La Demoiselle aux yeux verts, le vieux mythe de l’eau qui rajeunit devient une station thermale gallo-romaine engloutie sous un lac d’Auvergne.",
+      "texte": [
+        "L’indice est une bouteille étiquetée « Eau de Jouvence », avec une formule chimique. Raoul de Limésy constate qu’elle « reproduit exactement, sauf une ligne, l’analyse des eaux de Royat », cherche en Auvergne et trouve le village et le lac de Juvains — « contraction évidente du mot latin Juventia, qui signifie Jouvence ». Une fois de plus, la clef est un nom de lieu.",
+        "Le dernier chapitre s’intitule « La fontaine de jouvence ». Une écluse antique, remise en état par deux vieillards, permet de vider le lac : apparaissent un forum, une Voie sacrée, des thermes, des « temples consacrés aux dieux de la Santé et de la Force », et une rotonde dédiée à la Jeunesse, d’où jaillit encore une eau tiède. Une inscription attribue la submersion au proconsul Fabius Aralla, soucieux de soustraire ses dieux aux Barbares.",
+        "L’explication du prodige est donnée au conditionnel du vieux marquis : la source contient « des principes d’énergie et de puissance qui en font vraiment une fontaine de jeunesse, principes provenant de la radioactivité stupéfiante qui en émane », mesurée en millicuries par un chiffre « tout à fait incroyable ».",
+        "Le roman paraît en feuilleton à la fin de 1926, après des séjours de Leblanc à Chamalières et à Vichy ; les stations d’Auvergne vantaient alors la radioactivité de leurs eaux. La fontaine de jouvence de la légende médiévale — celle du roman d’Alexandre, celle que peint Cranach — est ramenée à une cure thermale, luxueuse et antique.",
+        "On retrouve le schéma de la Pierre-Dieu : mythe, sanctuaire, radioactivité. Et le thème qui obsède le cycle depuis Joséphine Balsamo : ne pas vieillir."
+      ],
+      "oeuvres": ["demoiselle-aux-yeux-verts"],
+      "reserve": "Juvains, son lac et la cité engloutie sont imaginaires.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Demoiselle_aux_yeux_verts",
+        "https://fr.wikipedia.org/wiki/La_Demoiselle_aux_yeux_verts"
+      ]
+    },
+    {
+      "id": "le-nombre-sept",
+      "titre": "Le sept : cœurs, branches, abbayes",
+      "statut": "texte",
+      "categorie": "nombres",
+      "chapo": "S’il fallait désigner un nombre fétiche du cycle, ce serait le sept. Leblanc le sait, le souligne, et s’en sert comme d’un fil plutôt que comme d’un symbole.",
+      "texte": [
+        "Le sept paraît dès 1907 avec Le Sept de cœur, où une carte à jouer, percée de trous, sert de clef matérielle à une cachette dans un hôtel de Neuilly — et où le narrateur raconte comment il devint l’historiographe de Lupin. La carte est un gabarit : on la pose, on vise, on appuie. Le chiffre n’y a pas d’autre vertu que de fournir sept repères.",
+        "Il revient en force en 1924. Dans La Comtesse de Cagliostro, Raoul formule lui-même l’observation : « toute l’aventure tournait autour du nombre sept (sept abbayes, sept moines, sept branches au chandelier, sept pierres de couleur enchâssées dans sept bagues) ». C’est ce relevé qui le conduit à la Grande Ourse, « justement formée par sept étoiles principales ! Sept ! toujours le nombre sept ! »",
+        "Le sept est le nombre le plus chargé de la tradition occidentale : jours de la Création, planètes des Anciens, sceaux de l’Apocalypse, branches de la ménorah, péchés capitaux, arts libéraux. Les occultistes de la Belle Époque en font grand usage. Leblanc n’invoque aucune de ces séries. Chez lui, le sept est un indice de structure : quand tout va par sept, il faut chercher la figure à sept points.",
+        "On peut y voir une méthode de composition. Le romancier se donne une contrainte — une carte, un chandelier — et en tire son énigme, comme d’autres une rime. D’où cette impression de cohérence qui a nourri les lectures ésotériques : mais une cohérence voulue par un auteur n’est pas un message, et Leblanc met la sienne en pleine lumière, dans la bouche d’un garçon de vingt ans qui s’en amuse."
+      ],
+      "oeuvres": ["sept-de-coeur", "comtesse-de-cagliostro"],
+      "reserve": "Le mécanisme exact de la cachette du Sept de cœur est résumé à grands traits.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII",
+        "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur"
+      ]
+    },
+    {
+      "id": "souterrains-cryptes-et-initiations",
+      "titre": "Souterrains, cryptes et initiations",
+      "statut": "texte",
+      "categorie": "lieux",
+      "chapo": "On descend beaucoup chez Leblanc : sous les châteaux, sous la falaise, sous la mer. Ces parcours ont la forme d’épreuves initiatiques — sans rite ni révélation au bout.",
+      "texte": [
+        "L’inventaire est long. Le souterrain de Thibermesnil, ouvert par une formule (« La hache tournoie dans l’air qui frémit… ») ; la crypte d’Ambrumésy où l’on croit Lupin mort ; l’escalier de Fréfossé et le tunnel sous-marin de L’Aiguille creuse ; les galeries, cellules et « chambres de mort » de Sarek ; le souterrain que le roman prête à l’abbaye de Jumièges, vers le manoir d’Agnès Sorel ; la grotte noyée de Juvains.",
+        "Ces descentes suivent un même dessin : une entrée dissimulée derrière un signe (une croix sur une brique, des lettres au sol), une progression dans le noir, un péril, puis une salle où quelque chose se donne à voir. Dans l’Aiguille, Beautrelet monte d’étage en étage jusqu’à la salle du trésor. Lupin résume lui-même son passage par la crypte : il revient « du royaume des ombres ».",
+        "Le rapprochement avec les scénarios d’initiation — mort simulée, épreuve, renaissance — est légitime comme analyse littéraire : le jeune Raoul d’Andrésy « vieillit » de plusieurs années en quatre mois, Beautrelet devient homme au fil de sa quête. Le roman d’aventures a toujours eu cette structure, et les sociétés initiatiques l’ont empruntée aux mêmes sources que lui.",
+        "Mais il n’y a chez Leblanc ni loge, ni serment, ni maître, ni doctrine. Au bout du souterrain, on trouve des tableaux, des diamants, du radium — et un homme seul. La source avérée de ce goût est ailleurs : le roman gothique et le feuilleton (Dumas, Féval, Ponson du Terrail), les ruines normandes, et une tradition locale très vivace de souterrains d’abbayes, que tout village cauchois prête à son château."
+      ],
+      "oeuvres": ["aiguille-creuse", "herlock-sholmes-arrive-trop-tard", "ile-aux-trente-cercueils", "comtesse-de-cagliostro", "demoiselle-aux-yeux-verts"],
+      "reserve": "Lire ces parcours comme des « initiations » est une grille d’analyse, non une intention documentée de l’auteur.",
+      "sources": [
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse",
+        "https://fr.wikisource.org/wiki/Arsène_Lupin_gentleman-cambrioleur",
+        "Mircea Eliade, Initiation, rites, sociétés secrètes, Paris, Gallimard, 1959"
+      ]
+    },
+    {
+      "id": "masques-identites-anagrammes",
+      "titre": "Masques, identités et anagrammes",
+      "statut": "texte",
+      "categorie": "nombres",
+      "chapo": "Lupin change de nom comme de visage, et plusieurs de ses noms sont des anagrammes du sien. Jeu de lettres, non kabbale : la signature d’un homme qui se cache en se montrant.",
+      "texte": [
+        "Les anagrammes sont avérées et déclarées. Dans 813, le prince russe Paul Sernine porte un nom fait des lettres d’« Arsène Lupin » ; dans Les Dents du tigre et les romans de guerre, le grand d’Espagne don Luis Perenna fait de même, et le texte invite le lecteur à vérifier. Dans Les Milliards d’Arsène Lupin, la signature « Paule Sinner » relève du même procédé.",
+        "À ces noms chiffrés s’ajoutent les identités d’emprunt : Raoul d’Andrésy, le chef de la Sûreté Lenormand, Jim Barnett, le prince Rénine, Raoul de Limésy, Raoul d’Avenac, Horace Velmont… Le héros est tour à tour policier, noble russe, légionnaire, détective, et un jour le vieil académicien Massiban, dont il a si bien « pris sa tête » que Beautrelet s’y trompe.",
+        "Les lecteurs en quête de sens caché ont beaucoup tiré de ces jeux, y voyant la marque d’une « langue des oiseaux » chère aux hermétistes. Il faut rappeler que l’anagramme est, vers 1900, un amusement de salon et de journal, et un procédé courant du roman populaire ; le pseudonyme anagrammatique a ses lettres de noblesse, d’Alcofribas Nasier à Pauvre Lelian. Leblanc pratique le genre en feuilletoniste, pour offrir au lecteur un indice qu’il est fier de découvrir.",
+        "Le sens de ces masques est d’abord romanesque et moral. Lupin n’a pas de visage propre — le premier recueil le dit déjà incapable de se reconnaître dans une glace — et pourtant il signe tout. L’anagramme exprime exactement cela : le même, redistribué.",
+        "Qu’un commentateur de 1955 ait choisi, pour percer « la véritable identité d’Arsène Lupin », le pseudonyme anagrammatique de Valère Catogan montre que la leçon fut retenue."
+      ],
+      "oeuvres": ["huit-cent-treize", "dents-du-tigre", "triangle-d-or", "ile-aux-trente-cercueils", "milliards-arsene-lupin", "agence-barnett", "gentleman-cambrioleur"],
+      "reserve": "",
+      "sources": [
+        "https://fr.wikisource.org/wiki/813",
+        "https://fr.wikisource.org/wiki/Les_Dents_du_tigre",
+        "https://fr.wikipedia.org/wiki/Arsène_Lupin"
+      ]
+    },
+    {
+      "id": "vogue-occultiste-1890-1914",
+      "titre": "La vogue occultiste de la Belle Époque",
+      "statut": "histoire",
+      "categorie": "occultisme",
+      "chapo": "Entre 1885 et 1914, Paris est une capitale de l’occulte : ordres rosicruciens, martinisme, théosophie, spiritisme et « sciences psychiques » occupent les salons, les revues et les romans.",
+      "texte": [
+        "Le renouveau part de l’œuvre d’Éliphas Lévi (mort en 1875). En 1888, Stanislas de Guaita fonde avec Joséphin Péladan l’Ordre kabbalistique de la Rose-Croix ; Péladan s’en sépare pour créer une Rose-Croix catholique et esthétique, dont les Salons (1892-1897) exposent les peintres symbolistes. Gérard Encausse, dit Papus (1865-1916), médecin et vulgarisateur infatigable, organise l’Ordre martiniste à partir de 1891 — dont le grade supérieur porte le nom de « Supérieur Inconnu » — et dirige la revue L’Initiation.",
+        "La Société théosophique de Mme Blavatsky, fondée à New York en 1875, a ses branches parisiennes. Le spiritisme, codifié par Allan Kardec dès 1857, reste un phénomène de masse. Des savants s’y intéressent : Charles Richet, et surtout l’astronome Camille Flammarion, dont L’Inconnu et les problèmes psychiques (1900) connaît un immense succès. Huysmans a donné au satanisme son roman avec Là-bas (1891).",
+        "Cette culture imprègne la presse où écrit Leblanc. Le Gil Blas, Le Journal, Je sais tout publient mages, médiums et chroniques de l’au-delà à côté des feuilletons. Le symbolisme, auquel se rattachent sa sœur Georgette et Maeterlinck, en partage le vocabulaire.",
+        "Le roman policier naissant se définit pourtant contre elle. Chez Gaston Leroux comme chez Leblanc, l’énigme aux apparences surnaturelles reçoit une solution rationnelle : c’est la règle du genre. Leblanc emprunte donc à l’occultisme ses décors — une prophétesse, une pierre miraculeuse, un alchimiste — parce que son public les connaît, et les retourne.",
+        "Connaître ce contexte est indispensable ; il n’autorise pas à conclure qu’un auteur qui en use y adhère."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro", "ile-aux-trente-cercueils", "barre-y-va"],
+      "reserve": "",
+      "sources": [
+        "Jean-Pierre Laurant, L’Ésotérisme chrétien en France au XIXe siècle, Lausanne, L’Âge d’homme, 1992",
+        "Camille Flammarion, L’Inconnu et les problèmes psychiques, Paris, 1900",
+        "https://fr.wikipedia.org/wiki/Papus",
+        "https://fr.wikipedia.org/wiki/Stanislas_de_Guaita"
+      ]
+    },
+    {
+      "id": "leblanc-et-l-occultisme",
+      "titre": "Leblanc et l’occultisme : ce qu’on sait, ce qu’on suppose",
+      "statut": "histoire",
+      "categorie": "occultisme",
+      "chapo": "Aucun document connu ne fait de Maurice Leblanc l’adepte d’une société initiatique. Ce qu’on peut établir tient à son milieu, à ses lectures et à ses textes.",
+      "texte": [
+        "Ce qu’on sait. Maurice Leblanc naît à Rouen le 11 décembre 1864, dans une famille d’armateurs, et meurt à Perpignan le 6 novembre 1941. Il fréquente dans sa jeunesse Flaubert et Maupassant, débute par des romans psychologiques, et ne devient l’auteur de Lupin qu’en 1905, sur commande de l’éditeur Pierre Lafitte. Ses biographes le décrivent comme un libre-penseur de sensibilité radicale, anxieux, peu mondain. Jacques Derouard, qui a dépouillé correspondances et archives familiales, ne signale ni appartenance maçonnique, martiniste ou rosicrucienne, ni pratique spirite.",
+        "Ce qu’on peut raisonnablement avancer. Leblanc connaît la culture occultiste de son temps comme tout journaliste parisien. Il a lu Dumas et son Cagliostro. Sa sœur Georgette vit au cœur du symbolisme et se rapprochera, à partir de 1924, de Gurdjieff — mais c’est après les grands romans à énigmes de son frère, et rien n’indique qu’il l’ait suivie. Il possède une érudition normande réelle : toponymie, abbayes, antiquités, l’abbé Cochet.",
+        "Ce que disent les textes. Le surnaturel n’y est jamais confirmé. Prophéties, élixirs, alchimie, pierres miraculeuses reçoivent une explication naturelle, souvent accompagnée d’une raillerie. Les croyants — Vorski, Beaumagnan — sont des fanatiques ou des dupes.",
+        "Ce qu’on suppose. Depuis 1955, et surtout 1992, des auteurs soutiennent que Leblanc aurait reçu, d’un cercle ou d’un informateur, des connaissances réservées, glissées sous le feuilleton. L’hypothèse repose sur des coïncidences de noms, de lieux et de dates relevées dans l’œuvre ; elle ne produit à ce jour aucune pièce — lettre, carnet, témoignage contemporain — qui l’atteste.",
+        "L’absence de preuve n’est pas une preuve d’absence ; mais la charge de la preuve reste à qui affirme."
+      ],
+      "oeuvres": [],
+      "reserve": "Constat établi sur les biographies publiées ; une archive inédite pourrait le nuancer.",
+      "sources": [
+        "Jacques Derouard, Maurice Leblanc. Arsène Lupin malgré lui, Paris, Séguier, 1989",
+        "Jacques Derouard, Dictionnaire Arsène Lupin, Paris, Encrage, 2001",
+        "https://fr.wikipedia.org/wiki/Maurice_Leblanc"
+      ]
+    },
+    {
+      "id": "georgette-leblanc-saint-wandrille",
+      "titre": "Georgette Leblanc, Maeterlinck et Saint-Wandrille",
+      "statut": "histoire",
+      "categorie": "lieux",
+      "chapo": "L’une des sept abbayes du roman a été, de 1907 à 1914, la maison d’été de la sœur de Maurice Leblanc. C’est le lien le plus concret entre la vie de l’auteur et sa géographie sacrée.",
+      "texte": [
+        "Georgette Leblanc naît à Rouen le 8 février 1869 et meurt au Cannet le 26 octobre 1941, onze jours avant son frère. Cantatrice et comédienne, elle est pendant plus de vingt ans la compagne et l’interprète de Maurice Maeterlinck, prix Nobel de littérature en 1911. Elle a raconté cette liaison dans ses Souvenirs (1895-1918), parus en 1931.",
+        "L’abbaye de Saint-Wandrille de Fontenelle, fondation du VIIe siècle, se trouve vide après l’expulsion des bénédictins en 1901. Maeterlinck la loue à partir de 1907 ; le couple y passe la belle saison jusqu’à la guerre. Georgette y monte des spectacles restés célèbres, où le public suit les acteurs de salle en salle : Macbeth, dans la traduction de Maeterlinck, en août 1909, puis, selon ses biographes, Pelléas et Mélisande l’année suivante. Les moines ne reviendront qu’en 1931.",
+        "Maurice Leblanc connaît donc de l’intérieur un grand monastère cauchois, ses ruines gothiques, son cloître, sa vallée. Quand, en 1923, il fait longer à ses héros « les ruines de la célèbre abbaye » et range Saint-Wandrille parmi les sept, il parle d’un lieu de famille.",
+        "Après sa rupture avec Maeterlinck (1918), Georgette vit aux États-Unis puis en France avec Margaret Anderson ; elle rencontre Gurdjieff dans les années 1920 et rejoint en 1935 un groupe de ses élèves. Cette recherche spirituelle est bien attestée — pour elle.",
+        "On a parfois tiré de là que le frère tenait de la sœur des « secrets ». Les faits autorisent moins : une familiarité avec le monde symboliste et un décor. C’est déjà une source, et elle est vérifiable."
+      ],
+      "oeuvres": ["comtesse-de-cagliostro"],
+      "reserve": "La représentation de Pelléas et Mélisande à Saint-Wandrille en 1910 est donnée d’après les biographies ; nous n’en avons pas vérifié la date sur une source d’époque.",
+      "points": [
+        {"nom": "Abbaye de Saint-Wandrille de Fontenelle", "lat": 49.529, "lon": 0.766}
+      ],
+      "sources": [
+        "Georgette Leblanc, Souvenirs (1895-1918), Paris, Grasset, 1931",
+        "https://fr.wikipedia.org/wiki/Georgette_Leblanc",
+        "https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Wandrille_de_Fontenelle"
+      ]
+    },
+    {
+      "id": "rouen-etretat-et-le-clos-lupin",
+      "titre": "Rouen, Étretat et le Clos Lupin",
+      "statut": "histoire",
+      "categorie": "lieux",
+      "chapo": "La géographie des énigmes est celle d’une vie : une enfance rouennaise, des étés sur la côte, une maison à Étretat que l’écrivain place sous le nom de son héros.",
+      "texte": [
+        "Leblanc grandit à Rouen, fait ses études au lycée Corneille, passe des vacances à Jumièges et dans le pays de Caux. Les lieux de ses romans normands sont des lieux parcourus : la vallée de la Seine et ses abbayes, Tancarville, Lillebonne, le plateau entre Fécamp et Le Havre. Une bonne part de sa précision topographique vient de là, et non de plans secrets.",
+        "Il séjourne à Étretat dès avant 1900. Pendant la guerre, il s’installe dans une villa à pans de bois de style anglo-normand, alors appelée Le Sphinx ; il l’occupe à partir de 1915, l’achète en 1918 et la rebaptise Clos Lupin. Il y écrit, selon la notice de la maison, dix-neuf romans et trente-neuf nouvelles — dont L’Île aux trente cercueils et La Comtesse de Cagliostro. L’Aiguille creuse, elle, date de 1908-1909 : elle précède l’installation et procède des séjours d’été.",
+        "Leblanc quitte Étretat en 1940 pour Perpignan, où il meurt l’année suivante. Rachetée par sa petite-fille Florence Boespflug-Leblanc, la maison ouvre au public en 1999 ; elle porte le label « Maison des Illustres ».",
+        "Le nom d’origine, Le Sphinx, a fait rêver les amateurs de signes. Il est courant pour une villa balnéaire de la Belle Époque et ne dit rien des convictions de son acquéreur, qui s’est empressé d’en changer.",
+        "De 1929 à 1959, Étretat a pour maire le magistrat Raymond Lindon, voisin et lecteur de Leblanc : c’est lui qui, sous le nom de Valère Catogan, ouvrira en 1955 la série des lectures « secrètes » du cycle."
+      ],
+      "oeuvres": ["aiguille-creuse", "comtesse-de-cagliostro", "ile-aux-trente-cercueils"],
+      "reserve": "Les sources divergent légèrement sur les modalités de l’installation au Sphinx (location dès 1915, achat en 1918 ou 1919).",
+      "points": [
+        {"nom": "Le Clos Lupin, Étretat", "lat": 49.7062, "lon": 0.2085},
+        {"nom": "Rouen", "lat": 49.44, "lon": 1.10}
+      ],
+      "sources": [
+        "https://fr.wikipedia.org/wiki/Maurice_Leblanc",
+        "https://fr.wikipedia.org/wiki/Le_Clos_Arsène_Lupin,_Maison_Maurice_Leblanc",
+        "Jacques Derouard, Maurice Leblanc. Arsène Lupin malgré lui, Paris, Séguier, 1989"
+      ]
+    },
+    {
+      "id": "catogan-secret-des-rois-de-france",
+      "titre": "Valère Catogan, « Le Secret des rois de France » (1955)",
+      "statut": "lecture",
+      "categorie": "lectures",
+      "chapo": "Première lecture « à clef » du cycle : un mince volume des Éditions de Minuit affirme que Lupin a existé et que le secret de l’Aiguille est véridique. Son auteur est le maire d’Étretat.",
+      "texte": [
+        "Le Secret des rois de France ou la véritable identité d’Arsène Lupin paraît en 1955 aux Éditions de Minuit, sous la signature de Valère Catogan — anagramme d’« avocat général ». Derrière elle, Raymond Lindon (1901-1992), haut magistrat, futur premier avocat général à la Cour de cassation, maire d’Étretat de 1929 à 1959 et père de Jérôme Lindon, directeur de la maison d’édition. Le texte a été réédité en 1986 à La Manufacture.",
+        "L’ouvrage, très bref, se présente comme une enquête à la première personne. Le narrateur rencontre un témoin, un baron qui se dit demi-frère de Lupin et condisciple de Leblanc au lycée Corneille de Rouen : Leblanc « n’avait fait que raconter » ; Lupin avait agi. Catogan confronte le roman au terrain — la falaise, un escalier intérieur, des galeries — et en conclut que L’Aiguille creuse dit vrai sur l’essentiel : Étretat aurait abrité un secret dynastique, et le cambrioleur serait l’héritier légitime d’une lignée royale. Un extrait d’état civil est produit à l’appui.",
+        "Ce qui fonde la thèse : une connaissance incontestable des lieux, et la précision topographique, réelle, du roman. Ce qui ne la fonde pas : les témoins et les pièces, invérifiables ou fabriqués ; l’Aiguille, qui n’est pas creuse.",
+        "Le statut du livre est celui d’un jeu lettré. L’anagramme, l’éditeur, la qualité de l’auteur le signalent comme un essai-pastiche, dans la tradition holmésienne qui feint de tenir le héros pour réel. Lindon écrit en connaisseur amusé, non en occultiste.",
+        "Sa postérité a été plus sérieuse que lui. En accréditant, même pour rire, l’idée que Leblanc « savait », Catogan a fourni leur point de départ aux lectures suivantes."
+      ],
+      "oeuvres": ["aiguille-creuse"],
+      "reserve": "Nous n’avons pas consulté le texte intégral ; le résumé de la thèse repose sur des notices et des comptes rendus, et l’intention de pastiche, très probable, n’est pas déclarée dans le livre.",
+      "sources": [
+        "Valère Catogan, Le Secret des rois de France ou la véritable identité d’Arsène Lupin, Paris, Éditions de Minuit, 1955 ; rééd. Lyon, La Manufacture, 1986",
+        "https://fr.wikipedia.org/wiki/Raymond_Lindon",
+        "https://www.audetourdunlivre.com/2017/06/le-secret-des-rois-de-france-de-valere-catogan.html"
+      ]
+    },
+    {
+      "id": "ferte-superieur-inconnu",
+      "titre": "Patrick Ferté, « Arsène Lupin, supérieur inconnu » (1992)",
+      "statut": "lecture",
+      "categorie": "lectures",
+      "chapo": "La lecture ésotérique la plus ambitieuse du cycle : Leblanc aurait codé dans ses feuilletons un savoir tenu de sociétés secrètes, en rapport avec Rennes-le-Château et Gisors.",
+      "texte": [
+        "Arsène Lupin, supérieur inconnu. La clé de l’œuvre codée de Maurice Leblanc paraît en 1992 chez Guy Trédaniel (plusieurs rééditions). L’auteur, Patrick Ferté, est un historien universitaire toulousain, spécialiste d’un tout autre domaine. Le titre emprunte au martinisme le nom de son grade le plus élevé. Un second volume, La Symphonie des coïncidences, a paru depuis ; l’auteur dit l’ensemble conçu dès l’origine.",
+        "La thèse : les romans de Leblanc seraient à lire « au second degré ». Sous l’intrigue courrait un réseau d’allusions — noms propres, dates, toponymes, anagrammes, figures comme le triangle cauchois ou la Grande Ourse — renvoyant à la « France hermétique » et à un dépôt dont Leblanc aurait eu connaissance. La superposition avec les affaires de Rennes-le-Château et de Gisors en donnerait la clef.",
+        "Le pivot factuel est une coïncidence réelle. Mgr Billard, évêque de Carcassonne de 1881 à 1901 et supérieur de l’abbé Saunière, était cauchois, né à Saint-Valery-en-Caux en 1829, ancien du clergé de Rouen ; il portait parmi ses prénoms celui d’Arsène. Ferté en fait le lien entre la Normandie de Leblanc et le Razès.",
+        "Ce qui fonde la lecture : une connaissance minutieuse des textes, et l’existence indéniable, chez Leblanc, de jeux de mots et de constructions concertées. Ce qui lui manque : une preuve externe. La méthode procède par accumulation de rapprochements, sans critère qui permette d’écarter une coïncidence ; or un corpus de vingt volumes, confronté à des dossiers aussi touffus, en fournit nécessairement beaucoup.",
+        "L’accueil a été tranché : enthousiasme dans les milieux de l’ésotérisme et des chercheurs de Rennes, scepticisme ou silence chez les spécialistes de Leblanc. Le livre demeure la référence obligée de ce courant."
+      ],
+      "oeuvres": ["aiguille-creuse", "comtesse-de-cagliostro", "huit-cent-treize", "ile-aux-trente-cercueils", "triangle-d-or"],
+      "reserve": "Thèse exposée d’après la présentation de l’éditeur, des comptes rendus et les propos de l’auteur ; le détail de l’argumentation, très long, n’est pas résumé ici.",
+      "sources": [
+        "Patrick Ferté, Arsène Lupin, supérieur inconnu. La clé de l’œuvre codée de Maurice Leblanc, Paris, Guy Trédaniel, 1992",
+        "https://www.editions-tredaniel.com/arsene-lupin-superieur-inconnu-p-9403.html",
+        "https://www.oeildusphinx.com/patferte.html",
+        "https://www.babelio.com/livres/Ferte-Arsene-Lupin-Superieur-Inconnu--Arcanes-filigrane/210266"
+      ]
+    },
+    {
+      "id": "gisors-rennes-le-chateau-templiers",
+      "titre": "Gisors, Rennes-le-Château, les Templiers : les rapprochements tardifs",
+      "statut": "lecture",
+      "categorie": "lectures",
+      "chapo": "Trésor royal, document chiffré, reine, prêtres et souterrains : les ressemblances entre les romans de Leblanc et les grandes « affaires » de l’après-guerre sont frappantes. Leur chronologie l’est aussi.",
+      "texte": [
+        "Les dossiers d’abord. À Gisors, le gardien Roger Lhomoy affirme en 1946 avoir vu sous le donjon une chapelle remplie de coffres ; Gérard de Sède en fait le trésor du Temple dans Les Templiers sont parmi nous (1962). À Rennes-le-Château, l’aisance de l’abbé Bérenger Saunière, curé de 1885 à 1917, est portée à la connaissance du public par la presse régionale en 1956, puis par L’Or de Rennes du même Gérard de Sède (1967), nourri des documents de Pierre Plantard. Parchemins codés, lignée royale occultée, géométrie du paysage : tout l’appareil se met en place entre 1956 et 1982.",
+        "Les rapprochements ensuite. On a relevé que L’Aiguille creuse offrait, dès 1909, un trésor des rois de France, un cryptogramme passé par Marie-Antoinette et un secret dynastique ; que La Comtesse de Cagliostro montrait un trésor d’Église, une formule latine en acrostiche et une Société de Jésus aux aguets ; que Gisors borde la Normandie de Lupin. Ferté et, après lui, de nombreux auteurs et sites consacrés à Rennes en concluent que Leblanc connaissait le fond de ces affaires.",
+        "L’objection chronologique est simple. Leblanc écrit avant que ces dossiers existent publiquement. Deux explications s’offrent : ou bien il détenait par voie privée une information dont aucune trace ne subsiste ; ou bien les inventeurs des affaires de l’après-guerre, grands lecteurs, ont puisé au répertoire du roman populaire — Leblanc compris. La seconde est la plus économique, et l’on sait aujourd’hui que les parchemins de Rennes ont été fabriqués dans les années 1960.",
+        "Quant aux Templiers, ils sont absents du cycle. Leblanc met en scène des bénédictins, des jésuites, des druides, des fermiers généraux. Le trésor du Temple est un apport des lecteurs."
+      ],
+      "oeuvres": ["aiguille-creuse", "comtesse-de-cagliostro"],
+      "reserve": "Qu’une influence aille du roman vers les « affaires » est une hypothèse plausible, non un fait établi pour chaque motif.",
+      "points": [
+        {"nom": "Gisors", "lat": 49.28, "lon": 1.78},
+        {"nom": "Rennes-le-Château", "lat": 42.928, "lon": 2.263},
+        {"nom": "Saint-Valery-en-Caux (naissance de Mgr Billard)", "lat": 49.867, "lon": 0.71}
+      ],
+      "sources": [
+        "Gérard de Sède, Les Templiers sont parmi nous, Paris, Julliard, 1962",
+        "Gérard de Sède, L’Or de Rennes, Paris, Julliard, 1967",
+        "https://portail-rennes-le-chateau.com/arsene-lupin-leblanc-du-superieur-inconnu-aux-coincidences/",
+        "https://fr.wikipedia.org/wiki/Rennes-le-Château"
+      ]
+    },
+    {
+      "id": "alignements-du-pays-de-caux",
+      "titre": "Triangle d’or cauchois, alignements et géométries prêtées au pays de Caux",
+      "statut": "lecture",
+      "categorie": "geometrie",
+      "chapo": "À partir des deux figures du texte — le triangle des villes et l’Ourse des abbayes —, des lecteurs ont tracé sur la Normandie bien d’autres lignes. Elles appartiennent à l’histoire de la réception, non à l’œuvre.",
+      "texte": [
+        "Le mécanisme est toujours le même. On part d’une donnée de Leblanc, exacte, puis on la prolonge. Le « triangle cauchois » devient un « triangle d’or » — par contamination avec le titre de 1917, qui n’a rien de normand — et on lui cherche des propriétés : un centre, des bissectrices, des sommets secondaires. La Grande Ourse des abbayes appelle l’étoile Polaire, qu’on va placer sur tel sanctuaire. Des droites tirées d’Étretat vers Rouen, Gisors ou plus loin sont dites passer par des lieux « significatifs ».",
+        "Ces constructions apparaissent dans le sillage du livre de Ferté (1992) et se multiplient avec l’internet, dans des ouvrages et des sites consacrés à Rennes-le-Château, à la « géographie sacrée » ou au tourisme lupinien. Elles sont le fait d’amateurs souvent très informés sur le terrain.",
+        "Ce qu’elles ont pour elles : le pays de Caux est réellement dense en abbayes, en mottes, en chapelles ; et Leblanc a réellement donné l’exemple, avec deux figures et un « Qui sait… ». Ce qui leur manque : un critère. Dans une région qui compte des centaines de clochers, toute droite en rencontre plusieurs. Aucun de ces tracés n’annonce la précision qu’il s’accorde, ni le nombre de points qu’il a écartés ; aucun ne s’appuie sur un passage où Leblanc mesurerait un angle ou une distance entre deux villes.",
+        "Il faut enfin rappeler ce que le texte fait de ses propres figures. Le triangle sert à borner une enquête ; l’Ourse, à situer une borne ; et le triangle d’or, dit don Luis, « induisait en erreur en évoquant quelque chose de mystérieux ».",
+        "On peut prendre plaisir à ces cartes, comme à une suite apocryphe. Elles documentent la puissance d’un imaginaire : celui d’un romancier capable de faire regarder autrement un paysage."
+      ],
+      "oeuvres": ["aiguille-creuse", "comtesse-de-cagliostro", "triangle-d-or"],
+      "reserve": "Ces lectures circulent surtout dans des publications non académiques et en ligne, sous des formes variables ; on en décrit ici le procédé général plutôt qu’une version particulière.",
+      "sources": [
+        "Patrick Ferté, Arsène Lupin, supérieur inconnu, Paris, Guy Trédaniel, 1992",
+        "https://fr.wikisource.org/wiki/L’Aiguille_creuse/VIII",
+        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII",
+        "https://fr.wikisource.org/wiki/Le_Triangle_d’or"
+      ]
+    }
+  ]
+}

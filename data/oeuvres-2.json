@@ -1,0 +1,780 @@
+[
+  {
+    "id": "eclat-d-obus",
+    "titre": "L’Éclat d’obus",
+    "annee": 1916,
+    "prepublication": "Le Journal, 21 septembre – 7 novembre 1915",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 30,
+    "epoque": "30 juillet 1914 – janvier 1915 (le crime initial remonte à septembre 1898)",
+    "accroche": "Le soir de ses noces, à la veille de la guerre, un jeune marié reconnaît dans un portrait de famille la femme qui a tué son père.",
+    "resume": [
+      "Septembre 1898 : en promenade près de la frontière lorraine, le jeune Paul Delroze et son père voient sortir d’une chapelle perdue dans les bois l’empereur d’Allemagne en personne. Dix minutes plus tard, une femme les aborde et frappe : le père tombe, l’enfant, blessé, survit. Seize ans après, le jeudi 30 juillet 1914, Paul épouse Élisabeth d’Andeville et l’emmène au château d’Ornequin, au-dessus de la petite place forte de Corvigny. Dans le boudoir fermé depuis la mort de la comtesse Hermine d’Andeville, il découvre un portrait : c’est le visage de la meurtrière. Persuadé que sa femme est la fille de celle qui a tué son père, il la quitte le soir même ; l’ordre de mobilisation fait le reste.",
+      "Élisabeth, restée par fierté à Ornequin, y est surprise par l’invasion. Quand Paul, qui gagne ses galons au feu, reprend le château avec son beau-frère Bernard d’Andeville, il ne trouve qu’une chaîne scellée au mur, des traces de balles et un éclat d’obus qui retient dans le plâtre une mèche de cheveux : tout indique qu’Élisabeth a été fusillée. Son journal intime raconte pourtant autre chose — les assiduités du prince Conrad, fils du Kaiser, des bruits souterrains près de la terrasse, l’ombre d’une femme qui commande aux Allemands. De la Lorraine à l’Yser, Paul retrouve le même adversaire insaisissable, le major Hermann, chef de l’espionnage ennemi, et la même marque : H. E. R. M.",
+      "C’est ici que se glisse, dans l’édition remaniée de 1923, l’unique apparition d’Arsène Lupin. À l’ambulance où Paul sommeille, fiévreux, un médecin-major inconnu fouille sa valise, lit le journal d’Élisabeth et lui souffle la clef : une communication secrète relie les deux côtés de la frontière et débouche à l’endroit d’où l’on pouvait tirer sur Corvigny. Puis il se nomme et disparaît. Le feuilleton de 1915 et le volume de 1916 ignoraient cette scène : Lupin n’y figurait pas du tout.",
+      "Paul trouve en effet, sous la terrasse d’Ornequin, le tunnel percé depuis Ebrecourt, que l’Allemagne préparait depuis 1894. Le 10 janvier 1915, il le suit jusqu’à la villa du prince Conrad, surprend l’ordre d’empoisonner Élisabeth, voit mourir l’espion Karl, enlève le prince et l’expédie en France par le souterrain. Maître d’un tel otage, il dicte ses conditions au Kaiser, qui doit lui rendre sa femme. Reste la meurtrière. Démasquée devant des officiers français, elle n’est ni la mère d’Élisabeth ni un homme : le major Hermann et la fausse comtesse ne font qu’un, Hermine de Hohenzollern, dévouée corps et âme à l’empereur, qui avait usurpé à Ornequin l’identité de la vraie comtesse d’Andeville, morte dans le Midi, et glissé son propre portrait dans le cadre de la défunte. Après un attentat manqué contre le général en chef, elle est exécutée à Soissons. Rien ne sépare plus Paul d’Élisabeth."
+    ],
+    "personnages": [
+      "Paul Delroze — officier français, fils d’un homme assassiné sous ses yeux",
+      "Élisabeth d’Andeville — sa jeune épouse, prisonnière des Allemands",
+      "Bernard d’Andeville — frère d’Élisabeth et compagnon d’armes de Paul",
+      "Hermine de Hohenzollern, alias le major Hermann — espionne du Kaiser, fausse comtesse d’Andeville",
+      "Le prince Conrad — fils de l’empereur, geôlier d’Élisabeth",
+      "Guillaume II — l’empereur d’Allemagne",
+      "Karl — espion allemand, qui se fait passer pour le Belge Laschen",
+      "Jérôme et Rosalie — gardes d’Ornequin achetés par l’ennemi",
+      "Arsène Lupin — médecin-major de passage (édition de 1923 seulement)"
+    ],
+    "lieux": [
+      "Château d’Ornequin (Lorraine)",
+      "Corvigny, place forte lorraine",
+      "Ebrecourt, côté allemand de la frontière",
+      "L’Yser (la maison du passeur)",
+      "Château de Hildensheim",
+      "Soissons"
+    ],
+    "identites": [
+      "un médecin-major anonyme"
+    ],
+    "themes": [
+      "guerre de 1914",
+      "espionnage",
+      "souterrain",
+      "usurpation d’identité",
+      "vengeance filiale"
+    ],
+    "enigme": "Un portrait désigne une morte comme meurtrière : la solution tient à une substitution (Hermine de Hohenzollern a pris le nom, l’allure et jusqu’au cadre du portrait de la comtesse Hermine d’Andeville) et à un tunnel percé d’Ebrecourt à Corvigny sous le château d’Ornequin, d’où l’artillerie allemande pouvait frapper la place. L’éclat d’obus du titre, fiché dans le plâtre avec des cheveux d’Élisabeth, n’est que le décor d’une fausse exécution.",
+    "citation": {
+      "texte": "Mais après tout, pourquoi ne pas vous dire mon vrai nom ? Il vous renseignera davantage : Arsène Lupin.",
+      "source": "Deuxième partie, chapitre III, « Un chef-d’œuvre de la kultur » (édition de 1923)"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/L'Éclat_d'obus",
+      "https://fr.wikisource.org/wiki/L’Éclat_d’obus/1923",
+      "https://fr.wikisource.org/wiki/L’Éclat_d’obus/1923/II/3",
+      "https://fr.wikisource.org/wiki/L’Éclat_d’obus/1923/II/9"
+    ]
+  },
+  {
+    "id": "triangle-d-or",
+    "titre": "Le Triangle d’or",
+    "annee": 1918,
+    "prepublication": "Le Journal, 20 mai – 26 juillet 1917",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 31,
+    "epoque": "avril 1915",
+    "accroche": "Un capitaine mutilé, une infirmière au passé scellé, une pluie d’étincelles sur Passy — et trois cents millions d’or qui s’évaporent en pleine guerre.",
+    "resume": [
+      "Paris, avril 1915. Le capitaine Patrice Belval, amputé d’une jambe, déjoue avec ses camarades mutilés l’enlèvement de l’infirmière qui l’a soigné à l’ambulance des Champs-Élysées, « maman Coralie ». Il l’aime ; elle se dérobe. La nuit même, intrigué par une étrange pluie d’étincelles, Patrice se glisse avec le Sénégalais Ya-Bon, son ordonnance, dans un hôtel de la rue Raynouard et assiste à une scène de torture : cinq hommes, dont le colonel Fakhi et Bournef, brûlent les pieds du banquier Essarès bey pour lui arracher le secret d’un trésor. Essarès abat Fakhi et achète les autres. Il est le mari de Coralie.",
+      "Le lendemain, à sept heures dix-neuf, une voix inconnue téléphone à Patrice, parle d’une clef, d’un médaillon d’améthyste, puis s’étrangle dans un cri. À midi vingt-trois, on découvre Essarès mort, le visage écrasé, serrant un médaillon et un papier où se lisent deux mots : « Triangle d’or ». L’ancien juge Desmalions révèle l’enjeu : Essarès drainait l’or français vers l’Orient pour le compte de l’ennemi, et le dernier chargement — dix-huit cents sacs, trois cents millions — n’a pas quitté Passy. Cependant Patrice et Coralie se découvrent liés par le passé : le père de l’un et la mère de l’autre, qui portaient leurs prénoms, sont morts ensemble le 14 avril 1895. Le vieux secrétaire d’Essarès, Siméon Diodokis, semblait veiller sur eux depuis toujours ; brusquement, il les enferme dans le pavillon du jardin voisin pour les asphyxier au gaz, comme on fit jadis de leurs parents.",
+      "Patrice réclamait par boutade un génie, un demi-dieu ; Ya-Bon, pour toute réponse, avait tracé à la craie sur un mur : « Arsène Lupin ». Un inconnu arrache les deux jeunes gens à la mort : don Luis Perenna — Lupin, que l’on croyait disparu. Il s’intéresse à la péniche la Belle-Hélène, que la pluie d’étincelles appelait à quai, et traque Siméon à travers Paris sans pouvoir sauver le fidèle Ya-Bon. Acculé dans la clinique du docteur Géradec, où il préparait sa fuite, le vieillard se tue.",
+      "Alors Lupin fait la lumière. Dans la nuit du 3 au 4 avril, c’est Essarès qui a tué Siméon — en réalité Armand Belval, le père de Patrice, rescapé du crime de 1895 et entré sous un faux nom chez son bourreau pour protéger les deux enfants et préparer sa vengeance. Essarès a défiguré le cadavre, l’a vêtu de ses propres habits, puis s’est rasé et a pris la perruque, les lunettes et le cache-nez du secrétaire. Quant à l’or, il dort sous les yeux de tous, quai de Passy, au chantier Berthou : les sacs, empilés en pyramide triangulaire, sont simplement recouverts d’un tas de sable. Lupin remet les trois cents millions à l’ancien président du Conseil Valenglay, à condition qu’ils soient prêtés à la dernière grande puissance neutre, sur le point de rejoindre les Alliés. Puis il s’efface, laissant Patrice et Coralie à leur bonheur."
+    ],
+    "personnages": [
+      "Patrice Belval — capitaine, mutilé de guerre",
+      "Coralie Essarès, dite maman Coralie — infirmière, épouse malheureuse du banquier",
+      "Ya-Bon — Sénégalais, mutilé lui aussi, ordonnance dévouée de Patrice",
+      "Essarès bey — directeur de la Banque Franco-Orientale, trafiquant d’or et assassin",
+      "Siméon Diodokis — vieux secrétaire d’Essarès, en réalité Armand Belval",
+      "Le colonel Fakhi, Bournef et leurs complices — associés trahis d’Essarès",
+      "M. Desmalions — ancien juge d’instruction chargé de l’affaire",
+      "Valenglay — ancien président du Conseil",
+      "Le docteur Géradec — directeur d’une clinique, « spécialiste de faux passeports »",
+      "Don Luis Perenna — Arsène Lupin"
+    ],
+    "lieux": [
+      "Paris, ambulance des Champs-Élysées",
+      "Hôtel Essarès, rue Raynouard (Passy)",
+      "Le pavillon et le jardin voisins",
+      "Quai de Passy, chantier Berthou",
+      "La péniche la Belle-Hélène",
+      "Clinique du docteur Géradec, boulevard de Montmorency"
+    ],
+    "identites": [
+      "don Luis Perenna"
+    ],
+    "themes": [
+      "or de guerre",
+      "cachette en évidence",
+      "usurpation d’identité",
+      "vengeance",
+      "amour prédestiné",
+      "patriotisme"
+    ],
+    "enigme": "« Triangle d’or » ne désigne pas un objet mais une forme : dix-huit cents sacs de cinquante kilos d’or monnayé (155 000 francs chacun, trois cents millions en tout), empilés en pyramide triangulaire d’environ trois mètres de côté et cachés sous un tas de sable, en plein quai de Passy. Second ressort : le mort n’est pas celui qu’on croit, Essarès bey ayant pris l’apparence de son secrétaire après l’avoir tué et défiguré.",
+    "citation": {
+      "texte": "Il n’y a pas de cachette au monde qui vaille l’intérieur d’un tas de sable exposé dans un endroit public.",
+      "source": "Deuxième partie, chapitre IX, « Que la lumière soit ! »"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Le_Triangle_d'or",
+      "https://fr.wikisource.org/wiki/Le_Triangle_d’or",
+      "https://fr.wikisource.org/wiki/Le_Triangle_d’or/II/9"
+    ]
+  },
+  {
+    "id": "ile-aux-trente-cercueils",
+    "titre": "L’Île aux trente cercueils",
+    "annee": 1919,
+    "prepublication": "Le Journal, 6 juin – 3 août 1919",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 32,
+    "epoque": "mai-juin 1917 (prologue en 1902)",
+    "accroche": "Sur la porte d’une cabane bretonne, une femme découvre sa signature de jeune fille — et, à l’intérieur, le dessin de son propre supplice.",
+    "resume": [
+      "En juin 1902, Véronique d’Hergemont est enlevée, puis épousée, par le comte Alexis Vorski, aventurier qui se dit de sang royal. Pour se venger, son père, Antoine d’Hergemont, lui prend son enfant et disparaît avec lui dans un naufrage. Quatorze ans plus tard, en mai 1917, Véronique, devenue modiste à Besançon et qui croit Vorski mort, est conduite par une agence de renseignements jusqu’au Faouët, en Bretagne. Sur une cabane abandonnée sont tracées ses initiales, V. d’H. ; dedans gît le cadavre d’un vieillard, bientôt escamoté, et un dessin montre quatre femmes en croix, dont l’une a son visage. De flèche en flèche, la piste la mène à Beg-Meil, où la Bretonne Honorine lui apprend l’incroyable : son père et son fils François vivent, cachés depuis des années à Sarek, l’« île aux trente cercueils », ainsi nommée pour ses trente écueils.",
+      "Elles n’y abordent que pour assister au massacre. Sous les yeux de Véronique, un enfant qu’elle prend pour François abat M. d’Hergemont ; Honorine, folle d’horreur, se jette de la falaise ; les habitants qui fuient en barque sont coulés et achevés. Une prédiction hante l’île : en « l’an quatorze et trois », trente victimes pour les trente cercueils, quatre femmes crucifiées, puis la découverte de la Pierre-Dieu « qui donne vie ou mort ». Les trois sœurs Archignat, percées de flèches, sont mises en croix sur des chênes. Seule au Prieuré avec le chien Tout-Va-Bien, Véronique trouve les souterrains des Landes-Noires, y délivre le précepteur Stéphane Maroux, retrouve le vrai François — et tombe aux mains du maître du jeu : Vorski, bien vivant, flanqué de sa première épouse Elfride, de leur fils Raynold et de deux évadés, Otto et Conrad. Fils d’une devineresse de Bohême et de Louis II de Bavière, il se croit l’élu que désigne la prophétie. Il fait se battre, masqués, les deux demi-frères devant leur mère — c’est Raynold qui succombe —, puis traîne Véronique vers l’arbre marqué V. d’H.",
+      "Mais la crucifiée de cette nuit de juin n’est pas Véronique. Un vieux Druide en tunique blanche, surgi près du Dolmen-aux-Fées dans un fracas de dynamite, mystifie Vorski jusqu’au fond des cryptes : c’est don Luis Perenna — Arsène Lupin —, arrivé la veille à bord de son sous-marin, le Bouchon-de-Cristal, avec le capitaine Patrice Belval et ses Marocains. Il a recueilli Stéphane, jeté à la mer, acheté Otto, et substitué à Véronique Elfride, que Vorski a suppliciée sans la reconnaître. Devant le monstre lié à son tour au chêne, il raconte l’histoire de la Pierre-Dieu : dalle funéraire des rois de Bohême, apportée par une tribu celte, adorée des druides, puis enfouie par l’Église — un bloc de granit chargé de radium, dont les brûlures et les guérisons ont nourri des siècles de légendes. Vorski est abandonné sur son arbre, à la merci d’Otto. Véronique, François et Stéphane se reposent près d’Arcachon ; Lupin emporte la pierre, qu’il promet de rendre un jour à la science française."
+    ],
+    "personnages": [
+      "Véronique d’Hergemont — héroïne du roman, épouse en fuite de Vorski",
+      "François — son fils, qu’elle croyait noyé",
+      "Antoine d’Hergemont — son père, spécialiste des mégalithes, réfugié à Sarek",
+      "Alexis Vorski — aventurier fou, fils supposé de Louis II de Bavière",
+      "Elfride — première épouse et complice de Vorski",
+      "Raynold — fils de Vorski et d’Elfride, double mauvais de François",
+      "Stéphane Maroux — précepteur de François",
+      "Honorine — Bretonne dévouée aux d’Hergemont",
+      "Maguennoc — vieux serviteur un peu sorcier, premier mort de la série",
+      "Les sœurs Archignat — trois des « femmes en croix »",
+      "Otto et Conrad — complices de Vorski",
+      "Tout-Va-Bien — le chien de François",
+      "Patrice Belval — le capitaine du « Triangle d’or »",
+      "Don Luis Perenna — Arsène Lupin, alias le vieux Druide"
+    ],
+    "lieux": [
+      "Le Faouët (Bretagne)",
+      "Beg-Meil",
+      "Île de Sarek : le Prieuré, les Landes-Noires, le Dolmen-aux-Fées, le Calvaire-Fleuri",
+      "Les Moulleaux, près d’Arcachon"
+    ],
+    "identites": [
+      "don Luis Perenna",
+      "le vieux Druide"
+    ],
+    "themes": [
+      "prophétie",
+      "druidisme",
+      "dolmens",
+      "souterrain",
+      "radium",
+      "folie criminelle"
+    ],
+    "enigme": "La prophétie en quinze vers du frère Thomas, bénédictin du XVe siècle (« Dans l’île Sark, en l’an quatorze et trois, / Il y aura naufrages, deuils et crimes, / Flèches, poison, gémissements, effrois, / Chambres de mort, quatre femmes en croix, / Pour les trente cercueils trente victimes. / Devant sa mère, Abel tuera Caïn… La Pierre-Dieu qui donne vie ou mort »), gravée en partie sur le Dolmen-aux-Fées, n’est qu’une suite de bouts-rimés ; un fou, Vorski, entreprend de l’accomplir à la lettre en juin 1917. La Pierre-Dieu elle-même, ensevelie à l’emplacement du Calvaire-Fleuri, est la dalle funéraire des rois de Bohême, bloc de granit venu de la région de Joachimsthal et riche en radium — d’où son pouvoir de brûler ou de guérir.",
+    "citation": {
+      "texte": "La science ne tue pas les miracles, elle les purifie et les ennoblit.",
+      "source": "Chapitre XVIII, « La Pierre-Dieu »"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/L'Île_aux_trente_cercueils",
+      "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils",
+      "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils/Prologue",
+      "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils/16",
+      "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils/17",
+      "https://fr.wikisource.org/wiki/L’Île_aux_trente_cercueils/18"
+    ]
+  },
+  {
+    "id": "retour-arsene-lupin",
+    "titre": "Le Retour d’Arsène Lupin",
+    "annee": 1920,
+    "prepublication": "Je sais tout, nos 177 et 178, 15 septembre et 15 octobre 1920",
+    "genre": "theatre",
+    "recueil": null,
+    "ordre": 33,
+    "epoque": "un lundi 1er mars, à Paris, peu avant les événements de la pièce « Arsène Lupin » (1908)",
+    "accroche": "Un déjeuner d’amis, cinq journaux qui publient la même lettre signée Lupin, et un invité trop exact au rendez-vous.",
+    "resume": [
+      "Comédie en un acte écrite avec Francis de Croisset, « Le Retour d’Arsène Lupin » devait ouvrir la pièce « Arsène Lupin » de 1908. Parce qu’il dévoilait d’emblée le héros, l’acte fut sacrifié avant la création ; il ne parut qu’en 1920, dans la revue « Je sais tout », sans avoir jamais été représenté.",
+      "Le rideau se lève sur le fumoir de Georges Chandon-Géraud, jeune diplomate rentré des Indes et fiancé à Germaine d’Avremesnil, fille d’ambassadeur. On lui a volé une bague ; il a prévenu l’inspecteur Guerchard. Ses invités arrivent l’un après l’autre — le mondain Brizailles, le romancier Grécourt, auteur d’un livre sur le vol, l’aéronaute Faloise, l’escrimeur Bergès —, chacun brandissant un journal différent : tous publient la même lettre d’Arsène Lupin, qui annonce qu’il s’emparera, le 14 mars à minuit, du diadème d’émeraudes offert par un rajah au président de la République et rapporté de Bombay par le comte d’Avremesnil. Lupin existe-t-il seulement ? On en dispute ; on évoque un certain d’Arbelles, disparu jadis, sosie du comte d’Andrésy… lequel est justement attendu. Dans un temple de l’Inde, il a sauvé Georges et sa fiancée d’un simple geste, et promis de venir déjeuner le 1er mars, à une heure un quart.",
+      "À l’heure dite, d’Andrésy paraît, reconnaît chacun, charme tout le monde et retrouve la bague en cinq minutes, cachée dans le gros anneau de cuivre du valet Albert — qui, congédié, lui glisse un respectueux « patron ». Pendant le déjeuner, Germaine et sa gouvernante Sonia Kritchnoff, si adroite de ses mains, visitent le fumoir en cachette. Au café, une perle achetée par Georges a disparu de son coffret. Pour épargner ses amis, Georges feint de la retrouver dans sa doublure ; d’Andrésy n’est pas dupe et, d’un coup d’œil — poussière dérangée, parfum, plume de boa, empreinte sur un coussin —, reconstitue la visite des deux femmes. Le soupçon rôde, et Georges finit par le tourner contre son sauveur : « Vous seriez Arsène Lupin ? — Oui. » Bouleversé, il lui tend la main quand même. D’Andrésy éclate de rire, jure qu’il plaisantait, le tutoie et accepte de dîner le soir même chez l’ambassadeur. « Jeune crétin », lâche-t-il entre ses dents. Entre alors Guerchard, tout miel devant un fils de famille, qui lui remet ce qu’il avait fait demander : un coupe-file."
+    ],
+    "personnages": [
+      "Le comte d’Andrésy — Arsène Lupin, voyageur mystérieux revenu d’Orient",
+      "Georges Chandon-Géraud — jeune diplomate, hôte du déjeuner",
+      "Germaine d’Avremesnil — sa fiancée, fille d’ambassadeur",
+      "Sonia Kritchnoff — gouvernante russe de Germaine",
+      "Jacques de Brizailles — mondain, conducteur de cotillons",
+      "Henri Grécourt — romancier, auteur d’un livre sur les voleurs",
+      "Jean de Faloise — baron aéronaute",
+      "Bergès — escrimeur",
+      "Albert — valet de pied, complice de Lupin",
+      "Bertaut — maître d’hôtel",
+      "Guerchard — inspecteur de la Sûreté"
+    ],
+    "lieux": [
+      "Paris, le fumoir de Georges Chandon-Géraud",
+      "Bombay et un temple de l’Inde (évoqués)"
+    ],
+    "identites": [
+      "le comte d’Andrésy"
+    ],
+    "themes": [
+      "théâtre",
+      "mondanité",
+      "bluff",
+      "déduction",
+      "amitié trompée"
+    ],
+    "enigme": "Double tour de passe-passe : la bague volée est dissimulée dans le gros anneau de cuivre creux que porte le valet Albert, complice de Lupin, et Lupin avoue sa véritable identité pour mieux la faire passer pour une plaisanterie. Le vol de la perle, lui, reste sans coupable désigné : tout accuse à demi-mot Sonia Kritchnoff.",
+    "citation": {
+      "texte": "Il n’y a d’intolérable que la preuve.",
+      "source": "Scène VII"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Le_Retour_d’Arsène_Lupin",
+      "https://fr.wikipedia.org/wiki/Le_Retour_d'Arsène_Lupin_(pièce_de_théâtre)"
+    ]
+  },
+  {
+    "id": "dents-du-tigre",
+    "titre": "Les Dents du tigre",
+    "annee": 1921,
+    "prepublication": "Le Journal, 31 août – 30 octobre 1920 (après une première parution aux États-Unis, en anglais, dès 1914 : « The Teeth of the Tiger », traduction d’Alexander Teixeira de Mattos)",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 34,
+    "epoque": "après la Grande Guerre dans la version française (année non précisée)",
+    "accroche": "Deux cents millions à recueillir, une pomme mordue pour toute preuve, et un héritier de trop : don Luis Perenna.",
+    "resume": [
+      "Le milliardaire américain Cosmo Mornington meurt à Paris. Son testament, ouvert chez le préfet de police Desmalions, lègue deux cents millions aux descendants de ses tantes Roussel, de Saint-Étienne, ou de leur cousin Victor ; si nul ne se présente dans les trois mois, tout ira à l’ami qui lui a deux fois sauvé la vie, don Luis Perenna, héros de la Légion étrangère au Maroc, chargé en attendant de retrouver la famille. Le jour même, l’inspecteur Vérot, venu annoncer un double assassinat pour la nuit, s’effondre, empoisonné, ne laissant qu’une tablette de chocolat marquée d’une morsure. Perenna et le brigadier Mazeroux — un ancien de la bande à Lupin — ont beau veiller dans l’antichambre : au matin, l’ingénieur Hippolyte Fauville, héritier Roussel, et son fils Edmond sont morts dans leur hôtel du boulevard Suchet. Près d’eux, une pomme porte la même empreinte, celle des dents de Marie-Anne Fauville, l’épouse. On l’arrête.",
+      "Dès lors chaque héritier possible devient suspect ou victime : Marie-Anne, son cousin et soupirant Gaston Sauverand, et Perenna lui-même, à qui ces morts profitent et que le sous-chef Weber brûle d’arrêter. Dans l’hôtel de la place du Palais-Bourbon qu’on l’a poussé à acheter, sa secrétaire, la troublante Florence Levasseur, semble le trahir, et les attentats se succèdent. Tous les dix jours, une lettre de Fauville, accablante pour sa femme, apparaît dans la pièce close du drame ; la dernière échéance amène une explosion qui éventre l’hôtel. Perenna comprend alors : Fauville, condamné par la maladie et dévoré de haine jalouse, s’est tué en sacrifiant son fils, après avoir tout machiné pour perdre l’épouse et son ami. Les lettres tombaient du lustre, lâchées par un mouvement d’horlogerie ; la morsure venait d’un moulage. Trop tard : ni Marie-Anne ni Sauverand ne survivent à l’épreuve.",
+      "Car une autre volonté gouvernait Fauville. Jean Vernocq, infirme rongé par la maladie, détient les papiers volés qui font de Florence, à son insu, la dernière héritière ; il a soufflé à l’ingénieur l’idée de son suicide vengeur, empoisonné Mornington et Vérot, logé Perenna où il voulait, et compte hériter de la jeune fille, qui lui a signé par pitié un testament. Dès qu’elle a fait valoir ses droits à la préfecture, il l’enlève. Perenna, arrêté, obtient du président du Conseil Valenglay sa liberté en révélant ce qu’est devenu Arsène Lupin : le maître d’un empire conquis en Mauritanie, qu’il offre à la France. Il gagne en aéroplane les environs d’Alençon et le Vieux-Château de Formigny, est précipité dans un puits, en réchappe, sauve Florence que l’on voulait écraser sous des pierres, et livre Vernocq, qui s’empoisonne. Les deux cents millions iront aux routes et aux écoles d’Afrique. Lupin abdique, épouse Florence et se retire à Saint-Maclou, au « Clos des lupins », pour cultiver ses fleurs."
+    ],
+    "personnages": [
+      "Don Luis Perenna — Arsène Lupin, ancien légionnaire, légataire éventuel",
+      "Florence Levasseur — sa secrétaire, héritière sans le savoir",
+      "Cosmo Mornington — milliardaire américain, fils d’Ermeline Roussel",
+      "Hippolyte Fauville — ingénieur, mari jaloux et machinateur",
+      "Marie-Anne Fauville — son épouse, accusée à tort",
+      "Gaston Sauverand — cousin et ami de Marie-Anne",
+      "Jean Vernocq — infirme, véritable meneur du jeu",
+      "Mazeroux — brigadier de la Sûreté, ancien complice de Lupin",
+      "L’inspecteur Vérot — policier empoisonné",
+      "Weber — sous-chef de la Sûreté, ennemi juré de Perenna",
+      "M. Desmalions — préfet de police",
+      "Valenglay — président du Conseil",
+      "Me Lepertuis — notaire de Mornington"
+    ],
+    "lieux": [
+      "Paris, préfecture de police",
+      "Hôtel Fauville, boulevard Suchet",
+      "Hôtel de la place du Palais-Bourbon",
+      "Formigny (Orne), le Vieux-Château du père Langernault",
+      "Alençon",
+      "Mauritanie",
+      "Saint-Maclou, le « Clos des lupins »"
+    ],
+    "identites": [
+      "don Luis Perenna",
+      "sultan de Mauritanie"
+    ],
+    "themes": [
+      "héritage",
+      "crime en chambre close",
+      "empreinte de dents",
+      "machination posthume",
+      "anagramme",
+      "empire colonial"
+    ],
+    "enigme": "Les « dents du tigre » sont une empreinte fabriquée : Fauville a marqué la pomme avec le moulage dentaire pris jadis à sa femme par un dentiste, et Vérot la tablette de chocolat avec ce même moulage. Les lettres accusatrices, espacées de dix jours, étaient lâchées dans la pièce close par un mécanisme d’horlogerie caché dans le lustre ; quant à « Luis Perenna », c’est l’anagramme exacte d’Arsène Lupin.",
+    "citation": {
+      "texte": "Luis Perenna, c’est proprement l’anagramme d’Arsène Lupin.",
+      "source": "Deuxième partie, chapitre X, « Le clos des lupins »"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Les_Dents_du_tigre",
+      "https://fr.wikisource.org/wiki/Les_Dents_du_tigre/II,_10",
+      "https://fr.wikisource.org/wiki/Auteur:Maurice_Leblanc",
+      "https://standardebooks.org/ebooks/maurice-leblanc/the-teeth-of-the-tiger/alexander-teixeira-de-mattos"
+    ]
+  },
+  {
+    "id": "huit-coups-de-l-horloge",
+    "titre": "Les Huit Coups de l’horloge",
+    "annee": 1923,
+    "prepublication": "Excelsior, 17 décembre 1922 – 28 janvier 1923",
+    "genre": "recueil",
+    "recueil": null,
+    "ordre": 35,
+    "epoque": "du 5 septembre au 5 décembre d’une année d’avant 1914",
+    "accroche": "Huit énigmes en trois mois pour conquérir une femme : le prince Rénine ne vole rien, sinon un baiser.",
+    "resume": [
+      "Paru en feuilleton dans « Excelsior » du 17 décembre 1922 au 28 janvier 1923, puis en volume la même année, le recueil enchaîne huit enquêtes reliées par un pari amoureux. Un avertissement malicieux prévient que ces aventures furent contées à l’auteur par Arsène Lupin, qui les attribuait à un ami, le prince Serge Rénine — et qu’il est bien difficile de ne pas confondre les deux hommes. Rénine ne cambriole pas : il devine, bluffe, répare, sauve des innocents, quitte à tromper la justice, pour le seul plaisir d’éblouir Hortense Daniel, jeune femme à l’existence étouffée. Le marché est simple : huit aventures en trois mois et, au huitième coup de l’horloge, la récompense. Le chiffre huit hante tout le livre."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine — aventurier et justicier, autrement dit Arsène Lupin",
+      "Hortense Daniel — sa compagne d’aventures",
+      "Clément — chauffeur de Rénine",
+      "Morisseau — inspecteur principal de la Sûreté"
+    ],
+    "lieux": [
+      "Paris et sa banlieue",
+      "Normandie (Étretat, forêt de Brotonne)",
+      "Bretagne (Carhaix)",
+      "Bassicourt, « dans le centre de la France »"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "pari amoureux",
+      "chiffre huit",
+      "justicier",
+      "déduction",
+      "bluff"
+    ],
+    "enigme": "Le fil rouge est un pacte chiffré : huit aventures à mener avant que sonne le huitième coup de huit heures, le 5 décembre, et une agrafe de cornaline à retrouver. Chaque nouvelle repose sur un ressort différent : longue-vue pointée, carafe formant lentille, crime en lieu clos, film pris pour la vie, faux témoignage, prénoms de huit lettres, pas à reculons, contrepoids.",
+    "citation": {
+      "texte": "Arsène Lupin est un fantaisiste aussi capable de renier certaines de ses aventures que de s’en accorder quelques-unes dont il ne fut pas le héros.",
+      "source": "Avertissement en tête du recueil"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge",
+      "https://fr.wikisource.org/wiki/Les_Huit_Coups_de_l’horloge",
+      "https://fr.wikisource.org/wiki/Au_sommet_de_la_tour"
+    ]
+  },
+  {
+    "id": "au-sommet-de-la-tour",
+    "titre": "Au sommet de la tour",
+    "annee": 1923,
+    "prepublication": "Excelsior, 17 – 22 décembre 1922",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 1,
+    "epoque": "un 5 septembre, avant 1914",
+    "accroche": "Dans un château barricadé depuis vingt ans, une horloge arrêtée se remet à sonner : huit coups, et tout commence.",
+    "resume": [
+      "Au château de la Marèze, Hortense Daniel, dont le mari est interné et dont l’oncle, le comte d’Aigleroche, retient la dot, s’apprête à fuir avec un bellâtre, Rossigny. Le prince Rénine, invité de la chasse, met l’automobile en panne et propose mieux : une promenade jusqu’au domaine abandonné de Halingre. Ils forcent la porte ; dans le salon resté intact, une vieille horloge se remet en marche et sonne huit heures. Dans sa gaine, une longue-vue bloquait le balancier. Du belvédère, calée dans une meurtrière, elle montre le sommet d’une tour de lierre — et deux squelettes encore vêtus.",
+      "Le soir, Rénine raconte l’histoire au comte comme s’il l’avait lue : un 5 septembre, vingt ans plus tôt, le maître de Halingre a tué au fusil, à huit cents mètres, sa propre femme et le mari de celle qu’il a épousée ensuite, puis fait croire à leur fuite. Le tireur, c’est d’Aigleroche. Il y a prescription ; Rénine n’exige qu’une signature au bas de l’acte qui rend à Hortense sa fortune. Puis il offre le pacte : sept autres aventures en trois mois. Elle y met une condition — qu’il lui retrouve une agrafe de cornaline disparue depuis des années."
+    ],
+    "personnages": [
+      "Hortense Daniel — jeune femme prisonnière de sa belle-famille",
+      "Le prince Serge Rénine — invité du château, enquêteur par plaisir",
+      "Le comte d’Aigleroche — oncle par alliance d’Hortense, grand chasseur",
+      "Rossigny — soupirant ridicule"
+    ],
+    "lieux": [
+      "Château de la Marèze",
+      "Domaine de Halingre : le salon, le belvédère, la tour de lierre"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "horloge",
+      "longue-vue",
+      "crime ancien",
+      "squelettes",
+      "pacte"
+    ],
+    "enigme": "Une longue-vue jetée dans la gaine d’une horloge en a bloqué le balancier pendant vingt ans ; replacée dans la rainure d’une meurtrière du belvédère, elle vise immanquablement le sommet de la tour où gisent les deux victimes, abattues au fusil à huit cents mètres.",
+    "citation": {
+      "texte": "Il n’y a que l’impossible qui m’intéresse.",
+      "source": "Les Huit Coups de l’horloge, I"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Au_sommet_de_la_tour",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "carafe-d-eau",
+    "titre": "La Carafe d’eau",
+    "annee": 1923,
+    "prepublication": "Excelsior, 23 – 27 décembre 1922",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 2,
+    "epoque": "quelques jours après le 5 septembre",
+    "accroche": "Un condamné à mort sera exécuté à l’aube : Rénine a une journée, pas une preuve, et un rayon de soleil.",
+    "resume": [
+      "À la terrasse d’un restaurant du Bois, un jeune homme pâlit en lisant son journal : la grâce de Jacques Aubrieux est refusée, on l’exécute demain. Rénine et Hortense accompagnent ce Gaston Dutreuil, ami d’enfance du condamné, jusqu’à Neuilly, chez Madeleine Aubrieux. L’affaire : un dimanche de mars, le cousin Guillaume a été assassiné à Suresnes et soixante billets de mille francs ont disparu ; des voisins ont vu la motocyclette d’Aubrieux, et ses empreintes marquaient une bouteille. Rénine relève que, ce jour-là, Dutreuil a laissé ces dames deux heures au cinéma. Il l’accuse devant l’inspecteur principal Morisseau : épris de Madeleine, il a tué sous les vêtements de son ami. Dutreuil nie, et la perquisition de son logement ne donne rien.",
+      "Soudain on crie au feu : chez lui, un carton à chapeau s’est embrasé tout seul — avec les billets, unique preuve du crime. Rénine devine le procédé, enflamme un second carton, y glisse six de ses propres billets à demi brûlés et fait remonter le suspect : « Les billets n’ont pas pris feu. » L’homme s’effondre et signe ses aveux. Aubrieux est sauvé ; Rénine laisse à Hortense la joie de l’annoncer."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Gaston Dutreuil — ami du condamné, véritable assassin",
+      "Jacques Aubrieux — courtier d’assurances condamné à mort",
+      "Madeleine Aubrieux — son épouse",
+      "Le cousin Guillaume — la victime",
+      "Morisseau — inspecteur principal",
+      "M. Dudouis — chef de la Sûreté"
+    ],
+    "lieux": [
+      "Le bois de Boulogne",
+      "Neuilly, avenue du Roule",
+      "Suresnes",
+      "Le logement de Dutreuil, au-dessus d’une brasserie"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "erreur judiciaire",
+      "guillotine",
+      "incendie à distance",
+      "bluff",
+      "aveu"
+    ],
+    "enigme": "Une carafe au ventre rebondi, posée sur le bord de la fenêtre, fait lentille : le soleil, concentré sur un carton à chapeau garni de papiers de soie, y met le feu et détruit les soixante billets pendant que le coupable est sous les yeux de la police. Rénine retourne le tour par un bluff — un second carton à demi brûlé, garni de ses propres billets.",
+    "citation": {
+      "texte": "La seule joie qui se renouvelle toujours, c’est celle du combat.",
+      "source": "Les Huit Coups de l’horloge, II"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Carafe_d’eau",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "therese-et-germaine",
+    "titre": "Thérèse et Germaine",
+    "annee": 1923,
+    "prepublication": "Excelsior, 28 décembre 1922 – 1er janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 3,
+    "epoque": "un 2 octobre, à Étretat",
+    "accroche": "Sur la plage d’Étretat, un homme entre dans sa cabine, ferme à clef — et n’en ressort pas vivant.",
+    "resume": [
+      "Un message téléphonique surpris par un informateur a mené Rénine et Hortense à Étretat : « 2 octobre, midi, Trois-Mathildes », et il y était question de falaise et de crime. Ce matin-là, ils regardent un couple, Jacques d’Imbleval et sa femme Thérèse, chercher une clef tombée sur le galet ; puis l’homme jette sa veste sur ses épaules, échange quelques mots avec des joueurs de cartes et s’enferme dans sa cabine de bain. Quand on force la porte, il est mort, poignardé en plein dos. Ni arme, ni issue.",
+      "Arrivent Frédéric Astaing et sa sœur Germaine, amis du ménage. Rénine met les deux femmes face à face. Germaine, maîtresse de Jacques, convoitait sa fortune ; ses lettres conseillaient de supprimer l’épouse, ce jour même, du haut de la falaise. Thérèse le savait et s’y résignait — jusqu’à ce qu’elle ramasse une photographie de ses enfants où son visage avait été remplacé par celui de Germaine. Elle a frappé. Jacques, blessé à mort, a marché jusqu’à sa cabine et s’y est enfermé pour mourir sans la dénoncer. Rénine, qui a mis la main sur la sixième lettre, réduit Germaine au silence et rend Thérèse à ses enfants."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Thérèse d’Imbleval — épouse trahie, meurtrière d’un instant",
+      "Jacques d’Imbleval — son mari (le nom est celui du feuilleton d’« Excelsior » ; il peut différer dans les éditions en volume)",
+      "Germaine Astaing — maîtresse de Jacques, instigatrice",
+      "Frédéric Astaing — son frère et complice"
+    ],
+    "lieux": [
+      "Étretat : la plage, les cabines, le chalet des d’Imbleval",
+      "Les Trois-Mathildes, sur la falaise"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "crime en lieu clos",
+      "jalousie",
+      "sacrifice",
+      "lettres compromettantes",
+      "justice privée"
+    ],
+    "enigme": "Le crime en lieu clos n’a pas été commis dans le lieu clos : la victime, poignardée dehors au moment où elle se baissait, a caché sa blessure sous sa veste, traversé la plage et s’est enfermée elle-même pour mourir en protégeant la meurtrière.",
+    "citation": {
+      "texte": "Il n’y a pas de limite à mon désir de vous plaire.",
+      "source": "Les Huit Coups de l’horloge, III"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Thérèse_et_Germaine",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "film-revelateur",
+    "titre": "Le Film révélateur",
+    "annee": 1923,
+    "prepublication": "Excelsior, 2 – 6 janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 4,
+    "epoque": "automne (l’enlèvement est daté du 18 septembre)",
+    "accroche": "À l’écran, un figurant regarde la vedette avec trop de flamme pour que ce soit du jeu.",
+    "resume": [
+      "Dans un cinéma des boulevards, Hortense montre à Rénine sa demi-sœur, l’actrice Rose-Andrée, vedette de « La Princesse heureuse ». Rénine, lui, ne voit que le comparse qui joue un maître d’hôtel, puis un bûcheron ravisseur : cet homme-là aime pour de bon. Renseignements pris, l’acteur, Dalbrèque, a volé le 18 septembre une limousine et 25 000 francs à la Société mondiale ; Rose-Andrée, qui devait s’embarquer au Havre pour l’Amérique, a disparu le même jour, et l’on impute aussi à Dalbrèque le meurtre du bijoutier Bourguet. Rénine parie que le ravisseur rejoue son rôle : il court en forêt de Brotonne, où le film fut tourné, retrouve la grotte, puis une chaumière proche de la Seine, le Clos-Joli, qui appartient à l’actrice.",
+      "Avec Morisseau et ses hommes, il cerne la maison, redoutant le pire. Par la fente d’un rideau, il découvre Rose-Andrée en robe de princesse, caressant les cheveux de son « sauvage » agenouillé : elle l’aime. Les policiers blessent Dalbrèque dans sa fuite. Convaincu de son innocence, Rénine endort les gardiens, le fait évader sous la livrée de son chauffeur et obtient des amants la promesse de se marier en Amérique."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Rose-Andrée — actrice de cinéma, demi-sœur d’Hortense",
+      "Dalbrèque — acteur de second plan, amoureux fou",
+      "Morisseau — inspecteur principal",
+      "Clément — chauffeur de Rénine"
+    ],
+    "lieux": [
+      "Un cinéma des Grands Boulevards, à Paris",
+      "Forêt de Brotonne (le « chêne à la cuve »)",
+      "Le Clos-Joli, près de la Seine"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "cinéma",
+      "enlèvement",
+      "passion",
+      "fausse piste",
+      "évasion"
+    ],
+    "enigme": "Rénine lit la réalité dans la fiction : les regards d’un figurant trahissent une passion vraie, et le scénario du film — enlèvement, barque, grotte en forêt — sert de carte pour retrouver les fugitifs. Mais la vie dément le film : la captive est consentante.",
+    "citation": {
+      "texte": "Il faut tout faire pour celle que l’on aime.",
+      "source": "Les Huit Coups de l’horloge, IV"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Le_Film_révélateur",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "cas-de-jean-louis",
+    "titre": "Le Cas de Jean-Louis",
+    "annee": 1923,
+    "prepublication": "Excelsior, 7 – 12 janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 5,
+    "epoque": "",
+    "accroche": "Un fiancé qui porte deux noms parce qu’il a deux mères — et qu’aucune ne veut céder.",
+    "resume": [
+      "Rénine plonge dans la Seine pour repêcher une désespérée, Geneviève Aymard. Son père explique : le fiancé, Jean-Louis, a rompu par lettre, et le déshonneur menace. Le jeune homme se fait appeler tantôt d’Ormival, tantôt Vaubois, et vit au manoir d’Elseven, près de Carhaix, entre « sa mère et sa tante ». Rénine et Hortense y trouvent deux vieilles dames qui se déchirent. Vingt-sept ans plus tôt, deux veuves sont venues accoucher la même nuit chez un médecin absent ; la garde, Mlle Boussignol, affolée, a couché les deux garçons dans le même berceau, vêtus de même ; l’un est mort, et nul n’a su lequel. Depuis, chacune réclame le survivant, et Jean-Louis, écrasé entre deux haines, n’ose imposer ce foyer à personne.",
+      "Rénine nie d’autorité cette « vérité », fait chercher la vieille garde et, jouant le policier, lui arrache un aveu : les deux nouveau-nés sont morts ; un inconnu de passage a laissé son propre enfant à leur place. Jean-Louis n’est le fils d’aucune. Délivrés, les trois se séparent, et le fiancé part épouser Geneviève. Dans le train, Rénine confie à Hortense qu’il a soufflé ce conte à Mlle Boussignol le matin même, pour dix mille francs."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Jean-Louis — l’homme aux deux mères (d’Ormival ou Vaubois dans le feuilleton d’« Excelsior » ; les noms peuvent différer en volume)",
+      "Geneviève Aymard — sa fiancée désespérée",
+      "Mme d’Ormival et Mme Vaubois — les deux mères ennemies",
+      "Mlle Boussignol — ancienne garde, mercière à Carhaix",
+      "M. Aymard — père de Geneviève"
+    ],
+    "lieux": [
+      "Paris, un pont sur la Seine et la rue de Tilsitt",
+      "Manoir d’Elseven, à huit kilomètres de Carhaix (Bretagne)"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "enfants échangés",
+      "double filiation",
+      "faux témoignage",
+      "psychologie",
+      "mensonge bienfaisant"
+    ],
+    "enigme": "Problème sans solution — deux nouveau-nés confondus dans un même berceau, un seul survivant — que Rénine tranche par la psychologie : un faux témoignage payé dix mille francs, assez invraisemblable pour être cru de gens qui ne demandent qu’à être délivrés.",
+    "citation": {
+      "texte": "Sapristi, on n’a pas deux mères dans la vie !",
+      "source": "Les Huit Coups de l’horloge, V"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Le_Cas_de_Jean-Louis",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "dame-a-la-hache",
+    "titre": "La Dame à la hache",
+    "annee": 1923,
+    "prepublication": "Excelsior, 13 – 17 janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 6,
+    "epoque": "à partir du 18 octobre, « l’époque qui précéda la guerre »",
+    "accroche": "Six femmes enlevées, six cadavres au front fendu, un carnet de chiffres — et la septième s’appelle Hortense.",
+    "resume": [
+      "En dix-huit mois, cinq femmes de la région parisienne ont disparu ; chacune a été retrouvée huit jours plus tard, amaigrie, ligotée, tuée d’un coup de hache au milieu du front. Un carnet ramassé sur un trottoir en révèle une sixième, miss Williamson, et aligne des nombres après les noms — Ladoue 132, Vernisset 118, Williamson 114 : les jours qui séparent les enlèvements. Le prochain tombe le 18 octobre. Ce soir-là, Hortense ne vient pas au théâtre.",
+      "Rénine a sept jours. Il remarque que les victimes se prénomment Honorine, Hilairie, Herberte… : toujours un H, toujours huit lettres, comme Hortense. Il tend un piège par petite annonce, au nom d’une « Herminie » en quête d’une place ; un pneumatique signé de Mme de Lourtier-Vaneau le conduit chez un ancien gouverneur colonial, qu’il force à parler. Sa première femme, Hermance, devenue folle depuis que ses jumeaux ont été écrasés sous ses yeux, vit dans une maison de santé de Ville-d’Avray ; privée de sommeil, elle ne dort qu’après avoir tué. Rénine arrive à temps : Hortense, attirée dans le pavillon lors d’une visite à son mari interné, est vivante. La démente se pend. La rescapée, elle, n’a même pas compris à quoi elle échappait."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel — septième victime désignée",
+      "Hermance de Lourtier — la « Dame à la hache », démente",
+      "M. de Lourtier-Vaneau — ancien gouverneur aux colonies, son mari",
+      "Félicienne — vieille nourrice, gardienne d’Hermance",
+      "Honorine Vernisset, Hilairie Covereau, Herberte Williamson… — les victimes"
+    ],
+    "lieux": [
+      "Paris et sa banlieue ouest",
+      "Ville-d’Avray, une maison de santé et son pavillon isolé"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "crimes en série",
+      "folie",
+      "chiffre huit",
+      "prénoms",
+      "course contre la montre"
+    ],
+    "enigme": "Le chiffre huit gouverne la démence de la meurtrière : prénoms de huit lettres commençant par H — huitième lettre de l’alphabet, initiale de « huit » et de « hache » —, captivité de huit jours. Les nombres du carnet (132, 118… 114) sont les intervalles en jours entre les enlèvements : miss Williamson ayant disparu un 26 juin, le suivant devait tomber le 18 octobre.",
+    "citation": {
+      "texte": "La lettre initiale est la huitième lettre de l’alphabet, et le mot huit commence par un H.",
+      "source": "Les Huit Coups de l’horloge, VI"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/La_Dame_à_la_hache",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "pas-sur-la-neige",
+    "titre": "Des pas sur la neige",
+    "annee": 1923,
+    "prepublication": "Excelsior, 18 – 22 janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 7,
+    "epoque": "mi-novembre (la lettre d’Hortense est datée du 14)",
+    "accroche": "La neige a tout enregistré : un homme est entré, nul n’est ressorti, et le puits est profond.",
+    "resume": [
+      "En convalescence chez sa cousine Ermelin, à la Roncière, près de Bassicourt, Hortense décrit à Rénine une scène d’auberge : le vieux baron de Gorne et son fils Mathias, hobereaux tombés en paysannerie, menaçant le riche Jérôme Vignal, qui aime Natalie, l’épouse martyrisée de Mathias. Rénine accourt. Après une nuit de neige et trois coups de feu, le Manoir-au-Puits est retrouvé en désordre, Natalie envolée, et les empreintes sont formelles : celles de Mathias arrivent de chez son père, zigzagantes comme celles d’un ivrogne, et ne repartent pas ; un piétinement conduit au puits, près duquel traîne le revolver de Vignal. On arrête les amants pour meurtre.",
+      "Caché dans une soupente, Rénine écoute l’interrogatoire. Vignal affirme avoir acheté à Mathias la liberté de sa femme, puis l’avoir emmenée après une lutte. Natalie jure que son mari n’avait pas bu. Rénine se laisse alors tomber du plafond : Mathias est vivant, à Paris. Vaincu, haineux, il a mis en scène son propre assassinat, puis gagné la ferme paternelle à reculons, écrivant sur la neige une arrivée au lieu d’un départ ; son père, qui comptait toucher une assurance sur la vie, l’a conduit à la gare sous la bâche de sa voiture. Hortense, troublée, se dérobe : signe, pense Rénine, qu’elle l’aime."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Mathias de Gorne — mari jaloux, faux mort",
+      "Le baron de Gorne — son père, hobereau buveur et complice",
+      "Natalie de Gorne — épouse maltraitée",
+      "Jérôme Vignal — châtelain voisin, amoureux de Natalie",
+      "La cousine Ermelin — hôtesse d’Hortense",
+      "Le substitut et le brigadier — chargés de l’enquête"
+    ],
+    "lieux": [
+      "La Roncière, près de Bassicourt",
+      "Le Manoir-au-Puits",
+      "La gare de Pompignat"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "empreintes",
+      "neige",
+      "faux meurtre",
+      "escroquerie à l’assurance",
+      "logique"
+    ],
+    "enigme": "Des traces qui « arrivent » peuvent être celles d’un homme qui s’en va : Mathias de Gorne a quitté le manoir en marchant à reculons dans la neige fraîche. Le détail révélateur est un mensonge — on le disait ivre pour expliquer la gaucherie des pas, or il n’avait pas bu.",
+    "citation": {
+      "texte": "On n’avance pas toujours en marchant devant soi.",
+      "source": "Les Huit Coups de l’horloge, VII"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/Des_pas_sur_la_neige",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "au-dieu-mercure",
+    "titre": "« Au dieu Mercure »",
+    "annee": 1923,
+    "prepublication": "Excelsior, 23 – 28 janvier 1923",
+    "genre": "nouvelle",
+    "recueil": "huit-coups-de-l-horloge",
+    "ordre": 8,
+    "epoque": "5 décembre (lettre de Rénine du 30 novembre)",
+    "accroche": "Trois joncs tressés, soixante-quinze perles de jais, une vieille au chapelet d’argent : le dernier rendez-vous a tout d’un conte.",
+    "resume": [
+      "Hortense ne répond plus. Le 30 novembre, Rénine lui écrit qu’il a échoué à retrouver seul l’agrafe de cornaline, mais qu’elle peut réussir, le 5 décembre, en suivant des instructions baroques : une cravache de trois joncs tressés, un collier de soixante-quinze boules de jais, une robe bleue, une toque à feuillage roux ; à quatre heures, à Saint-Étienne-du-Mont, une vieille femme la guidera vers l’île Saint-Louis. Elle y va. Dans la boutique d’antiquités « Au dieu Mercure », le marchand Pancardi blêmit devant cette apparition, joue le désespoir… puis se ressaisit. Rénine paraît au haut d’un petit escalier : il a loué l’entresol depuis deux mois.",
+      "Il sait tout. Neuf ans plus tôt, Lucienne, femme de chambre corse d’Hortense, a volé le bijou porte-bonheur pour son amant Pancardi ; la fortune est venue, et l’antiquaire, superstitieux, a confié à un registre le vœu de voir un jour sa victime paraître ainsi vêtue. Menaces, offre de cent mille francs : rien n’y fait, mais Pancardi, grisé, lui fait cadeau d’une statuette de Mercure. À dîner, Rénine explique qu’il l’a échangée contre celle de l’enseigne, dont le socle recèle l’agrafe. Il est huit heures moins le quart. L’horloge de Halingre, transportée là, sonne huit coups — et Hortense tend ses lèvres."
+    ],
+    "personnages": [
+      "Le prince Serge Rénine",
+      "Hortense Daniel",
+      "Pancardi — antiquaire corse superstitieux (graphie du feuilleton d’« Excelsior »)",
+      "Lucienne Pancardi — son épouse, ancienne femme de chambre d’Hortense",
+      "La vieille dame au chapelet d’argent — guide d’Hortense"
+    ],
+    "lieux": [
+      "La Roncière, près de Bassicourt",
+      "Paris, église Saint-Étienne-du-Mont",
+      "Île Saint-Louis, le magasin « Au dieu Mercure » et son entresol"
+    ],
+    "identites": [
+      "prince Serge Rénine"
+    ],
+    "themes": [
+      "talisman",
+      "superstition",
+      "statuette",
+      "contrepoids",
+      "dénouement amoureux"
+    ],
+    "enigme": "Le Mercure de l’enseigne penche trop en avant pour tenir debout : il lui faut un contrepoids, une gaine de plomb soudée à l’arrière du piédestal — c’est là que l’antiquaire a enfermé l’agrafe de cornaline, unissant ses deux porte-bonheur. La mise en scène (robe bleue, toque à feuillage roux, collier de jais, trois joncs tressés) reproduit le vœu que le voleur avait noté dans son registre ; les soixante-quinze boules et la vieille au chapelet sont des ajouts de Rénine.",
+    "citation": {
+      "texte": "Que le dieu de la chance préside à notre repas !",
+      "source": "Les Huit Coups de l’horloge, VIII"
+    },
+    "sources": [
+      "https://fr.wikisource.org/wiki/«_Au_dieu_Mercure_»",
+      "https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l'horloge"
+    ]
+  },
+  {
+    "id": "comtesse-de-cagliostro",
+    "titre": "La Comtesse de Cagliostro",
+    "annee": 1924,
+    "prepublication": "Le Journal, 10 décembre 1923 – 30 janvier 1924",
+    "genre": "roman",
+    "recueil": null,
+    "ordre": 36,
+    "epoque": "1894 — Lupin a vingt ans ; l’épilogue court sur les années suivantes",
+    "accroche": "À vingt ans, Raoul d’Andrésy sauve de la noyade une inconnue au sourire de Joconde, qui parle de Napoléon comme d’une vieille connaissance.",
+    "resume": [
+      "Pays de Caux, 1894. Raoul d’Andrésy — né Arsène Lupin, fils de Théophraste Lupin, professeur de boxe et de savate mort en prison aux États-Unis — aime Clarisse d’Étigues, fille du baron Godefroy. Caché dans une vieille tour de la Haie d’Étigues, il assiste à un étrange tribunal : des gentilshommes royalistes, menés par Beaumagnan, jugent une femme d’une beauté troublante, Joséphine Balsamo, comtesse de Cagliostro, qui se dit fille du thaumaturge et serait née en 1788. On l’accuse d’avoir perdu deux des leurs pour leur dérober un secret. Condamnée, elle est descendue par l’Escalier du Curé et abandonnée en mer, ligotée, dans une barque trouée. Raoul la sauve, et l’aime.",
+      "Ce secret, tous le poursuivent. Sur le miroir de Cagliostro sont gravés les titres de quatre énigmes : « In robore fortuna », « La dalle des rois de Bohême », « La fortune des rois de France », « Le chandelier à sept branches ». La dernière désigne le trésor des moines : durant des siècles, les offrandes de la chrétienté, converties en pierres précieuses, furent administrées par sept abbayes du pays de Caux et glissées dans une borne de granit, en plein champ. Le dernier dépositaire, guillotiné sous la Terreur, s’en ouvrit à un enfant, le futur chevalier des Aubes, qui révéla tout en 1870 au cardinal de Bonnechose ; le coffret qui servait de preuve fut volé pendant l’invasion, au prix d’un meurtre.",
+      "À bord de la péniche la Nonchalante, qui remonte la Seine, Raoul devient l’amant et l’élève de « Josine ». Il déterre à Gueures une branche du chandelier, suit la piste des sept bagues jusqu’à l’actrice Brigitte Rousselin, arrache à Beaumagnan le nom des sept abbayes. Mais il voit aussi sa maîtresse à l’œuvre : chef de bande, elle laisse son âme damnée, Léonard, torturer la veuve Rousselin, et sa jalousie menace Clarisse. Il rompt. Au vieux phare, où tous se retrouvent, la Cagliostro apprend à Clarisse que son père et son cousin Bennetot sont les assassins de 1870, et lui fait répéter les cinq mots latins lus jadis dans le coffret : « Ad lapidem currebat olim regina ».",
+      "Raoul comprend aussitôt. Les initiales donnent ALCOR, petite étoile de la Grande Ourse ; or les sept abbayes dessinent sur la carte la constellation, et la borne se trouve où brille Alcor, près de Jumièges — au Mesnil-sous-Jumièges, devant le manoir d’Agnès Sorel, la « reine » qui courait vers la pierre. Assommé, il arrive trop tard : Josine a éventré la borne, et Beaumagnan se poignarde sur les décombres. Mais Raoul se cache dans la cale du Ver-Luisant, le yacht de la comtesse, et vide la valise aux pierreries avant qu’elle ne fasse sauter le navire. Dernier face-à-face : elle tire, se blesse elle-même, et il l’abandonne sans un regard. Il épouse Clarisse. Cinq ans de bonheur ; elle meurt en donnant le jour à un fils, Jean, enlevé le surlendemain. Raoul sait par qui. Désormais, il sera Arsène Lupin."
+    ],
+    "personnages": [
+      "Raoul d’Andrésy — Arsène Lupin à vingt ans",
+      "Joséphine Balsamo, comtesse de Cagliostro — aventurière, dite Josine, alias la Pellegrini",
+      "Clarisse d’Étigues — premier amour, puis épouse de Raoul",
+      "Le baron Godefroy d’Étigues — père de Clarisse, conspirateur et assassin",
+      "Oscar de Bennetot — son cousin et complice",
+      "Beaumagnan — chef des conjurés, rival amoureux de Raoul",
+      "Léonard — homme de main de la Cagliostro",
+      "La veuve Rousselin et sa fille Brigitte — détentrices sans le savoir d’une part du secret",
+      "Le chevalier des Aubes et le cardinal de Bonnechose — dépositaires du secret en 1870",
+      "Jean — le fils enlevé de Raoul et de Clarisse"
+    ],
+    "lieux": [
+      "La Haie d’Étigues, près de Bénouville (pays de Caux)",
+      "L’Escalier du Curé",
+      "Château de Gueures",
+      "La Seine, à bord de la péniche la Nonchalante",
+      "Lillebonne",
+      "Le vieux phare",
+      "Le Mesnil-sous-Jumièges, près du manoir d’Agnès Sorel",
+      "Le Havre"
+    ],
+    "identites": [
+      "Raoul d’Andrésy",
+      "vicomte Raoul d’Andrésy"
+    ],
+    "themes": [
+      "jeunesse de Lupin",
+      "trésor des abbayes",
+      "cryptogramme latin",
+      "astronomie",
+      "femme fatale",
+      "pays de Caux"
+    ],
+    "enigme": "Dernière des quatre énigmes gravées sur le miroir de Cagliostro, daté de 1783 (« In robore fortuna », « La dalle des rois de Bohême », « La fortune des rois de France », « Le chandelier à sept branches »), le trésor des sept abbayes cauchoises — Fécamp, Saint-Wandrille, Jumièges, Valmont, Cruchet-le-Valasse, Montivilliers, Saint-Georges-de-Boscherville — dort dans une borne de granit. La formule « Ad lapidem currebat olim regina » (« Vers la pierre jadis courait la reine ») livre par ses initiales le mot ALCOR : les sept abbayes reproduisent au sol les sept étoiles de la Grande Ourse, et la borne occupe la place d’Alcor, un peu à droite et au-dessous de Jumièges, au Mesnil-sous-Jumièges, près du manoir d’Agnès Sorel.",
+    "citation": {
+      "texte": "Josine, les moines du moyen âge étaient des gourdes.",
+      "source": "Chapitre XII, « Démence et génie »"
+    },
+    "sources": [
+      "https://fr.wikipedia.org/wiki/La_Comtesse_de_Cagliostro",
+      "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro",
+      "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_II",
+      "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_VIII",
+      "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII",
+      "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Épilogue"
+    ]
+  }
+]

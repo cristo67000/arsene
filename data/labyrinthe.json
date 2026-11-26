@@ -1,0 +1,1298 @@
+{
+  "depart": "arrestation",
+  "ailes": [
+    {
+      "id": "gentleman",
+      "nom": "Aile du Gentleman",
+      "couleur": "#d9b46a"
+    },
+    {
+      "id": "secrets",
+      "nom": "Aile des Secrets",
+      "couleur": "#a9bf82"
+    },
+    {
+      "id": "ombres",
+      "nom": "Aile des Ombres",
+      "couleur": "#cf6470"
+    },
+    {
+      "id": "masques",
+      "nom": "Aile des Masques",
+      "couleur": "#93b0cf"
+    },
+    {
+      "id": "cagliostro",
+      "nom": "Aile de la Cagliostro",
+      "couleur": "#cf95bb"
+    }
+  ],
+  "salles": [
+    {
+      "id": "arrestation",
+      "x": 3,
+      "y": 0,
+      "aile": "gentleman",
+      "oeuvre": "arrestation",
+      "nom": "Le pont de La Provence",
+      "decor": "En mer, à bord du transatlantique *La Provence*. La télégraphie sans fil crépite, un orage coupe la dépêche au milieu d’un nom.",
+      "trophee": "le kodak de miss Nelly",
+      "enigme": {
+        "type": "qcm",
+        "intro": "La dépêche disait : « Arsène Lupin à votre bord, première classe, cheveux blonds, blessure avant-bras droit, voyage seul, sous le nom de R… » Les passagers se dévisagent. C’est l’un d’eux, M. d’Andrézy, qui mène l’enquête et qui vous raconte toute l’histoire.",
+        "question": "Qui est Arsène Lupin ?",
+        "choix": [
+          "Rozaine, le seul passager seul dont le nom commence par R",
+          "Le commandant, que nul ne soupçonnerait",
+          "Celui qui raconte l’histoire",
+          "Personne : la dépêche est une farce"
+        ],
+        "bon": 2,
+        "indices": [
+          "Méfiez-vous de celui qui tient la plume.",
+          "Le narrateur mène l’enquête avec trop de plaisir. Et le R de la dépêche ? Un prénom d’emprunt suffit."
+        ],
+        "apres": "Bernard d’Andrézy et Arsène Lupin ne font qu’un : le narrateur s’arrête lui-même à la dernière page, sur le quai de New York, cueilli par Ganimard. Leblanc vient d’inventer un héros — et de l’enfermer. Il lui faudra bien le faire sortir."
+      }
+    },
+    {
+      "id": "cab-presse",
+      "x": 5,
+      "y": 0,
+      "aile": "gentleman",
+      "sorte": "cabinet",
+      "nom": "Le kiosque à journaux",
+      "decor": "Un kiosque du boulevard, sous un bec de gaz. Entre *Le Petit Journal* et *L’Illustration*, une revue toute neuve à couverture en couleurs.",
+      "cabinet": {
+        "titre": "Je sais tout, 15 juillet 1905",
+        "texte": [
+          "C’est une commande. L’éditeur Pierre Lafitte veut pour son magazine un héros français qui tienne tête au Sherlock Holmes du *Strand* ; il s’adresse à un romancier de quarante ans, estimé et peu lu, Maurice Leblanc. La nouvelle paraît en juillet 1905. Le succès décide du reste : Leblanc ne quittera plus son personnage — il dira même que Lupin le suit partout comme une ombre.",
+          "Tout le labyrinthe sort de ce kiosque."
+        ],
+        "lien": "#/epoque",
+        "libelle": "Entrer dans la Belle Époque"
+      }
+    },
+    {
+      "id": "en-prison",
+      "x": 2,
+      "y": 1,
+      "aile": "gentleman",
+      "oeuvre": "en-prison",
+      "nom": "La cellule de la Santé",
+      "decor": "Prison de la Santé. Une cellule, une table, du papier à lettres — et un détenu qui correspond beaucoup.",
+      "trophee": "un cigare du détenu, bagué d’or",
+      "enigme": {
+        "type": "qcm",
+        "intro": "De sa cellule, Lupin écrit au baron Cahorn, enfermé dans son château du Malaquis au milieu de la Seine : qu’il lui expédie ses Rubens et son Watteau, faute de quoi il viendra les chercher lui-même dans la nuit du 27 septembre. Le baron, affolé, court chercher du secours.",
+        "question": "Comment cambriole-t-on un château imprenable sans sortir de prison ?",
+        "choix": [
+          "En corrompant les gardiens de la Santé pour une nuit",
+          "En amenant la victime à faire entrer elle-même, chez elle, ceux qui la voleront",
+          "Par un souterrain oublié sous la Seine",
+          "On ne le cambriole pas : la lettre n’était qu’une plaisanterie"
+        ],
+        "bon": 1,
+        "indices": [
+          "La lettre n’annonce pas le vol : elle le prépare.",
+          "Un homme qui a peur ouvre sa porte à ceux qui promettent de le garder."
+        ],
+        "apres": "La lettre est le premier outil du cambriolage : c’est la peur du baron qui fait entrer au Malaquis un faux Ganimard, signalé tout exprès par le journal du pays. Lupin, lui, n’a pas bougé de sa cellule, et l’explique au vrai avec une courtoisie parfaite."
+      }
+    },
+    {
+      "id": "evasion",
+      "x": 1,
+      "y": 1,
+      "aile": "gentleman",
+      "oeuvre": "evasion",
+      "nom": "La cour d’assises",
+      "decor": "Le Palais de Justice, salle des assises. Lupin a prévenu tout le monde, magistrats compris : il n’assistera pas à son procès.",
+      "trophee": "une paire de menottes, fermées et vides",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Le jour venu, l’homme qu’on amène dans le box est voûté, hébété, l’œil éteint. Ganimard se lève et jure : ce n’est pas Lupin. On croit à une substitution, on relâche le malheureux — un certain Baudru Désiré.",
+        "question": "Qui était dans le box ?",
+        "choix": [
+          "Un vagabond payé pour prendre sa place",
+          "Un gardien complice, grimé",
+          "Lupin lui-même, qui s’était rendu méconnaissable",
+          "Un mannequin de cire, comme chez Grévin"
+        ],
+        "bon": 2,
+        "indices": [
+          "Lupin tient toujours parole — à la lettre.",
+          "« N’assister pas à son procès » : et si l’on y assistait sans y être reconnu ?"
+        ],
+        "apres": "Des mois de régime, de mimique travaillée, quelques injections : Lupin s’est fabriqué un autre visage et s’est fait acquitter d’être lui-même. « Pourquoi, dit-il, aurais-je une apparence définie ? »"
+      }
+    },
+    {
+      "id": "mysterieux-voyageur",
+      "x": 4,
+      "y": 1,
+      "aile": "gentleman",
+      "oeuvre": "mysterieux-voyageur",
+      "nom": "Le rapide de Rouen",
+      "decor": "Gare Saint-Lazare, un compartiment de première. Le train s’ébranle ; un homme saute sur le marchepied au dernier moment.",
+      "trophee": "un billet de première Paris–Rouen, poinçonné",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Dans le tunnel, l’inconnu se jette sur le voyageur assoupi, le bâillonne, le ligote et lui prend son portefeuille. La dame du compartiment s’évanouit : elle a cru reconnaître, dit-elle, Arsène Lupin.",
+        "question": "Qui est le voyageur ligoté sur la banquette ?",
+        "choix": [
+          "Ganimard, en congé",
+          "Un banquier de Rouen",
+          "Arsène Lupin en personne",
+          "Le narrateur, Maurice Leblanc"
+        ],
+        "bon": 2,
+        "indices": [
+          "La dame se trompe d’homme.",
+          "Le volé a d’excellentes raisons de ne pas vouloir qu’on ouvre son portefeuille."
+        ],
+        "apres": "Le volé, c’est Lupin — et le voilà contraint de mener lui-même, en automobile, avec les gendarmes, la chasse à son voleur, pour reprendre ses papiers avant qu’on ne les lise. Leblanc adore ce renversement : le cambrioleur cambriolé."
+      }
+    },
+    {
+      "id": "collier-de-la-reine",
+      "x": 0,
+      "y": 2,
+      "aile": "gentleman",
+      "oeuvre": "collier-de-la-reine",
+      "nom": "Le cabinet du collier",
+      "decor": "Un hôtel du faubourg Saint-Germain. Derrière la chambre des maîtres, un cabinet sans fenêtre, verrouillé chaque soir, où dort le collier de la Reine.",
+      "trophee": "une pierre du collier, dessertie",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Au matin, le collier a disparu. La porte du cabinet était fermée au verrou de l’intérieur de la chambre, où dormaient le comte et la comtesse. La seule autre ouverture est un vasistas étroit, qui donne sur une courette — et, en face, sur la cuisine d’une parente pauvre recueillie par charité, Henriette, et de son petit garçon.",
+        "question": "Par où le voleur est-il passé ?",
+        "choix": [
+          "Par la porte : le comte a volé son propre collier",
+          "Par le vasistas — il fallait pour cela la taille d’un enfant",
+          "Par la cheminée du cabinet",
+          "Par nulle part : le collier n’a jamais quitté le coffret"
+        ],
+        "bon": 1,
+        "indices": [
+          "Mesurez l’ouverture, puis regardez qui habite en face.",
+          "Le petit garçon a six ans, et il voit sa mère traitée en domestique."
+        ],
+        "apres": "Un enfant de six ans, Raoul, a jeté une planche d’une fenêtre à l’autre et s’est glissé par le vasistas. Des années plus tard, un invité raconte la scène au comte avec trop de détails pour ne pas l’avoir vécue. C’est le premier vol d’Arsène Lupin — et il mène, par un long couloir, à sa jeunesse."
+      }
+    },
+    {
+      "id": "sept-de-coeur",
+      "x": 2,
+      "y": 2,
+      "aile": "gentleman",
+      "oeuvre": "sept-de-coeur",
+      "nom": "Le Sept de cœur",
+      "decor": "Neuilly, la nuit. Sur la table du narrateur, une carte à jouer : un sept de cœur dont les sept points sont percés d’un trou.",
+      "trophee": "un sept de cœur percé de sept trous",
+      "enigme": {
+        "type": "code",
+        "intro": "Une carte percée est une grille : posée sur le bon motif, elle ne laisse voir que ce qu’il faut. Voici une mosaïque de lettres. Posez-y le sept de cœur.",
+        "figure": {
+          "sorte": "carte7",
+          "grille": [
+            "LUA",
+            "RCS",
+            "OEM",
+            "NIT",
+            "BVE"
+          ],
+          "trous": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            12,
+            14
+          ]
+        },
+        "question": "Quel nom la carte fait-elle paraître ?",
+        "reponses": [
+          "lacombe",
+          "louis lacombe"
+        ],
+        "amorce": "Sept lettres…",
+        "indices": [
+          "Posez la carte, puis lisez les trous de gauche à droite et de haut en bas.",
+          "C’est le nom d’un ingénieur disparu."
+        ],
+        "apres": "Louis Lacombe, l’ingénieur assassiné dont on a volé les plans : ceux d’un sous-marin, le *Sept-de-Cœur*. Dans la nouvelle, la carte percée ouvre un coffre dissimulé dans une mosaïque. C’est aussi le récit où le narrateur fait la connaissance de celui dont il deviendra l’historiographe."
+      }
+    },
+    {
+      "id": "coffre-fort-imbert",
+      "x": 5,
+      "y": 2,
+      "aile": "gentleman",
+      "oeuvre": "coffre-fort-imbert",
+      "nom": "Le coffre de madame Imbert",
+      "decor": "Un grand appartement, des dîners, des créanciers patients. Tout Paris sait que le coffre des Imbert contient cent millions.",
+      "trophee": "une liasse de titres, magnifiquement faux",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Lupin débute. Il se fait engager comme secrétaire chez les Imbert, gagne leur confiance, prend l’empreinte des clefs et, une nuit, vide le coffre. Madame Imbert lui avait même emprunté quinze cents francs, qu’elle ne lui a jamais rendus.",
+        "question": "Qu’a-t-il trouvé dans le coffre ?",
+        "choix": [
+          "Cent millions en titres au porteur",
+          "Rien du tout : le coffre était vide",
+          "Des titres faux — toute la fortune était une escroquerie",
+          "Les lettres compromettantes d’un ministre"
+        ],
+        "bon": 2,
+        "indices": [
+          "Pourquoi des millionnaires emprunteraient-ils quinze cents francs à leur secrétaire ?",
+          "Leblanc pense à une célèbre affaire de 1902 : l’héritage imaginaire de Thérèse Humbert."
+        ],
+        "apres": "Les titres étaient faux : les Imbert vivaient à crédit sur un héritage qui n’existait pas. Lupin a servi de voleur providentiel — et il y a laissé quinze cents francs. « La seule fois de ma vie où j’aie été roulé », dit-il."
+      }
+    },
+    {
+      "id": "perle-noire",
+      "x": 6,
+      "y": 2,
+      "aile": "gentleman",
+      "oeuvre": "perle-noire",
+      "nom": "La chambre de la comtesse",
+      "decor": "Une nuit, avenue Hoche. Lupin entre sans bruit chez une ancienne comtesse dont la dernière richesse est une perle noire.",
+      "trophee": "la perle noire",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Il connaît le plan de l’appartement, l’heure, la cachette. Il avance à tâtons dans la chambre, sa main rencontre le lit…",
+        "question": "Que trouve le cambrioleur ?",
+        "choix": [
+          "La comtesse, éveillée, un revolver à la main",
+          "Un cadavre : on a tué avant lui, et la perle n’est plus là",
+          "Ganimard, assis dans un fauteuil",
+          "La perle, à sa place — et fausse"
+        ],
+        "bon": 1,
+        "indices": [
+          "Quelqu’un est venu avant lui, et pas en gentleman.",
+          "Lupin vole. Il ne tue pas — mais d’autres n’ont pas ses scrupules."
+        ],
+        "apres": "Devancé par un assassin, Lupin se retrouve dans le rôle du policier : il faut découvrir le coupable, puis lui faire dire où il a caché la perle. Il y mettra plus de talent que la Sûreté — et gardera le bijou."
+      }
+    },
+    {
+      "id": "herlock-sholmes-arrive-trop-tard",
+      "x": 3,
+      "y": 3,
+      "aile": "gentleman",
+      "oeuvre": "herlock-sholmes-arrive-trop-tard",
+      "nom": "Thibermesnil",
+      "decor": "Le château de Thibermesnil, en pays de Caux. Deux rois y ont laissé chacun une phrase sur le souterrain qui mène à la chapelle.",
+      "trophee": "la montre de Herlock Sholmès",
+      "enigme": {
+        "type": "sequence",
+        "style": "pierre",
+        "intro": [
+          "Henri IV : « La hache tournoie dans l’air qui frémit, mais l’aile s’ouvre, et l’on va jusqu’à Dieu. » Louis XVI, de sa main, en marge : « Thibermesnil 2-6-12. »",
+          "Sur le bandeau de la bibliothèque, le nom du château est sculpté en relief."
+        ],
+        "question": "Pressez les lettres qui ouvrent le passage, dans l’ordre.",
+        "touches": [
+          "T",
+          "H",
+          "I",
+          "B",
+          "E",
+          "R",
+          "M",
+          "E",
+          "S",
+          "N",
+          "I",
+          "L"
+        ],
+        "bon": [
+          1,
+          5,
+          11
+        ],
+        "indices": [
+          "Lisez la phrase du roi à voix haute : la hache, l’air, l’aile.",
+          "Hache, air, aile : H, R, L — la deuxième, la sixième et la douzième lettre de THIBERMESNIL."
+        ],
+        "apres": "H tourne, R frémit, L s’ouvre : le panneau pivote. Lupin a trouvé en une nuit ; le grand détective anglais, convoqué par le châtelain, arrive le lendemain — trop tard. Les deux hommes se croisent sur la route, se saluent, et Lupin repart avec la montre de Sholmès. Le duel est ouvert."
+      }
+    },
+    {
+      "id": "cab-surete",
+      "x": 6,
+      "y": 3,
+      "aile": "gentleman",
+      "sorte": "cabinet",
+      "nom": "Le service anthropométrique",
+      "decor": "Sous les combles du Palais de Justice. Des toises, des compas d’épaisseur, des milliers de fiches en carton.",
+      "cabinet": {
+        "titre": "Mesurer un homme",
+        "texte": [
+          "Depuis les années 1880, Alphonse Bertillon mesure les prévenus : taille, envergure, oreille droite, pied gauche, médius. Neuf chiffres et une photographie de face et de profil suffisent, croit-on, à retrouver n’importe qui sous n’importe quel nom.",
+          "Lupin s’en moque ouvertement : il a « passé » chez Bertillon, et il a changé depuis, dit-il, jusqu’à son écriture et à la forme de son visage. Tout le personnage est une réponse insolente à cette police nouvelle, qui croit qu’un homme tient dans une fiche."
+        ],
+        "lien": "#/epoque",
+        "libelle": "La police de la Belle Époque"
+      }
+    },
+    {
+      "id": "lampe-juive",
+      "x": 1,
+      "y": 3,
+      "aile": "gentleman",
+      "oeuvre": "lampe-juive",
+      "nom": "La Lampe juive",
+      "decor": "Un hôtel particulier, rue Murillo. Dans la chambre des enfants, un alphabet illustré auquel on a découpé des lettres.",
+      "trophee": "un alphabet d’enfant, mutilé",
+      "enigme": {
+        "type": "code",
+        "intro": "Herlock Sholmès a relevé ce qu’on a découpé dans l’album : un mot entier, « samedi », puis des lettres isolées et trois chiffres. Quelqu’un dans la maison compose des messages. Un alphabet ne contient chaque lettre qu’une fois : celle qui sert deux fois dans un mot n’a pu être découpée qu’une fois.",
+        "figure": {
+          "sorte": "document",
+          "titre": "Lettres et chiffres manquants",
+          "lignes": [
+            "C D E H N O P R Z",
+            "2 3 7"
+          ],
+          "note": "Sept de ces lettres, dont une sert deux fois, font un ordre de huit lettres."
+        },
+        "question": "Quel mot Sholmès lit-il d’abord ?",
+        "reponses": [
+          "repondez",
+          "repondez ch 237",
+          "repondez ch"
+        ],
+        "amorce": "Huit lettres…",
+        "indices": [
+          "C’est un verbe à l’impératif ; le E y revient deux fois.",
+          "R, E, P, O, N, D, (E), Z."
+        ],
+        "apres": "« RÉPOND.Z — CH — 237 » : répondre samedi, à une adresse chiffrée. Sholmès tient le fil, le suit jusqu’au bout, démasque le coupable — et comprend trop tard que Lupin, cette fois, ne volait pas : il protégeait une femme. Avoir raison n’est pas toujours avoir bien fait."
+      }
+    },
+    {
+      "id": "dame-blonde",
+      "x": 2,
+      "y": 4,
+      "aile": "gentleman",
+      "oeuvre": "dame-blonde",
+      "nom": "La Dame blonde",
+      "decor": "Paris. Un secrétaire d’acajou qui contient un billet de loterie gagnant ; un diamant bleu ; et partout, la même femme blonde, qui entre dans des maisons d’où elle ne ressort pas.",
+      "trophee": "le diamant bleu",
+      "enigme": {
+        "type": "qcm",
+        "intro": "La police cerne l’immeuble, fouille chaque étage : personne. La Dame blonde s’est évaporée, comme les fois précédentes, d’une maison sans autre issue. Herlock Sholmès, appelé de Londres, ne regarde pas les serrures. Il demande les titres de propriété.",
+        "question": "Qu’ont en commun toutes ces maisons ?",
+        "choix": [
+          "Elles donnent sur le même égout",
+          "Elles appartiennent toutes à Lupin, sous des prête-noms",
+          "Le même architecte les a bâties ou remaniées",
+          "Leurs concierges sont de la même famille"
+        ],
+        "bon": 2,
+        "indices": [
+          "Sholmès consulte un annuaire du bâtiment.",
+          "Un passage secret, il faut bien que quelqu’un le construise."
+        ],
+        "apres": "Un seul architecte, Lucien Destange, a travaillé à toutes ces maisons — et y a ménagé, pour un client très particulier, des issues dérobées. La Dame blonde est sa propre fille. Sholmès arrête Lupin ; Lupin s’évade le jour même et vient le saluer au départ du bateau."
+      }
+    },
+    {
+      "id": "cab-athenee",
+      "x": 4,
+      "y": 4,
+      "aile": "gentleman",
+      "sorte": "cabinet",
+      "nom": "La loge de l’Athénée",
+      "decor": "Octobre 1908, théâtre de l’Athénée. Les trois coups. Dans la salle, on vient voir si Lupin, en chair et en os, sera aussi bien que dans *Je sais tout*.",
+      "cabinet": {
+        "titre": "Lupin monte sur les planches",
+        "texte": [
+          "La pièce *Arsène Lupin*, écrite par Maurice Leblanc avec Francis de Croisset, donne au personnage un visage pour vingt ans : celui du comédien André Brulé, habit, monocle et désinvolture. Lupin y est le duc de Charmerace, et le policier s’appelle Guerchard.",
+          "Le théâtre fixe la silhouette que les illustrateurs reprendront : le haut-de-forme, la cape, la canne. À votre tour d’entrer en scène."
+        ],
+        "lien": "#/theatre",
+        "libelle": "Passer au Théâtre"
+      }
+    },
+    {
+      "id": "cab-cagliostro",
+      "x": 0,
+      "y": 4,
+      "aile": "cagliostro",
+      "sorte": "cabinet",
+      "nom": "Le couloir des origines",
+      "decor": "Un long couloir sans porte, qui descend. Aux murs, des gravures du siècle des Lumières : un homme au regard levé, la main sur le cœur.",
+      "cabinet": {
+        "titre": "Joseph Balsamo, dit Cagliostro",
+        "texte": [
+          "Le vrai Cagliostro (1743-1795) fut guérisseur, alchimiste, fondateur d’une maçonnerie « égyptienne », compromis dans l’affaire du collier de la reine et mort prisonnier de l’Inquisition. La légende lui prêtait le secret de ne pas vieillir.",
+          "Leblanc s’en empare en 1924 : il invente à Lupin une jeunesse, et à Cagliostro une fille — ou une descendante, ou une aventurière qui en porte le masque. Le collier de la reine, volé par un enfant de six ans, menait donc ici."
+        ],
+        "lien": "#/arcanes",
+        "libelle": "Ouvrir les Arcanes"
+      }
+    },
+    {
+      "id": "aiguille-creuse",
+      "x": 3,
+      "y": 5,
+      "aile": "secrets",
+      "oeuvre": "aiguille-creuse",
+      "nom": "L’Aiguille creuse",
+      "decor": "Les falaises d’Étretat, au jour levant. Un lycéen de dix-sept ans, Isidore Beautrelet, tient un papier couvert de chiffres et de points qu’un roi, dit-on, a transmis à un autre.",
+      "trophee": "le document de l’Aiguille",
+      "enigme": {
+        "type": "code",
+        "intro": "Le document original compte cinq lignes. En voici trois, recomposées selon son principe ; Beautrelet a déjà percé la première.",
+        "figure": {
+          "sorte": "document",
+          "titre": "Le document",
+          "lignes": [
+            "2. 1.1. . 2..2.1.",
+            ".45. .2 .4.. .2 ..2.4..2",
+            "13.53..2 ..25.2"
+          ],
+          "note": "Première ligne, lue par Beautrelet : EN AVAL D ETRETAT."
+        },
+        "question": "Que dit la dernière ligne ?",
+        "reponses": [
+          "aiguille creuse",
+          "l aiguille creuse",
+          "aiguillecreuse"
+        ],
+        "amorce": "Deux mots…",
+        "indices": [
+          "Comparez la première ligne et sa lecture : que deviennent les voyelles ? et les consonnes ?",
+          "1 = A, 2 = E, 3 = I, 4 = O, 5 = U ; chaque point est une consonne. La dernière ligne commence donc par A, I, ., U, I…"
+        ],
+        "apres": [
+          "Les voyelles sont des chiffres, les consonnes des points. « En aval d’Étretat… sous le fort de Fréfossé… Aiguille creuse » : le rocher de quatre-vingts mètres qui se dresse devant la falaise est évidé comme une tour, et les rois de France, de siècle en siècle, s’en sont transmis le secret.",
+          "Lupin en a fait son coffre-fort et son musée. C’est le sommet de la série — et la salle d’où partent le plus de couloirs."
+        ]
+      }
+    },
+    {
+      "id": "cab-etretat",
+      "x": 2,
+      "y": 5,
+      "aile": "secrets",
+      "sorte": "cabinet",
+      "nom": "Le triangle cauchois",
+      "decor": "Une carte d’état-major épinglée au mur. Trois villes cerclées de rouge : Rouen, Dieppe, Le Havre.",
+      "cabinet": {
+        "titre": "Un pays plutôt qu’un décor",
+        "texte": [
+          "« Toute l’histoire de France tient dans ce triangle », fait dire Leblanc à ses personnages. Né à Rouen, familier d’Étretat où il achètera une maison, il loge ses plus grands secrets entre la Seine et la mer : l’Aiguille, les sept abbayes, Tancarville, Jumièges.",
+          "Plus tard, des lecteurs ont voulu voir dans cette géographie un tracé volontaire, une géométrie sacrée posée sur le pays de Caux. Les Arcanes exposent ces lectures — et les tiennent à distance de ce que dit le texte."
+        ],
+        "lien": "#/arcanes",
+        "libelle": "Ouvrir les Arcanes"
+      }
+    },
+    {
+      "id": "huit-cent-treize",
+      "x": 3,
+      "y": 6,
+      "aile": "secrets",
+      "oeuvre": "huit-cent-treize",
+      "nom": "813",
+      "decor": "Le vieux château de Veldenz, aux marches de l’Allemagne. Une galerie de douze salles ; dans la dernière, une horloge arrêtée. Deux indices, que l’on s’arrache depuis le début : le mot APOON et le nombre 813.",
+      "trophee": "une lettre scellée, que l’empereur d’Allemagne voudrait beaucoup",
+      "enigme": {
+        "type": "sequence",
+        "style": "horloge",
+        "intro": "APOON : il manque deux lettres à un nom d’empereur — c’est la salle qu’il occupa. Reste 813. Ce n’est ni une date ni une somme d’argent ; mais additionnez ses chiffres, puis regardez le cadran.",
+        "question": "Faites jouer le mécanisme de l’horloge.",
+        "touches": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ],
+        "bon": [
+          7,
+          0,
+          2
+        ],
+        "indices": [
+          "8 + 1 + 3 = 12 : il s’agit bien des heures du cadran.",
+          "Pressez le VIII, puis le I, puis le III."
+        ],
+        "apres": [
+          "Huit, un, trois : le cadran bascule et livre sa cachette. Derrière, des lettres capables d’ébranler l’Europe — et Lupin, qui joue ici sa partie la plus haute, face au Kaiser en personne.",
+          "C’est aussi son roman le plus noir : il y est tour à tour prince Sernine et chef de la Sûreté, et il y perd presque tout."
+        ]
+      }
+    },
+    {
+      "id": "bouchon-de-cristal",
+      "x": 5,
+      "y": 6,
+      "aile": "secrets",
+      "oeuvre": "bouchon-de-cristal",
+      "nom": "Le Bouchon de cristal",
+      "decor": "Enghien, la villa du député Daubrecq. Un homme qui tient vingt-sept personnages de la République par une simple liste, et que personne n’a jamais pu fouiller avec succès.",
+      "trophee": "la liste des Vingt-Sept",
+      "enigme": {
+        "type": "qcm",
+        "intro": "On a retourné sa maison, découpé ses meubles, sondé ses murs. Lupin lui-même a volé un bouchon de carafe en cristal, creux — et vide. Daubrecq ne quitte jamais ses lunettes noires, posées sur un lorgnon. La liste est sur lui ; elle l’a toujours été.",
+        "question": "Où Daubrecq cache-t-il la liste ?",
+        "choix": [
+          "Dans le pommeau de sa canne",
+          "Dans la doublure de son chapeau",
+          "Dans son œil de verre",
+          "Dans le boîtier de sa montre"
+        ],
+        "bon": 2,
+        "indices": [
+          "Pourquoi un homme porterait-il deux paires de verres l’une sur l’autre ?",
+          "Le « bouchon de cristal » n’est pas forcément dans une carafe."
+        ],
+        "apres": "Un œil artificiel, creux, en cristal : la meilleure cachette est celle qu’on regarde en face sans la voir. Lupin, humilié tout le long du livre par plus retors que lui, ne l’emporte qu’à la dernière heure — celle où l’on dresse la guillotine pour l’un des siens."
+      }
+    },
+    {
+      "id": "confidences",
+      "x": 6,
+      "y": 5,
+      "aile": "secrets",
+      "oeuvre": "confidences",
+      "nom": "Le salon des Confidences",
+      "decor": "Un fumoir, tard. Lupin raconte. Par la fenêtre d’en face, un rayon de soleil renvoyé par un miroir danse sur le mur, par saccades.",
+      "trophee": "un petit miroir de poche",
+      "enigme": {
+        "type": "code",
+        "intro": "Lupin compte les éclats à voix haute. « C’est un alphabet d’écolier, dit-il : autant de coups que le rang de la lettre. » Le message est long, et plein de fautes d’orthographe ; ce sont elles qui comptent. Voici, à leur rang, les quatre lettres fautives.",
+        "figure": {
+          "sorte": "document",
+          "titre": "Les éclats, comptés",
+          "lignes": [
+            "5 — 20 — 14 — 1"
+          ]
+        },
+        "question": "Quel mot le soleil épelle-t-il ?",
+        "reponses": [
+          "etna"
+        ],
+        "amorce": "Quatre lettres…",
+        "indices": [
+          "A = 1, B = 2, C = 3…",
+          "La cinquième lettre, la vingtième, la quatorzième, la première."
+        ],
+        "apres": "ETNA — dans *Les Jeux du soleil*, première des neuf confidences, les quatre fautes d’un message épelé par des reflets donnent le nom d’un cheval, qui est aussi le mot d’un coffre. Les huit autres récits attendent dans le dossier."
+      }
+    },
+    {
+      "id": "signe-de-l-ombre",
+      "x": 6,
+      "y": 4,
+      "aile": "secrets",
+      "oeuvre": "signe-de-l-ombre",
+      "nom": "Le Signe de l’ombre",
+      "decor": "Passy, un jardin clos entre de vieux murs. Un tableau médiocre le représente exactement : une rotonde, un puits, un bassin, un cadran solaire.",
+      "trophee": "un diamant, tiré d’une pierre de cadran",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Le tableau est daté « 15-4-2 » : le 15 avril de l’an II. Ce jour-là, en pleine Terreur, un fermier général avait été arrêté ; il avait eu le temps de cacher sa fortune. Son fils, devenu fou, a peint le jardin, puis il est revenu s’y asseoir chaque 15 avril, sans un mot, les yeux fixés sur un seul point. Ses descendants viennent encore, par habitude, et ne regardent plus rien.",
+        "question": "Que regardait le fou ?",
+        "choix": [
+          "Le puits, où l’on descend par une échelle de fer",
+          "Le bassin, qu’il suffirait de vider",
+          "Le cadran solaire, et l’ombre qui s’y déplace",
+          "La rotonde, dont une dalle sonne creux"
+        ],
+        "bon": 2,
+        "indices": [
+          "Le titre du récit vous le souffle.",
+          "Une seule de ces quatre choses change d’heure en heure."
+        ],
+        "apres": "Le 2 de « 15-4-2 » est aussi une heure : à deux heures, l’ombre du style vient toucher une cassure du marbre, où le fermier général avait glissé ses diamants. Le 15 avril n’est qu’un anniversaire — l’ombre passe là tous les jours, et Leblanc se fait lui-même l’objection. Depuis un siècle, il ne manquait pas le soleil : il manquait quelqu’un pour lire."
+      }
+    },
+    {
+      "id": "comtesse-de-cagliostro",
+      "x": 0,
+      "y": 6,
+      "aile": "cagliostro",
+      "oeuvre": "comtesse-de-cagliostro",
+      "nom": "La Comtesse de Cagliostro",
+      "decor": "1894. Raoul d’Andrésy a vingt ans et pas encore de nom de guerre. Sur une carte du pays de Caux, il vient de pointer sept abbayes.",
+      "trophee": "une branche du chandelier à sept branches",
+      "enigme": {
+        "type": "code",
+        "intro": [
+          "Sept abbayes, sept points : reliez-les, et la Grande Ourse se dessine sur la Normandie. Le trésor des moines n’est dans aucune. Une formule latine, léguée avec le secret, dit où chercher :",
+          "« Ad lapidem currebat olim regina » — vers la pierre courait jadis la reine."
+        ],
+        "figure": {
+          "sorte": "ourse",
+          "points": [
+            {
+              "x": 40,
+              "y": 62,
+              "nom": ""
+            },
+            {
+              "x": 92,
+              "y": 44,
+              "nom": ""
+            },
+            {
+              "x": 136,
+              "y": 66,
+              "nom": ""
+            },
+            {
+              "x": 186,
+              "y": 84,
+              "nom": ""
+            },
+            {
+              "x": 196,
+              "y": 138,
+              "nom": ""
+            },
+            {
+              "x": 270,
+              "y": 146,
+              "nom": ""
+            },
+            {
+              "x": 282,
+              "y": 92,
+              "nom": ""
+            },
+            {
+              "x": 99,
+              "y": 35,
+              "nom": "?",
+              "discret": true,
+              "dx": 6,
+              "dy": -4
+            }
+          ],
+          "alt": "Sept étoiles disposées comme la Grande Ourse et une huitième, minuscule, près de la deuxième"
+        },
+        "question": "Quel nom d’étoile la formule cache-t-elle ?",
+        "reponses": [
+          "alcor"
+        ],
+        "amorce": "Cinq lettres…",
+        "indices": [
+          "Ne traduisez pas : regardez les mots latins un à un.",
+          "Prenez la première lettre de chacun des cinq mots."
+        ],
+        "apres": [
+          "A, L, C, O, R : Alcor, la petite étoile collée à Mizar, celle qui servait jadis à éprouver la vue. Le trésor est là où tomberait Alcor sur la carte — sous une borne, la « pierre de la reine ».",
+          "Leblanc donne ainsi à Lupin, vingt ans après, une origine : un premier amour, un premier adversaire, la femme qui lui apprend tout, y compris la cruauté dont il ne voudra pas."
+        ]
+      }
+    },
+    {
+      "id": "eclat-d-obus",
+      "x": 6,
+      "y": 7,
+      "aile": "ombres",
+      "oeuvre": "eclat-d-obus",
+      "nom": "L’Éclat d’obus",
+      "decor": "Août 1914, un château lorrain à quelques kilomètres de la frontière. La Belle Époque finit ici, d’un coup.",
+      "trophee": "un éclat d’obus, encore tiède",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Le château d’Ornequin tombe aux mains de l’ennemi dès les premières heures, sans que personne ait vu passer un soldat sur la route. Tout était prêt depuis des années.",
+        "question": "Par où sont-ils venus ?",
+        "choix": [
+          "Par un tunnel creusé de longue date sous la frontière",
+          "En ballon dirigeable, de nuit",
+          "Déguisés en moissonneurs",
+          "Par la rivière, en barques plates"
+        ],
+        "bon": 0,
+        "indices": [
+          "La guerre que raconte Leblanc a été préparée en temps de paix, et par en dessous.",
+          "Encore un souterrain — mais celui-ci ne mène à aucun trésor."
+        ],
+        "apres": "Un tunnel, percé en pleine paix. Leblanc écrit en 1915 un roman de guerre et d’espionnage où Lupin n’avait d’abord aucune part : il n’y fera qu’une apparition, ajoutée dans une édition ultérieure. Le ton a changé ; les souterrains ne sont plus un jeu."
+      }
+    },
+    {
+      "id": "cab-phono",
+      "x": 6,
+      "y": 8,
+      "aile": "ombres",
+      "sorte": "cabinet",
+      "nom": "Le salon au phonographe",
+      "decor": "Un salon dont on a fermé les volets. Sur un guéridon, un phonographe à pavillon ; à côté, une pile de disques qu’on n’a pas eu le cœur de ranger.",
+      "cabinet": {
+        "titre": "Ce qui reste d’une époque",
+        "texte": [
+          "La valse lente, la harpe, la voix de Caruso gravée dans la cire : la Belle Époque est la première dont on ait gardé le son. Les disques d’avant 1914 grésillent, et c’est ce grésillement qui serre le cœur.",
+          "Le salon de musique de cette application en fait tourner sept, authentiques, à côté de Satie, de Debussy et de Fauré."
+        ],
+        "lien": "#/musique",
+        "libelle": "Remonter le phonographe"
+      }
+    },
+    {
+      "id": "triangle-d-or",
+      "x": 5,
+      "y": 8,
+      "aile": "ombres",
+      "oeuvre": "triangle-d-or",
+      "nom": "Le Triangle d’or",
+      "decor": "Paris en guerre, un jardin de Passy qui descend vers la Seine. Trois cents millions en or français ont disparu entre ces murs.",
+      "trophee": "un louis d’or, plein de sable",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Des sacs d’or par centaines, qu’on a vus entrer et qu’on n’a jamais vus sortir. On a sondé la maison, vidé le bassin, fouillé la berge. Don Luis Perenna arrive, regarde le jardin une minute, et sourit.",
+        "question": "Où est l’or ?",
+        "choix": [
+          "Fondu dans les grilles du jardin, repeintes en noir",
+          "Au fond de la Seine, dans une péniche coulée",
+          "Sous un tas de sable, en pleine vue, où tout le monde passe",
+          "Dans le cercueil d’un faux enterrement"
+        ],
+        "bon": 2,
+        "indices": [
+          "La Lettre volée d’Edgar Poe : ce qu’on cache le mieux est ce qu’on ne cache pas.",
+          "Qu’y a-t-il de plus banal, sur un quai, qu’un tas de sable ?"
+        ],
+        "apres": "Les sacs dorment sous un tas de sable que chacun contourne depuis des mois. Lupin rend l’or à la France en guerre : le cambrioleur est devenu patriote, et don Luis Perenna, grand d’Espagne, légionnaire, prend la place du gentleman."
+      }
+    },
+    {
+      "id": "ile-aux-trente-cercueils",
+      "x": 4,
+      "y": 8,
+      "aile": "ombres",
+      "oeuvre": "ile-aux-trente-cercueils",
+      "nom": "L’Île aux trente cercueils",
+      "decor": "Sarek, au large de la Bretagne : trente écueils, des dolmens, une prophétie en vers qui annonce quatre femmes en croix et « la Pierre-Dieu qui donne mort ou vie ».",
+      "trophee": "un éclat de la Pierre-Dieu, sous plomb",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Depuis des siècles on se transmet sur l’île le culte d’une dalle qui brûle ceux qui la touchent et guérit, dit-on, ceux qui savent s’en servir. Un fou sanguinaire croit accomplir la prophétie. Don Luis Perenna, lui, arrive en sous-marin — et en homme de 1917.",
+        "question": "Qu’est-ce, en vérité, que la Pierre-Dieu ?",
+        "choix": [
+          "Une météorite tombée au temps des druides",
+          "Un bloc de roche chargé de radium, venu jadis de Bohême",
+          "Une dalle creuse pleine d’or celte",
+          "Rien : une superstition entretenue par les prêtres"
+        ],
+        "bon": 1,
+        "indices": [
+          "Qu’a-t-on découvert en 1898 qui brûle la peau et passe pour guérir ?",
+          "Le minerai des Curie venait des mines de Joachimsthal, en Bohême."
+        ],
+        "apres": "La pierre miraculeuse est radioactive : le roman le plus sombre et le plus « celtique » de Leblanc dénoue le surnaturel par la science du jour. Tout le décor ésotérique — druides, dolmens, prophétie — est monté avec soin, puis démonté. C’est la méthode Lupin."
+      }
+    },
+    {
+      "id": "dents-du-tigre",
+      "x": 3,
+      "y": 7,
+      "aile": "ombres",
+      "oeuvre": "dents-du-tigre",
+      "nom": "Les Dents du tigre",
+      "decor": "Paris, après la guerre. Un testament de deux cents millions désigne, à défaut d’héritiers, un ancien légionnaire que la Préfecture regarde de très près : don Luis Perenna.",
+      "trophee": "une pomme, mordue par des dents trop bien rangées",
+      "enigme": {
+        "type": "code",
+        "intro": "Le préfet relit le nom sur la chemise du dossier. Onze lettres. Il lui semble les avoir déjà vues, dans un autre ordre.",
+        "figure": {
+          "sorte": "document",
+          "grave": true,
+          "lignes": [
+            "LUIS PERENNA"
+          ]
+        },
+        "question": "Remettez les lettres en ordre.",
+        "reponses": [
+          "arsene lupin",
+          "lupin arsene"
+        ],
+        "amorce": "Un prénom, un nom…",
+        "indices": [
+          "Onze lettres ; un prénom de six, un nom de cinq.",
+          "Vous êtes chez lui depuis le début."
+        ],
+        "apres": "LUIS PERENNA, ARSÈNE LUPIN : les mêmes onze lettres — comme PAUL SERNINE, le prince de *813*. Lupin signe ses masques ; il veut bien se cacher, non qu’on l’ignore. Le roman, lui, est une énorme machine criminelle où il est tour à tour l’enquêteur et le suspect."
+      }
+    },
+    {
+      "id": "huit-coups-de-l-horloge",
+      "x": 2,
+      "y": 8,
+      "aile": "masques",
+      "oeuvre": "huit-coups-de-l-horloge",
+      "nom": "Les Huit Coups de l’horloge",
+      "decor": "Un château abandonné depuis vingt ans. Dans le salon, une pendule arrêtée se remet en marche toute seule et sonne huit coups.",
+      "trophee": "une agrafe de corsage en cornaline",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Le prince Rénine propose un pacte à la jeune Hortense Daniel : sept autres aventures après celle-ci, jusqu’à ce que la même pendule sonne de nouveau huit heures, le 5 décembre. Ensuite, elle décidera. Dans le dernier récit, il lui faut retrouver un bijou porte-bonheur, volé jadis — et il le retrouve chez un antiquaire superstitieux, caché dans la statue de son enseigne.",
+        "question": "À quelle enseigne finit l’enquête ?",
+        "choix": [
+          "Au Dieu Mercure, patron des marchands — et des voleurs",
+          "À la Fortune, déesse des joueurs",
+          "Au Grand Saint-Antoine, qui fait retrouver les objets",
+          "Au Soleil d’or"
+        ],
+        "bon": 0,
+        "indices": [
+          "Quel dieu antique protège à la fois le commerce et le vol ?",
+          "Il porte des ailes aux talons."
+        ],
+        "apres": "*Au dieu Mercure* : une boutique d’antiquaire sous le signe du dieu des voleurs clôt le recueil — clin d’œil à peine voilé, puisque Rénine, Leblanc l’avoue dès la préface, n’est autre que Lupin. Huit récits brefs, huit mécanismes d’horlogerie."
+      }
+    },
+    {
+      "id": "demoiselle-aux-yeux-verts",
+      "x": 0,
+      "y": 7,
+      "aile": "masques",
+      "oeuvre": "demoiselle-aux-yeux-verts",
+      "nom": "La Demoiselle aux yeux verts",
+      "decor": "Un rapide de nuit vers la Côte d’Azur, trois morts dans un wagon, une jeune fille aux yeux de jade qui s’enfuit. Puis, très loin de là, un lac de montagne trop calme.",
+      "trophee": "une médaille romaine, verdie",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Tout le monde poursuit la demoiselle pour un secret d’enfance qu’elle a oublié : un domaine perdu, des vannes, une eau à laquelle on prête des vertus. Raoul de Limésy fait baisser le niveau du lac.",
+        "question": "Que découvre le lac en se vidant ?",
+        "choix": [
+          "Un galion et sa cargaison",
+          "Une ville thermale romaine, noyée avec sa source",
+          "L’entrée d’une mine d’or",
+          "Un cimetière mérovingien"
+        ],
+        "bon": 1,
+        "indices": [
+          "Les Romains bâtissaient volontiers autour des eaux qui soignent.",
+          "On parle d’une eau de jouvence."
+        ],
+        "apres": "Des thermes, un forum, des statues : une cité romaine dormait sous le lac, autour d’une source que l’on dit de jouvence — Leblanc lui prête, comme à la Pierre-Dieu, une radioactivité bienfaisante. La merveille est ancienne, l’explication est moderne."
+      }
+    },
+    {
+      "id": "agence-barnett",
+      "x": 1,
+      "y": 8,
+      "aile": "masques",
+      "oeuvre": "agence-barnett",
+      "nom": "L’Agence Barnett et Cie",
+      "decor": "Rue de Laborde, une porte vitrée : « Agence Barnett et Cie — Renseignements gratuits ». Un détective en redingote râpée, hilare, et un inspecteur nommé Béchoux qui ne peut plus se passer de lui.",
+      "trophee": "le prospectus de l’agence",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Jim Barnett résout tout, et vite. Il ne demande jamais un sou à ses clients : c’est écrit sur la porte, et il y tient. Pourtant il vit fort bien, et Béchoux enrage.",
+        "question": "Comment Barnett se paie-t-il ?",
+        "choix": [
+          "Il touche en secret une prime de la Préfecture",
+          "Il vend ses récits aux journaux",
+          "Il prélève discrètement sa part sur l’affaire elle-même",
+          "Il fait chanter les coupables"
+        ],
+        "bon": 2,
+        "indices": [
+          "Gratuit pour le client ne veut pas dire gratuit pour tout le monde.",
+          "À la fin de chaque enquête, il manque toujours quelque chose : un collier, des titres, une liasse."
+        ],
+        "apres": "Chaque enquête se solde par un petit prélèvement — sur le coupable, sur l’héritage, parfois sur le client. Barnett, c’est Lupin en détective privé : huit comédies policières où la morale boite avec beaucoup d’élégance."
+      }
+    },
+    {
+      "id": "demeure-mysterieuse",
+      "x": 0,
+      "y": 8,
+      "aile": "masques",
+      "oeuvre": "demeure-mysterieuse",
+      "nom": "La Demeure mystérieuse",
+      "decor": "Deux jeunes femmes enlevées à quelques jours d’écart, conduites dans un vieil hôtel, dépouillées de leurs diamants, relâchées. Toutes deux reconnaissent formellement le salon : celui du comte de Mélamare.",
+      "trophee": "une pendeloque de lustre, qui n’est pas du cristal",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Le comte et sa sœur jurent qu’ils n’y sont pour rien. Les meubles, les tentures, les objets, jusqu’à une marche qui grince : tout concorde. Et déjà, au siècle passé, des Mélamare ont été condamnés pour des crimes semblables, commis « chez eux », qu’ils niaient jusqu’à l’échafaud.",
+        "question": "Comment expliquer que tout accuse des innocents ?",
+        "choix": [
+          "Les Mélamare sont somnambules, de père en fils",
+          "Les domestiques louent l’hôtel en l’absence des maîtres",
+          "Il existe quelque part une seconde demeure, copie exacte de la première",
+          "Les témoins ont été hypnotisés"
+        ],
+        "bon": 2,
+        "indices": [
+          "Et si les victimes disaient vrai — et les Mélamare aussi ?",
+          "On peut copier une maison comme on copie un tableau."
+        ],
+        "apres": "Deux hôtels jumeaux : au XVIIIe siècle, un Mélamare fit bâtir et meubler pour sa maîtresse, une actrice, la copie exacte du sien. Congédiée, elle le mena à l’échafaud ; puis ses descendants, de génération en génération, ont commis leurs crimes dans le salon jumeau pour que l’original paie. Jean d’Enneris — encore un nom de Lupin — remonte la haine jusqu’à sa source, et trouve les diamants pendus parmi les cristaux d’un lustre."
+      }
+    },
+    {
+      "id": "barre-y-va",
+      "x": 0,
+      "y": 9,
+      "aile": "masques",
+      "oeuvre": "barre-y-va",
+      "nom": "La Barre-y-va",
+      "decor": "Un manoir normand au bord d’une petite rivière, près de Lillebonne et de l’estuaire de la Seine. Un vieillard y recueillait, de loin en loin, de la poudre d’or — et passait pour alchimiste.",
+      "trophee": "une pincée de poudre d’or",
+      "enigme": {
+        "type": "qcm",
+        "intro": "L’or n’apparaît dans la rivière que quelques jours par an, toujours les mêmes, en mars et en septembre. Le nom du domaine est lui-même un indice : la barre, en Normandie, c’est le mascaret, le flot qui remonte la Seine.",
+        "question": "D’où vient l’or de la rivière ?",
+        "choix": [
+          "D’une transmutation réussie dans le pigeonnier",
+          "D’un filon que la pluie ravine",
+          "D’un trésor ancien que l’eau, refoulée par les grandes marées, vient lécher",
+          "De pièces jetées là par un complice"
+        ],
+        "bon": 2,
+        "indices": [
+          "Quels jours la Seine coule-t-elle à l’envers ?",
+          "L’eau qui remonte passe où elle ne passe jamais d’ordinaire — et en rapporte quelque chose."
+        ],
+        "apres": "Aux grandes marées d’équinoxe, la barre refoule la rivière jusqu’à noyer un tumulus romain où dorment des jarres de poudre d’or ; en se retirant, l’eau emporte des paillettes qu’un tamis arrête. Pas d’alchimie : un calendrier des marées. Raoul d’Avenac explique le prodige comme Perenna expliquait la Pierre-Dieu — Leblanc ne se lasse pas de défaire les mystères qu’il noue."
+      }
+    },
+    {
+      "id": "femme-aux-deux-sourires",
+      "x": 1,
+      "y": 9,
+      "aile": "masques",
+      "oeuvre": "femme-aux-deux-sourires",
+      "nom": "La Femme aux deux sourires",
+      "decor": "Les ruines d’un château d’Auvergne, un 13 août, quinze ans plus tôt. Une cantatrice chante debout sur un tertre, devant quarante-deux invités. Elle s’écroule. Personne ne l’a approchée — et ses colliers ont disparu.",
+      "trophee": "un caillou noir, tombé de haut",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Une plaie à l’épaule, aucune arme, aucune balle, aucun coupable possible : tous les invités la regardaient. L’affaire est restée sans réponse. Raoul la reprend, et commence par lever les yeux.",
+        "question": "Qu’est-ce qui a tué la chanteuse ?",
+        "choix": [
+          "Une flèche tirée du donjon",
+          "Une pierre tombée du ciel",
+          "Un poison dans son verre, avant le concert",
+          "Un éclat de la voûte, détaché par sa voix"
+        ],
+        "bon": 1,
+        "indices": [
+          "À la mi-août, que voit-on dans le ciel nocturne ?",
+          "Les Perséides : des étoiles filantes. Certaines arrivent jusqu’au sol."
+        ],
+        "apres": "Un aérolithe gros comme une noix, tombé pendant l’averse des Perséides : ni crime, ni même vol — la chanteuse avait ôté ses colliers avant de monter, et ils dormaient depuis quinze ans dans un vase de pierre. Quant au titre, il désigne deux demi-sœurs qui se ressemblent à s’y méprendre, entre lesquelles Lupin lui-même se perd."
+      }
+    },
+    {
+      "id": "victor-brigade-mondaine",
+      "x": 2,
+      "y": 9,
+      "aile": "masques",
+      "oeuvre": "victor-brigade-mondaine",
+      "nom": "Victor, de la Brigade mondaine",
+      "decor": "La Préfecture, service de la Brigade mondaine. L’inspecteur Victor, vieux policier bourru, mal noté, infaillible, s’est juré d’arrêter Arsène Lupin — qui vient justement de reparaître.",
+      "trophee": "une carte d’inspecteur, authentique",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Victor remonte la piste avec une sûreté qui étonne ses chefs. Il devine tout ce que Lupin va faire. Il finit par le coincer, en habit, dans un salon. Le lecteur attentif s’étonne aussi : ce Lupin-là est brutal, vaniteux, il manque de manières.",
+        "question": "Où est le véritable Arsène Lupin ?",
+        "choix": [
+          "En prison, depuis le début",
+          "Sous l’habit de l’homme qu’on arrête",
+          "Sous la redingote de l’inspecteur Victor",
+          "Mort, et remplacé par un sosie"
+        ],
+        "bon": 2,
+        "indices": [
+          "Qui a intérêt à ce qu’un faux Lupin soit arrêté ?",
+          "Nul ne connaît mieux les méthodes de Lupin que…"
+        ],
+        "apres": "Victor, c’est lui. Un imposteur avait pris son nom : Lupin s’est fait policier pour arrêter Lupin, défendre sa signature — et, au passage, emporter l’enjeu. Trente ans après *La Provence*, le tour du narrateur fonctionne encore."
+      }
+    },
+    {
+      "id": "cagliostro-se-venge",
+      "x": 3,
+      "y": 9,
+      "aile": "cagliostro",
+      "oeuvre": "cagliostro-se-venge",
+      "nom": "La Cagliostro se venge",
+      "decor": "Le Vésinet, une villa au bord d’un étang. Lupin approche de la cinquantaine. Un jeune architecte, Félicien, travaille pour lui — et quelqu’un, de très loin, a tout arrangé pour cela.",
+      "trophee": "une lettre de Joséphine Balsamo",
+      "enigme": {
+        "type": "qcm",
+        "intro": "Un quart de siècle plus tôt, la comtesse de Cagliostro a fait enlever le fils que Raoul venait d’avoir. On retrouve d’elle un billet, paraphé d’une double épée : « Faire de l’enfant un voleur, un criminel si possible. Plus tard… »",
+        "question": "Comment finit le billet ?",
+        "choix": [
+          "« … lui apprendre de qui il est le fils. »",
+          "« … l’opposer à son père. »",
+          "« … le livrer à la police. »",
+          "« … lui rendre la fortune des moines. »"
+        ],
+        "bon": 1,
+        "indices": [
+          "La Cagliostro ne veut pas d’argent. Elle veut atteindre un cœur.",
+          "Que le père et le fils se combattent sans se connaître."
+        ],
+        "apres": "« Plus tard, l’opposer à son père. » Le jeune homme accusé d’un crime est peut-être ce fils ; rien ne l’établit, et Leblanc laisse le doute entier. Lupin, vieilli, se découvre vulnérable par où il ne l’avait jamais été. L’aile de la Cagliostro se referme sur ce qu’elle avait ouvert en 1894."
+      }
+    },
+    {
+      "id": "milliards-arsene-lupin",
+      "x": 4,
+      "y": 9,
+      "aile": "masques",
+      "oeuvre": "milliards-arsene-lupin",
+      "nom": "Les Milliards d’Arsène Lupin",
+      "decor": "New York, puis Paris, 1939. Une bande internationale convoite la fortune amassée en trente ans par Lupin. Un mot de passe circule, que personne ne comprend : Paule Sinner.",
+      "trophee": "un bristol au nom de Paule Sinner",
+      "enigme": {
+        "type": "code",
+        "intro": "Vous avez déjà vu ce tour dans une salle voisine. Leblanc, à son dernier roman, le refait sans se cacher.",
+        "figure": {
+          "sorte": "document",
+          "grave": true,
+          "lignes": [
+            "PAULE SINNER"
+          ]
+        },
+        "question": "Qui se cache dans ce nom ?",
+        "reponses": [
+          "arsene lupin",
+          "lupin arsene",
+          "lupin"
+        ],
+        "amorce": "Onze lettres encore…",
+        "indices": [
+          "Comptez les lettres. Onze.",
+          "Luis Perenna, Paul Sernine… et celle-ci."
+        ],
+        "apres": "Encore les onze lettres — et les coffres où dorment les milliards s’ouvrent sur le mot « Paule ». C’est le dernier roman paru du vivant de Leblanc, en feuilleton, en 1939 ; l’édition en volume, en 1941, perdra même un épisode. Lupin y défend sa fortune contre une « Maffia » — et songe à se retirer."
+      }
+    },
+    {
+      "id": "coeur",
+      "x": 5,
+      "y": 9,
+      "aile": "cagliostro",
+      "sorte": "coeur",
+      "oeuvre": "dernier-amour",
+      "nom": "Le Clos Lupin",
+      "decor": "Étretat, une maison normande à colombages au fond d’un jardin. Une table de travail, une lampe, une fenêtre vers la mer et l’Aiguille. Tous les couloirs menaient ici.",
+      "trophee": "la plume de l’historiographe",
+      "condition": {
+        "cles": 15,
+        "texte": "Cette porte ne s’ouvre qu’à qui rapporte quinze clés, gagnées sans passe-partout."
+      },
+      "enigme": {
+        "type": "code",
+        "intro": "« Il me suit partout. Il n’est pas mon ombre, je suis son ombre. C’est lui qui s’assied à cette table quand j’écris ; je lui obéis. » Celui qui parle est né à Rouen en 1864 ; il est mort à Perpignan en 1941 ; cette maison était la sienne.",
+        "question": "Derrière tous les masques d’Arsène Lupin, il y en a un dernier. Lequel ?",
+        "reponses": [
+          "maurice leblanc",
+          "leblanc",
+          "leblanc maurice"
+        ],
+        "amorce": "Un nom…",
+        "indices": [
+          "Ce n’est pas un personnage.",
+          "Il a signé chaque salle de ce labyrinthe."
+        ],
+        "apres": [
+          "Maurice Leblanc. Vous êtes au cœur : chez l’homme qui voulait être Flaubert ou Maupassant et que son voleur a rendu immortel — un peu contre son gré.",
+          "Il reste un dossier à lire : *Le Dernier Amour d’Arsène Lupin*, un manuscrit écrit vers 1936, retrouvé dans les papiers de famille et publié en 2012. Le labyrinthe, lui, reste ouvert : il vous manque peut-être des clés, et des cabinets."
+        ]
+      }
+    }
+  ],
+  "couloirs": [
+    [
+      "arrestation",
+      "en-prison"
+    ],
+    [
+      "arrestation",
+      "mysterieux-voyageur"
+    ],
+    [
+      "en-prison",
+      "evasion"
+    ],
+    [
+      "evasion",
+      "collier-de-la-reine"
+    ],
+    [
+      "en-prison",
+      "sept-de-coeur"
+    ],
+    [
+      "mysterieux-voyageur",
+      "cab-presse"
+    ],
+    [
+      "coffre-fort-imbert",
+      "mysterieux-voyageur"
+    ],
+    [
+      "coffre-fort-imbert",
+      "perle-noire"
+    ],
+    [
+      "sept-de-coeur",
+      "herlock-sholmes-arrive-trop-tard"
+    ],
+    [
+      "herlock-sholmes-arrive-trop-tard",
+      "coffre-fort-imbert"
+    ],
+    [
+      "herlock-sholmes-arrive-trop-tard",
+      "dame-blonde"
+    ],
+    [
+      "dame-blonde",
+      "lampe-juive"
+    ],
+    [
+      "collier-de-la-reine",
+      "cab-cagliostro"
+    ],
+    [
+      "cab-cagliostro",
+      "comtesse-de-cagliostro"
+    ],
+    [
+      "dame-blonde",
+      "aiguille-creuse"
+    ],
+    [
+      "aiguille-creuse",
+      "cab-athenee"
+    ],
+    [
+      "cab-etretat",
+      "aiguille-creuse"
+    ],
+    [
+      "comtesse-de-cagliostro",
+      "cab-etretat"
+    ],
+    [
+      "aiguille-creuse",
+      "huit-cent-treize"
+    ],
+    [
+      "huit-cent-treize",
+      "bouchon-de-cristal"
+    ],
+    [
+      "bouchon-de-cristal",
+      "confidences"
+    ],
+    [
+      "confidences",
+      "signe-de-l-ombre"
+    ],
+    [
+      "signe-de-l-ombre",
+      "cab-surete"
+    ],
+    [
+      "cab-surete",
+      "perle-noire"
+    ],
+    [
+      "eclat-d-obus",
+      "bouchon-de-cristal"
+    ],
+    [
+      "eclat-d-obus",
+      "cab-phono"
+    ],
+    [
+      "cab-phono",
+      "triangle-d-or"
+    ],
+    [
+      "triangle-d-or",
+      "ile-aux-trente-cercueils"
+    ],
+    [
+      "huit-cent-treize",
+      "dents-du-tigre"
+    ],
+    [
+      "ile-aux-trente-cercueils",
+      "dents-du-tigre"
+    ],
+    [
+      "dents-du-tigre",
+      "huit-coups-de-l-horloge"
+    ],
+    [
+      "huit-coups-de-l-horloge",
+      "agence-barnett"
+    ],
+    [
+      "agence-barnett",
+      "demeure-mysterieuse"
+    ],
+    [
+      "comtesse-de-cagliostro",
+      "demoiselle-aux-yeux-verts"
+    ],
+    [
+      "demoiselle-aux-yeux-verts",
+      "demeure-mysterieuse"
+    ],
+    [
+      "demeure-mysterieuse",
+      "barre-y-va"
+    ],
+    [
+      "barre-y-va",
+      "femme-aux-deux-sourires"
+    ],
+    [
+      "femme-aux-deux-sourires",
+      "victor-brigade-mondaine"
+    ],
+    [
+      "huit-coups-de-l-horloge",
+      "victor-brigade-mondaine"
+    ],
+    [
+      "victor-brigade-mondaine",
+      "cagliostro-se-venge"
+    ],
+    [
+      "cagliostro-se-venge",
+      "milliards-arsene-lupin"
+    ],
+    [
+      "ile-aux-trente-cercueils",
+      "milliards-arsene-lupin"
+    ],
+    [
+      "milliards-arsene-lupin",
+      "coeur"
+    ],
+    [
+      "triangle-d-or",
+      "coeur"
+    ]
+  ]
+}
