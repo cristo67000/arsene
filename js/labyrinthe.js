@@ -71,8 +71,12 @@ const Labyrinthe = (() => {
     const L = laby();
     if (!L.salles.length) return '<section class="page"><p class="attente">Le labyrinthe se dessine…</p></section>';
     const etat = etats(), c = compte();
-    const maxX = Math.max(...L.salles.map((s) => s.x)), maxY = Math.max(...L.salles.map((s) => s.y));
-    const largeur = MARGE * 2 + maxX * PAS_X, hauteur = MARGE * 2 + maxY * PAS_Y + 16;
+    /* Le plan ne montre que la partie découverte : il grandit avec la visite, sans vide à faire défiler. */
+    const connues = L.salles.filter((s) => etat[s.id]);
+    const minX = Math.min(...connues.map((s) => s.x)), maxX = Math.max(...connues.map((s) => s.x));
+    const minY = Math.min(...connues.map((s) => s.y)), maxY = Math.max(...connues.map((s) => s.y));
+    const origineX = minX * PAS_X, origineY = minY * PAS_Y;
+    const largeur = MARGE * 2 + (maxX - minX) * PAS_X, hauteur = MARGE * 2 + (maxY - minY) * PAS_Y + 16;
     const aile = {};
     L.ailes.forEach((a) => { aile[a.id] = a; });
 
@@ -116,13 +120,23 @@ const Labyrinthe = (() => {
       '<header class="titre-page"><p class="surtitre">Parcours</p><h1>Le Labyrinthe</h1>' +
       '<p class="sous-titre">' + c.ouvertes + ' salle' + (c.ouvertes > 1 ? 's' : '') + ' sur ' + c.total + ' · ' + c.cles + ' clé' + (c.cles > 1 ? 's' : '') + ' sur ' + c.serrures + '</p>' +
       '<span class="filet" data-ornement="filet"></span></header>' +
-      '<p class="chapo centre">Chaque salle est une aventure et chaque porte une serrure. Ouvrez-en une : les couloirs voisins sortent de l’ombre. Il y a plus d’un chemin, des cabinets dérobés, et un cœur.</p>' +
+      '<p class="chapo centre">Chaque salle est une aventure et chaque porte une serrure. Ouvrez-en une : les couloirs voisins sortent de l’ombre. Il y a plus d’un chemin, des cabinets dérobés, et un cœur. <b>Pour commencer, touchez la salle au cadenas</b> — ou choisissez une porte dans la liste sous le plan.</p>' +
       '<div class="plan-cadre"><div class="plan-defile" id="plan-defile">' +
-      '<svg class="plan" viewBox="0 0 ' + largeur + ' ' + hauteur + '" width="' + largeur + '" height="' + hauteur + '" role="group" aria-label="Plan du labyrinthe">' +
+      '<svg class="plan" viewBox="' + origineX + ' ' + origineY + ' ' + largeur + ' ' + hauteur + '" width="' + largeur + '" height="' + hauteur + '" role="group" aria-label="Plan du labyrinthe">' +
       '<defs><radialGradient id="lueur"><stop offset="0" stop-color="#f3d58a" stop-opacity=".5"/><stop offset="1" stop-color="#f3d58a" stop-opacity="0"/></radialGradient></defs>' +
       couloirs + salles + '</svg></div></div>' +
       '<div class="ailes">' + legende + '</div>' +
+      portes(etat) +
       '</section>';
+  }
+
+  /* Sous le plan, les portes qu'on peut tenter, en clair : le plan se lit, la liste se touche. */
+  function portes(etat) {
+    const liste = laby().salles.filter((s) => etat[s.id] === 'porte');
+    if (!liste.length) return '';
+    return '<h2 class="intertitre">Les portes à votre portée</h2><div class="sorties">' + liste.map((s) =>
+      '<a class="sortie" href="#/salle/' + h(s.id) + '"><span data-ornement="' + (s.sorte === 'cabinet' ? 'cle' : 'cadenas') + '"></span>' +
+      '<span><b>' + h(nomDe(s)) + '</b><i>' + (s.sorte === 'cabinet' ? 'cabinet dérobé — entrez' : 'porte fermée — tentez la serrure') + '</i></span></a>').join('') + '</div>';
   }
 
   function apresPlan() {
@@ -132,7 +146,7 @@ const Labyrinthe = (() => {
     if (cible) {
       const boite = cible.getBoundingClientRect(), cadre = defile.getBoundingClientRect();
       defile.scrollLeft += boite.left - cadre.left - cadre.width / 2 + boite.width / 2;
-      defile.scrollTop += boite.top - cadre.top - cadre.height / 2 + boite.height / 2;
+
     }
   }
 
