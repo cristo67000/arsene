@@ -40,6 +40,7 @@ worker). Aucune compilation : HTML, CSS et JavaScript tels quels.
     data/belle-epoque.json   chronologie et dossiers
     data/labyrinthe.json     salles, serrures, couloirs
     data/scenes.json         le théâtre
+    data/extraits.json       les pages choisies (extraits recopiés de Wikisource)
     data/musique.json, images.json, illustrations.json
     audio/, img/          musique et images
     build/                outils (voir ci-dessous)
@@ -56,6 +57,11 @@ worker). Aucune compilation : HTML, CSS et JavaScript tels quels.
     python build/images.py         refait img/ et data/images.json d'après
                                    build/images.txt (domaine public ou CC0)
     python build/generer-icones.py
+    python build/textes.py         télécharge le texte intégral des aventures
+                                   (Wikisource) dans build/.textes/, non versionné
+    node build/extraits.mjs [lot]  recoupe chaque extrait mot pour mot avec ces
+                                   textes ; --fusionner lot.json … les verse dans
+                                   data/extraits.json (essais.mjs le recoupe aussi)
 
 Toute retouche publiée : changer ensemble `VERSION` dans `sw.js` et
 `application-version` dans `index.html`.
@@ -70,6 +76,11 @@ Une énigme : `type` (`qcm` avec `choix` et `bon` ; `code` avec `reponses` ;
 `carte7`, `ourse`). Un couloir se trace à l'horizontale puis à la verticale :
 l'ordre des deux salles compte, et `essais.mjs` refuse un couloir qui en
 traverse une troisième.
+
+**Un extrait** (`data/extraits.json`, rangé par id de dossier) : `titre`,
+`situation` (chapitre et contexte, sans dévoiler la suite), `texte` (liste de
+paragraphes consécutifs, tels quels ; « […] » marque une coupe), et
+`devoile: true` pour le rare passage qui dévoile le dénouement (replié, signalé).
 
 **Une scène** (`data/scenes.json`) : `depart`, puis des `noeuds` ; chacun a un
 texte `t` et des choix `c` (`t` libellé, `v` nœud suivant, `e` effet sur les

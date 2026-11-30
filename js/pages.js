@@ -67,8 +67,29 @@ const Pages = (() => {
     return '<a class="oeuvre' + lue + '" href="#/aventure/' + h(o.id) + '">' +
       '<span class="oeuvre-annee">' + o.annee + '</span>' +
       '<span class="oeuvre-corps"><b>' + riche(o.titre) + '</b><em>' + h(GENRES[o.genre] || '') +
-      (o.contenu && o.contenu.length ? ' · ' + o.contenu.length + ' récits' : '') + '</em>' +
+      (o.contenu && o.contenu.length ? ' · ' + o.contenu.length + ' récits' : '') +
+      (nbExtraits(o) ? ' · ' + nbExtraits(o) + (nbExtraits(o) > 1 ? ' pages choisies' : ' page choisie') : '') + '</em>' +
       '<i>' + riche(o.accroche || '') + '</i></span></a>';
+  }
+
+  /* Les extraits d'un dossier ; pour un recueil, ceux de tous ses récits. */
+  function nbExtraits(o) {
+    const propres = (D().extraits[o.id] || []).length;
+    return propres + (o.contenu || []).reduce((n, r) => n + (D().extraits[r.id] || []).length, 0);
+  }
+
+  /* Pages choisies : passages recopiés de Wikisource, chacun replié sauf le premier. */
+  function pagesChoisies(o) {
+    const liste = D().extraits[o.id] || [];
+    if (!liste.length) return '';
+    return '<section class="papier feuillets" aria-label="Pages choisies"><h2 class="feuillets-titre">Pages choisies</h2>' +
+      '<p class="feuillets-chapo">' + (liste.length > 1 ? liste.length + ' passages' : 'Un passage') + ' de Maurice Leblanc, recopiés du texte original.</p>' +
+      liste.map((x, i) =>
+        '<details class="extrait' + (x.devoile ? ' devoile' : '') + '"' + (i === 0 && !x.devoile ? ' open' : '') + '>' +
+        '<summary><b>' + riche(x.titre) + '</b><i>' + riche(x.situation || '') + '</i>' +
+        (x.devoile ? '<small>Ce passage dévoile une part du dénouement.</small>' : '') + '</summary>' +
+        '<div class="extrait-texte">' + paras(x.texte) + '</div></details>').join('<p class="extrait-fleuron" aria-hidden="true">❦</p>') +
+      '</section>';
   }
 
   function aventures(filtre) {
@@ -120,6 +141,7 @@ const Pages = (() => {
       '<div class="fiche-colonnes">' + liste('Personnages', o.personnages) + liste('Lieux', o.lieux) + '</div>' +
       (o.themes && o.themes.length ? '<p class="themes">' + o.themes.map((t) => '<span>' + riche(t) + '</span>').join('') + '</p>' : '') +
       '</article>' +
+      pagesChoisies(o) +
       (salle ? '<p class="centre"><a class="bouton" href="#/salle/' + h(salle.id) + '">Sa salle dans le labyrinthe</a></p>' : '') +
       liens(arcanes.map((a) => a.id), '#/arcane/', D().arcaneParId, 'Dans les Arcanes') +
       liens(articles.map((a) => a.id), '#/article/', D().articleParId, 'Dans la Belle Époque') +
@@ -325,7 +347,7 @@ const Pages = (() => {
       '<p class="retour"><a href="#/seuil">← Le seuil</a></p>' +
       titrePage('Colophon', 'À propos') +
       '<article class="papier">' +
-      '<p>Cette application est un hommage à l’œuvre de Maurice Leblanc (1864-1941), entrée dans le domaine public. Les résumés, les dossiers, les énigmes et les scènes du théâtre ont été rédigés pour elle ; les quelques citations de Leblanc sont brèves et signalées.</p>' +
+      '<p>Cette application est un hommage à l’œuvre de Maurice Leblanc (1864-1941), entrée dans le domaine public. Les résumés, les dossiers, les énigmes et les scènes du théâtre ont été rédigés pour elle ; les citations et les « pages choisies » de Leblanc sont recopiées du texte original publié par Wikisource, et signalées comme telles.</p>' +
       '<p><b>Ce qu’elle contient.</b> ' + d.oeuvres.length + ' dossiers d’aventures (' + mots.toLocaleString('fr-FR') + ' mots de résumés), ' + d.arcanes.length + ' arcanes, ' +
       d.epoque.articles.length + ' dossiers et ' + d.epoque.chronologie.length + ' dates sur la Belle Époque, ' + d.labyrinthe.salles.length + ' salles de labyrinthe, ' + d.scenes.length + ' scènes à jouer, ' +
       d.musique.length + ' pièces de musique, ' + d.images.length + ' images.</p>' +

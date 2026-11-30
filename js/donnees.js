@@ -7,7 +7,7 @@ const Donnees = (() => {
     epoque: { chronologie: [], articles: [] }, articleParId: {},
     musique: [], images: [], imageParId: {}, illustrations: {},
     labyrinthe: { depart: '', ailes: [], salles: [], couloirs: [] },
-    scenes: [],
+    scenes: [], extraits: {},
   };
 
   async function lire(fichier) {
@@ -19,9 +19,9 @@ const Donnees = (() => {
   }
 
   async function charger() {
-    const [o1, o2, o3, eso, epoque, musique, images, illustrations, laby, scenes] = await Promise.all([
+    const [o1, o2, o3, eso, epoque, musique, images, illustrations, laby, scenes, extraits] = await Promise.all([
       'oeuvres-1.json', 'oeuvres-2.json', 'oeuvres-3.json', 'esoterisme.json', 'belle-epoque.json',
-      'musique.json', 'images.json', 'illustrations.json', 'labyrinthe.json', 'scenes.json',
+      'musique.json', 'images.json', 'illustrations.json', 'labyrinthe.json', 'scenes.json', 'extraits.json',
     ].map(lire));
 
     d.oeuvres = [].concat(o1 || [], o2 || [], o3 || []);
@@ -43,6 +43,7 @@ const Donnees = (() => {
     d.illustrations = illustrations || {};
     if (laby) d.labyrinthe = laby;
     d.scenes = (scenes && scenes.scenes) || [];
+    d.extraits = (extraits && extraits.extraits) || {};
     return d;
   }
 

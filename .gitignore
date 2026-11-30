@@ -3,3 +3,4 @@ captures/
 *.log
 build/.sources-musique/
 build/.sources-images/
+build/.textes/

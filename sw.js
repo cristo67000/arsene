@@ -11,7 +11,7 @@
  * Une version suivante attend le feu vert du bandeau pour prendre la main.
  */
 
-const VERSION = 'v1.0.1';
+const VERSION = 'v1.1.0';
 const COQUILLE = 'arsene-coquille-' + VERSION;
 const IMAGES = 'arsene-images';
 const MUSIQUE = 'arsene-musique';
@@ -44,6 +44,7 @@ const FICHIERS = [
   'data/illustrations.json',
   'data/labyrinthe.json',
   'data/scenes.json',
+  'data/extraits.json',
 ];
 
 const MARQUE = '?coquille=' + encodeURIComponent(VERSION);

@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { verifierExtraits } from './extraits.mjs';
 
 const RACINE = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const lire = (f) => JSON.parse(fs.readFileSync(path.join(RACINE, f), 'utf8'));
@@ -32,6 +33,10 @@ for (const o of oeuvres) {
   verifier(!o.recueil || parId.has(o.recueil), o.id + ' : recueil inconnu ' + o.recueil);
   verifier(!/\\u[0-9a-f]{4}/i.test(JSON.stringify(o.resume)), o.id + ' : séquence \\u dans le texte');
 }
+
+/* ——— Pages choisies : recoupées mot pour mot avec Wikisource (build/extraits.mjs) ——— */
+const sansTexte = verifierExtraits(lire('data/extraits.json').extraits, new Set(parId.keys()), verifier);
+if (sansTexte) console.log('(' + sansTexte + ' dossiers d’extraits non recoupés : lancer python build/textes.py)');
 
 /* ——— Arcanes et Belle Époque ——— */
 const arcanes = lire('data/esoterisme.json').articles;
